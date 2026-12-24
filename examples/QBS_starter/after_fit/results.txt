@@ -1,0 +1,3 @@
+parent vacuum h <= 12: 0 3 4 5 8 10 12
+orbifold vacuum h <= 12: 0 4 8 10 12
+fractional example h < 6: 0 2/7 9/7 3 23/7 4 5 37/7 37/7

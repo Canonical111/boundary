@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Boundary bootstrap · Five candidate CFTs</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f40;background:#f6f7f4;font:15px/1.52 system-ui,sans-serif;--ink:#176b66}
+main{max-width:1080px;margin:auto;padding:38px 28px}h1,h2,p{margin:0 0 12px}
+h1{font:500 clamp(31px,5vw,48px)/1.14 Georgia,serif;letter-spacing:-.03em}
+h2{font:500 23px Georgia,serif}small,.sub{font-size:13px;color:#516575}header{margin-bottom:24px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-weight:700;font-size:11px;color:var(--ink);margin-bottom:12px}
+button,select,input{font:inherit;border:1px solid #c9d4d6;background:#fff;color:inherit;border-radius:7px;padding:8px 12px}
+button,select{cursor:pointer}button:hover,select:hover{border-color:var(--ink)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ecb352;outline-offset:2px}
+#choices{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:18px 0}
+#choices button{text-align:left;font-weight:650;padding:12px}#choices small{display:block;font-weight:400}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button[aria-pressed=true] small{color:white}
+section{background:white;border:1px solid #dae2e1;border-radius:14px;padding:22px;margin:16px 0}
+.row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}
+#tags,#kinds{display:flex;gap:7px;flex-wrap:wrap}#tags button{padding:5px 9px;font-size:13px}
+#kinds button{font-size:14px}#scroll,.wide{overflow-x:auto}summary{cursor:pointer}footer pre{white-space:pre-wrap}
+table{width:100%;text-align:left;border-collapse:collapse;white-space:nowrap;line-height:1.7;font-size:14px}
+th,td{padding:8px 11px 8px 0;border-bottom:1px solid #e3ebeb}th{font-weight:600;color:#425665}
+td,.num,select,#detail{font-variant-numeric:tabular-nums}tbody tr:hover{background:#f7fafb}
+td button{font-size:13px;padding:3px 12px}#filter{width:178px;font-size:14px;margin-bottom:12px}
+#axis{height:62px;position:relative;margin:15px 15px 8px;border-bottom:1px solid #bac9cb;
+background:repeating-linear-gradient(90deg,#e1e9e9 0 1px,transparent 1px 25%)}
+#axis span{position:absolute;bottom:-23px;transform:translateX(-50%);font-size:12px;color:#506374}
+#axis i{position:absolute;width:3px;height:31px;bottom:0;background:var(--ink);transform:translateX(-50%);border-radius:2px}
+#axis i.hot{background:#d9762e;height:56px;width:5px;z-index:1}
+#detail{font-size:15px;margin:32px 0 14px;overflow-wrap:anywhere}
+#ope{background:#edf3f0;border:0}#ope select{min-width:58px;padding:6px}
+#value{font-size:21px;font-weight:620;overflow-wrap:anywhere;color:var(--ink)}
+#rule{font-weight:550;font-size:14px}.caption{margin:10px 0 4px;color:#445969;font-size:14px}
+footer{font-size:13px;color:#526271}noscript{color:#8a3123}
+@media(max-width:740px){main{padding:22px 14px}section{padding:15px}#choices{grid-template-columns:repeat(2,1fr)}
+#choices button{padding:9px}#choices button:last-child{grid-column:1/-1}#kinds button{flex-grow:1}#filter{width:100%}}
+</style>
+<main>
+<header><div class="eyebrow">Virasoro bootstrap &nbsp; / &nbsp; Numerical data</div>
+<h1>Five candidate CFTs from the boundary</h1>
+<p>Choose a theory to compare its light bulk spectrum with lattice measurements and inspect the fitted interactions.</p>
+<noscript>Enable JavaScript to explore the data offline.</noscript>
+<nav aria-label="Theory" id="choices"></nav></header>
+<section>
+<div class="row between"><h2 id="summary"></h2><span class="sub">Nonidentity scalars · 0 &lt; Δ &lt; 2</span></div>
+<div id="axis" aria-hidden="true"></div>
+<div id="detail" aria-live="polite"></div><div id="tags" aria-label="Select scalar rank"></div>
+<p class="caption" id="hint"></p>
+</section>
+<section id="ope">
+<h2>Scalar OPE coefficient</h2>
+<div class="row">
+<label>i <select id="i"></select></label>
+<label>j <select id="j"></select></label>
+<label>k <select id="k"></select></label>
+<output class="num" id="value" aria-live="polite"></output><span id="rule"></span>
+</div>
+<p id="kin" class="caption"></p>
+<small>Three ranks in any order. Signs refer to the selected fit. Changing a field’s sign flips each coefficient containing it an odd number of times.</small>
+</section>
+<section>
+<div class="row between"><nav aria-label="Tables" id="kinds"></nav><input id="filter" type="search" placeholder="Filter rows" aria-label="Filter visible table"></div>
+<p id="intro" class="caption"></p>
+<div id="scroll" tabindex="0"><table aria-describedby="intro"><thead id="head"></thead><tbody id="body"></tbody></table></div>
+</section>
+<section id="gauging" hidden>
+<h2>Gauging T · Six comparisons</h2>
+<p>The parent and orbifold fits share dimensions and initialization information. Of 120 common triples, 22 align the field signs. The other 98 test agreement after alignment. These numbers are relative norms, expressed as fractions.</p>
+<div class="wide" tabindex="0">
+<table aria-label="Six parent and orbifold comparisons">
+<thead><tr><th>Run</th><th>22 for signs</th><th>Other 98</th><th>All 120</th><th>Max absolute error on 98</th><th>Sign mismatches on 98</th></tr></thead>
+<tbody>__TRANSFER__</tbody>
+</table>
+</div>
+<p class="caption">The manuscript quotes the full fit. The discrepancy on the other 98 triples reaches 3.56% in the cold run. The source gives only partial details on the alternative fits. The zero rows do not establish independent agreement.</p>
+</section>
+<footer><p>Dalimil Mazáč and Zechuan Zheng. <cite>New irrational 2d CFTs from boundary bootstrap</cite>. Manuscript in preparation (2026).</p>
+<p>Working estimates from finite fits. Stored digits indicate the values used in the calculation. The number of resolved fields and the proposed symmetries remain subject to further checks. All tables on this page are embedded in the file.</p>
+<details><summary>MIT license</summary><pre>__LICENSE__</pre></details></footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const models = JSON.parse(el('data').textContent);
+const selects = ['i','j','k'].map(el);
+const hints = {
+ C117:'Six even and five odd scalars under the proposed internal ℤ₂. Some zeros follow from the imposed duality rules.',
+ C148:'All 13 self-couplings are nonzero in the fit. The sphere and disk comparisons use a separate sign convention.',
+ X:'The proposed line sectors are 1, L, M and N. Only rank 9 belongs to the singlet sector.',
+ T:'Eight invariant fields are shared with the proposed orbifold. Compare C₁₁₁ here with C₂₂₂ in T_gauged.',
+ T_gauged:'Seven projected twists replace the five odd fields of T. The lightest invariant field now has rank 2.'
+};
+const views={
+ Scalars:['Rank','Δ working','Sector','Cᵢᵢᵢ','Δ in OPE fit','Fit'],
+ Spin:['Label','Δ','J','Orientation','Sector'],
+ Boundaries:['End','g','First self h','Assessment','Proposed action','Fit'],
+ Lattice:['Rank','Δ working','Δ lattice','Lattice − bootstrap','Sector']
+};
+const intro={
+ Scalars:'Select a rank to inspect that field and load its self-coupling. The OPE fit can use slightly different dimensions.',
+ Spin:'Nonzero spin below Δ = 3. A pair represents both orientations. A signed row represents one orientation.',
+ Boundaries:'The first self weight excludes the identity. Exchanged ends may share a row. Stability depends on the assumed spectrum.',
+ Lattice:'Ranks are local to the theory. T and its proposed orbifold share measurements of invariant fields.'
+};
+let current, rank=1, view='Scalars';
+function button(label,active,action) {
+ const o=document.createElement('button');o.textContent=label;
+ o.setAttribute('aria-pressed',active?'true':'false');o.onclick=action;return o;
+}
+function choose(key) {
+ current=key;
+ el('gauging').hidden=key!=='T' && key!=='T_gauged';
+ const d=models[key];
+ document.body.style.setProperty('--ink',d.color);
+ el('choices').replaceChildren();
+ for (const [k,m] of Object.entries(models)) {
+  const b=button(m.name+' · '+k,k===key,()=>choose(k));
+  const small=document.createElement('small');small.textContent='c ≈ '+m.c;
+  b.append(small);el('choices').append(b);
+ }
+ el('summary').textContent=key+' · '+d.scalars.length+' relevant scalars';
+ el('hint').textContent=hints[key];
+ el('axis').replaceChildren();el('tags').replaceChildren();
+ for (let j=0;j<5;j++){
+  const tick=document.createElement('span');tick.style.left=(j*25)+'%';tick.textContent=j/2;el('axis').append(tick);
+ }
+ for (const s of selects) s.replaceChildren();
+ for(const r of d.scalars){
+  const mark=document.createElement('i');mark.style.left=(50*Number(r.Delta_work))+'%';el('axis').append(mark);
+  const tag=button('Δ'+r.i,false,()=>inspect(Number(r.i)));tag.title='Δ = '+r.Delta_work;el('tags').append(tag);
+  for(const s of selects) s.add(new Option(r.i,r.i));
+ }
+ el('filter').value='';inspect(1);
+}
+function inspect(i) {
+ rank=i;
+ const r=models[current].scalars[i-1];
+ el('detail').textContent='Rank '+r.i+'   ·   Δ = '+r.Delta_work+'   ·   '+r.sector+'   ·   Cᵢᵢᵢ = '+r.C_iii;
+ [...el('tags').children].forEach((b,n)=>b.setAttribute('aria-pressed',String(n+1===i)));
+ el('axis').querySelectorAll('i').forEach((b,n)=>b.classList.toggle('hot',n+1===i));
+ for(const s of selects) s.value=r.i;
+ lookup();showTable();
+}
+function lookup(){
+ const d=models[current], ids=selects.map(s=>Number(s.value));
+ const key=ids.slice().sort((a,b)=>a-b).join(',');
+ const [value,rule]=d.cubic[key];el('value').textContent='C('+ids.join(', ')+') = '+value;
+ el('rule').textContent=rule;
+ el('kin').textContent='Dimensions in this fit   ·   '+ids.map(i=>d.scalars[i-1].Delta_for_OPE).join('   /   ');
+}
+function showTable(){
+ const d=models[current];
+ el('kinds').replaceChildren(...Object.keys(views).map(v=>button(v,v===view,()=>{
+  view=v;el('filter').value='';showTable();
+ })));
+ el('intro').textContent=intro[view];
+ el('head').replaceChildren();el('body').replaceChildren();
+ const hd=el('head').insertRow();
+ for(const label of views[view]){const th=document.createElement('th');th.scope='col';th.textContent=label;hd.append(th);}
+ const lines={
+  Scalars:()=>d.scalars.map(r=>[r.i,r.Delta_work,r.sector,r.C_iii,r.Delta_for_OPE,r.amplitude_fit]),
+  Spin:()=>d.spin.map(r=>[r.label,r.Delta,r.J,r.orientation,r.sector]),
+  Boundaries:()=>d.ends.map(r=>[r.boundary,r.g,r.h_first,r.assessment,r.proposed_action,r.fit]),
+  Lattice:()=>d.scalars.map(r=>[r.i,r.Delta_work,...d.lattice[r.i],r.sector])
+ }[view]();
+ const term=el('filter').value.trim().toLowerCase();
+ for(const row of lines){
+  if(!row.join(' ').toLowerCase().includes(term))continue;
+  const tr=el('body').insertRow();
+  row.forEach((s,i)=>{
+   const td=tr.insertCell();
+   if(!i && (view==='Scalars'||view==='Lattice'))td.append(button(s,Number(s)===rank,()=>inspect(Number(s))));
+   else td.textContent=s||'—';
+  });
+ }
+ if(!el('body').rows.length){
+  const td=el('body').insertRow().insertCell();td.colSpan=views[view].length;td.textContent='No matching rows. Clear the filter to see all records.';
+ }
+}
+for(const s of selects)s.onchange=lookup;
+el('filter').oninput=showTable;
+choose('C117');
+</script>
+</html>

@@ -1,0 +1,608 @@
+{
+  "source": "generator/discovery/predictions.json",
+  "c": 1.1481034301151343,
+  "levels": [
+    {
+      "key": "s1",
+      "scope": "main",
+      "D": "0.06597017026943917",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s2",
+      "scope": "main",
+      "D": "0.11607491693392606",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s3",
+      "scope": "main",
+      "D": "0.15694064312806336",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s4",
+      "scope": "main",
+      "D": "0.2180032406719528",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s5",
+      "scope": "main",
+      "D": "0.2954256729549526",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s6",
+      "scope": "main",
+      "D": "0.7811197811139241",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s7",
+      "scope": "main",
+      "D": "0.8548526608450602",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s8",
+      "scope": "main",
+      "D": "1.0553663719887658",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s9",
+      "scope": "main",
+      "D": "1.1796829570029557",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s10",
+      "scope": "main",
+      "D": "1.1881788264945254",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j1_1",
+      "scope": "main",
+      "D": "1.2206622568617072",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "s11",
+      "scope": "main",
+      "D": "1.3971537019235047",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s12",
+      "scope": "main",
+      "D": "1.4656061375572613",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j1_2",
+      "scope": "main",
+      "D": "1.739792818735808",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "s13",
+      "scope": "main",
+      "D": "1.8196708308230969",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j1_3",
+      "scope": "main",
+      "D": "2.0018922984249343",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "j2_1",
+      "scope": "main",
+      "D": "2.0472570400589465",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "j2_2",
+      "scope": "main",
+      "D": "2.1096186215554966",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "j1_4",
+      "scope": "main",
+      "D": "2.3231845910642166",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "s14",
+      "scope": "main",
+      "D": "2.345823851493301",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j1_5",
+      "scope": "main",
+      "D": "2.5935638660668445",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "s15",
+      "scope": "main",
+      "D": "2.6550854611204477",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s16",
+      "scope": "main",
+      "D": "2.8379268886813724",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s17",
+      "scope": "main",
+      "D": "2.950019487647759",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "s18",
+      "scope": "main",
+      "D": "2.9801851760570637",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j3_1",
+      "scope": "main",
+      "D": "3.0265899240287926",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "j3_2",
+      "scope": "main",
+      "D": "3.1019298297125344",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "j3_3",
+      "scope": "main",
+      "D": "3.2024354226973277",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "j3_4",
+      "scope": "main",
+      "D": "3.2199307104030392",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "s19",
+      "scope": "main",
+      "D": "3.2838624870477373",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j2_3",
+      "scope": "main",
+      "D": "3.3858761737874516",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "s20",
+      "scope": "main",
+      "D": "3.3984244400341366",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j2_4",
+      "scope": "main",
+      "D": "3.4275027963097076",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "j1_6",
+      "scope": "main",
+      "D": "3.4791580217085962",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "s21",
+      "scope": "main",
+      "D": "3.630504239519074",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j3_5",
+      "scope": "main",
+      "D": "3.640685771678308",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "j2_5",
+      "scope": "main",
+      "D": "3.684531812622671",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "s22",
+      "scope": "main",
+      "D": "3.914600242073072",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j3_6",
+      "scope": "main",
+      "D": "3.927135556596683",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "s23",
+      "scope": "main",
+      "D": "3.933215852871455",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j1_7",
+      "scope": "main",
+      "D": "4.0350009928365305",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "j4_1",
+      "scope": "main",
+      "D": "4.078158028971612",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "j4_2",
+      "scope": "main",
+      "D": "4.10913899126312",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "j4_3",
+      "scope": "main",
+      "D": "4.1958145214631255",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "j3_7",
+      "scope": "main",
+      "D": "4.199060978834785",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "j1_8",
+      "scope": "main",
+      "D": "4.320491585005705",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "s24",
+      "scope": "main",
+      "D": "4.441564203040336",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j4_4",
+      "scope": "main",
+      "D": "4.458504056772091",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "j2_6",
+      "scope": "main",
+      "D": "4.574266141761545",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "j2_7",
+      "scope": "main",
+      "D": "4.65432185672692",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "j1_9",
+      "scope": "main",
+      "D": "4.750903815115495",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "s25",
+      "scope": "main",
+      "D": "4.776603381963202",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "j4_5",
+      "scope": "main",
+      "D": "4.8743768160440055",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "s26",
+      "scope": "main",
+      "D": "5.0365363356117925",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "xj1_10",
+      "scope": "trial",
+      "D": "5.05788166864457",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "j2_8",
+      "scope": "main",
+      "D": "5.060967847571735",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "j5_1",
+      "scope": "main",
+      "D": "5.063393857232222",
+      "J": 5,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj4_6",
+      "scope": "trial",
+      "D": "5.066591273125133",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj4_7",
+      "scope": "trial",
+      "D": "5.109765617148936",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj5_2",
+      "scope": "trial",
+      "D": "5.1297764961140295",
+      "J": 5,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj5_3",
+      "scope": "trial",
+      "D": "5.226729218886456",
+      "J": 5,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj2_9",
+      "scope": "trial",
+      "D": "5.230100506416383",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "s27",
+      "scope": "main",
+      "D": "5.244086409137354",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "xj5_4",
+      "scope": "trial",
+      "D": "5.302307638110626",
+      "J": 5,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj4_8",
+      "scope": "trial",
+      "D": "5.305429888409639",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj2_10",
+      "scope": "trial",
+      "D": "5.411704494740096",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj4_9",
+      "scope": "trial",
+      "D": "5.4641287838743535",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj1_11",
+      "scope": "trial",
+      "D": "5.551916971160863",
+      "J": 1,
+      "multiplicity": 2
+    },
+    {
+      "key": "s28",
+      "scope": "trial",
+      "D": "5.642185591556567",
+      "J": 0,
+      "multiplicity": 1
+    },
+    {
+      "key": "xj2_11",
+      "scope": "trial",
+      "D": "5.730847602851192",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj3_8",
+      "scope": "trial",
+      "D": "5.834222588735086",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj5_5",
+      "scope": "trial",
+      "D": "5.836941906557301",
+      "J": 5,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj4_10",
+      "scope": "trial",
+      "D": "5.9064783702492925",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj5_6",
+      "scope": "trial",
+      "D": "5.942018954796425",
+      "J": 5,
+      "multiplicity": 2
+    },
+    {
+      "key": "j6_1",
+      "scope": "main",
+      "D": "6.027230382954828",
+      "J": 6,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj3_9",
+      "scope": "trial",
+      "D": "6.062434828931032",
+      "J": 3,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj6_2",
+      "scope": "trial",
+      "D": "6.102575748668445",
+      "J": 6,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj6_3",
+      "scope": "trial",
+      "D": "6.182402153046019",
+      "J": 6,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj5_7",
+      "scope": "trial",
+      "D": "6.20822083533783",
+      "J": 5,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj4_11",
+      "scope": "trial",
+      "D": "6.253353071393879",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj2_12",
+      "scope": "trial",
+      "D": "6.269712417151311",
+      "J": 2,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj6_4",
+      "scope": "trial",
+      "D": "6.326056012117872",
+      "J": 6,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj5_8",
+      "scope": "trial",
+      "D": "6.382923214963689",
+      "J": 5,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj4_12",
+      "scope": "trial",
+      "D": "6.896878225755636",
+      "J": 4,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj6_5",
+      "scope": "trial",
+      "D": "6.965675131374262",
+      "J": 6,
+      "multiplicity": 2
+    },
+    {
+      "key": "xj6_6",
+      "scope": "trial",
+      "D": "7.135771219266331",
+      "J": 6,
+      "multiplicity": 2
+    }
+  ]
+}

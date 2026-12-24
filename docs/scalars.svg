@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 992 344" role="img">
+<title>Nonidentity scalar primaries below dimension two</title>
+<desc>Each circle marks a fitted scalar. Nearby circles are offset vertically.</desc>
+<rect width="992" height="344" fill="#f8faf8" rx="12"/>
+<g fill="#24354a" font-family="system-ui,sans-serif" font-size="15">
+<text x="26" y="33" font-weight="600" font-size="18">Relevant scalar primaries</text>
+<text x="952" y="33" text-anchor="end">Bulk dimension Δ</text>
+<path d="M154 53V302" stroke="#dce4e3"/>
+<text x="154" y="326" text-anchor="middle">0</text>
+<path d="M253 53V302" stroke="#dce4e3"/>
+<text x="253" y="326" text-anchor="middle">0.25</text>
+<path d="M352 53V302" stroke="#dce4e3"/>
+<text x="352" y="326" text-anchor="middle">0.5</text>
+<path d="M451 53V302" stroke="#dce4e3"/>
+<text x="451" y="326" text-anchor="middle">0.75</text>
+<path d="M550 53V302" stroke="#dce4e3"/>
+<text x="550" y="326" text-anchor="middle">1</text>
+<path d="M649 53V302" stroke="#dce4e3"/>
+<text x="649" y="326" text-anchor="middle">1.25</text>
+<path d="M748 53V302" stroke="#dce4e3"/>
+<text x="748" y="326" text-anchor="middle">1.5</text>
+<path d="M847 53V302" stroke="#dce4e3"/>
+<text x="847" y="326" text-anchor="middle">1.75</text>
+<path d="M946 53V302" stroke="#dce4e3"/>
+<text x="946" y="326" text-anchor="middle">2</text>
+<text x="26" y="83" font-weight="600" fill="#176b66">C117</text>
+<path d="M154 78h792" stroke="#c5d1d4"/>
+<circle cx="189.43" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 1 · Δ = 0.0894706510186939</title></circle>
+<circle cx="205.32" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 2 · Δ = 0.129604292138257</title></circle>
+<circle cx="237.73" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 3 · Δ = 0.2114293160810247</title></circle>
+<circle cx="243.58" cy="66" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 4 · Δ = 0.2262112818792462</title></circle>
+<circle cx="494.29" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 5 · Δ = 0.8593290403410038</title></circle>
+<circle cx="517.27" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 6 · Δ = 0.9173395054856635</title></circle>
+<circle cx="559.29" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 7 · Δ = 1.023453209593752</title></circle>
+<circle cx="634.30" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 8 · Δ = 1.2128895404984568</title></circle>
+<circle cx="684.05" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 9 · Δ = 1.3385077300309656</title></circle>
+<circle cx="731.49" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 10 · Δ = 1.4583117515961175</title></circle>
+<circle cx="824.42" cy="78" r="5.6" fill="#176b66" stroke="white"><title>C117 · rank 11 · Δ = 1.6929801202192805</title></circle>
+<text x="26" y="133" font-weight="600" fill="#a84d25">C148</text>
+<path d="M154 128h792" stroke="#c5d1d4"/>
+<circle cx="180.12" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 1 · Δ = 0.06597017029841906</title></circle>
+<circle cx="199.97" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 2 · Δ = 0.11607491694040675</title></circle>
+<circle cx="216.15" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 3 · Δ = 0.15694064311581576</title></circle>
+<circle cx="240.33" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 4 · Δ = 0.21800324070850308</title></circle>
+<circle cx="270.99" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 5 · Δ = 0.29542567290414373</title></circle>
+<circle cx="463.32" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 6 · Δ = 0.7811197812036063</title></circle>
+<circle cx="492.52" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 7 · Δ = 0.8548526613675497</title></circle>
+<circle cx="571.93" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 8 · Δ = 1.0553663714872252</title></circle>
+<circle cx="621.15" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 9 · Δ = 1.1796829570119085</title></circle>
+<circle cx="624.52" cy="116" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 10 · Δ = 1.1881788266447262</title></circle>
+<circle cx="707.27" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 11 · Δ = 1.3971537017501208</title></circle>
+<circle cx="734.38" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 12 · Δ = 1.4656061377441514</title></circle>
+<circle cx="874.59" cy="128" r="5.6" fill="#a84d25" stroke="white"><title>C148 · rank 13 · Δ = 1.8196708303528883</title></circle>
+<text x="26" y="183" font-weight="600" fill="#395e9c">X</text>
+<path d="M154 178h792" stroke="#c5d1d4"/>
+<circle cx="184.92" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 1 · Δ = 0.07807743653352262</title></circle>
+<circle cx="195.74" cy="166" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 2 · Δ = 0.10541580594630104</title></circle>
+<circle cx="217.68" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 3 · Δ = 0.16081868694431942</title></circle>
+<circle cx="238.53" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 4 · Δ = 0.21345427973937708</title></circle>
+<circle cx="271.59" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 5 · Δ = 0.29695078969385447</title></circle>
+<circle cx="464.37" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 6 · Δ = 0.7837581807196159</title></circle>
+<circle cx="527.99" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 7 · Δ = 0.9444220337015522</title></circle>
+<circle cx="544.22" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 8 · Δ = 0.9854080372969024</title></circle>
+<circle cx="615.59" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 9 · Δ = 1.1656202630205363</title></circle>
+<circle cx="632.25" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 10 · Δ = 1.2077054826995777</title></circle>
+<circle cx="725.82" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 11 · Δ = 1.4439938801699392</title></circle>
+<circle cx="734.36" cy="166" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 12 · Δ = 1.4655441454141318</title></circle>
+<circle cx="877.35" cy="178" r="5.6" fill="#395e9c" stroke="white"><title>X · rank 13 · Δ = 1.8266404493499584</title></circle>
+<text x="26" y="233" font-weight="600" fill="#744f89">T</text>
+<path d="M154 228h792" stroke="#c5d1d4"/>
+<circle cx="189.37" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 1 · Δ = 0.08932539645166984</title></circle>
+<circle cx="193.75" cy="216" r="5.6" fill="#744f89" stroke="white"><title>T · rank 2 · Δ = 0.10038085762686338</title></circle>
+<circle cx="213.18" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 3 · Δ = 0.14943549982047644</title></circle>
+<circle cx="238.00" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 4 · Δ = 0.21213157707953306</title></circle>
+<circle cx="266.88" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 5 · Δ = 0.28506260727841093</title></circle>
+<circle cx="462.68" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 6 · Δ = 0.7794967437728751</title></circle>
+<circle cx="507.50" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 7 · Δ = 0.8926717412156743</title></circle>
+<circle cx="571.49" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 8 · Δ = 1.0542569057639524</title></circle>
+<circle cx="597.92" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 9 · Δ = 1.120998661919379</title></circle>
+<circle cx="652.53" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 10 · Δ = 1.2589099896071207</title></circle>
+<circle cx="719.41" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 11 · Δ = 1.4278085982835789</title></circle>
+<circle cx="768.74" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 12 · Δ = 1.5523750458234462</title></circle>
+<circle cx="832.96" cy="228" r="5.6" fill="#744f89" stroke="white"><title>T · rank 13 · Δ = 1.714556099200286</title></circle>
+<text x="26" y="283" font-weight="600" fill="#935472">T_gauged</text>
+<path d="M154 278h792" stroke="#c5d1d4"/>
+<circle cx="175.75" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 1 · Δ = 0.054912464108904345</title></circle>
+<circle cx="189.37" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 2 · Δ = 0.08932539645166984</title></circle>
+<circle cx="213.18" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 3 · Δ = 0.14943549982047644</title></circle>
+<circle cx="217.64" cy="266" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 4 · Δ = 0.1607068688792743</title></circle>
+<circle cx="265.16" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 5 · Δ = 0.28071684239774947</title></circle>
+<circle cx="266.88" cy="266" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 6 · Δ = 0.28506260727841093</title></circle>
+<circle cx="434.82" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 7 · Δ = 0.7091496948310742</title></circle>
+<circle cx="462.68" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 8 · Δ = 0.7794967437728751</title></circle>
+<circle cx="571.49" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 9 · Δ = 1.0542569057639524</title></circle>
+<circle cx="597.92" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 10 · Δ = 1.120998661919379</title></circle>
+<circle cx="599.84" cy="266" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 11 · Δ = 1.1258480968498896</title></circle>
+<circle cx="636.01" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 12 · Δ = 1.2172022205869522</title></circle>
+<circle cx="719.41" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 13 · Δ = 1.4278085982835789</title></circle>
+<circle cx="768.74" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 14 · Δ = 1.5523750458234462</title></circle>
+<circle cx="849.94" cy="278" r="5.6" fill="#935472" stroke="white"><title>T_gauged · rank 15 · Δ = 1.757417087456246</title></circle>
+</g></svg>

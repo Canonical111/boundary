@@ -1,0 +1,6 @@
+phi errors [1.73152308e-14 2.92104720e-14 3.16059358e-14 2.66511344e-14
+ 1.33814118e-14]
+translation minimum 0.020052360154954818 at t 4.49
+h    minimum eigenvalue     Hermiticity error   grid change
+ 1.73   0.1844742           7.03e-08           1.05e-06
+ 5.25   0.1653181           8.19e-08           1.21e-06

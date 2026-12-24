@@ -1,0 +1,3 @@
+# The original scan source hashes cover the historical whitespace.
+/bulk_fast.cpp whitespace=-blank-at-eof
+/coeff.cpp whitespace=-blank-at-eol

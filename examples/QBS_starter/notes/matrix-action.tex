@@ -1,0 +1,315 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathpazo,microtype}
+\usepackage[top=24mm,bottom=23mm,left=25mm,right=25mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{143952}
+\definecolor{accent}{HTML}{006D69}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,pdftitle={Finite matrices and quantum group actions}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Quantum boundary spaces}}
+\fancyhead[R]{\small\color{ink}Finite matrices and quantum group actions}
+\fancyfoot[L]{\footnotesize\color{accent}Research note \quad / \quad 20 December 2026}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{5pt}
+\newcommand{\sect}[2]{\par{\color{accent}\small\textsc{#1}}\par\vspace{2pt}{\Large\bfseries\color{ink}#2\par}\vspace{4pt}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\K}{\mathcal K}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\B}{\mathcal B}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\wt}{\bar\otimes}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\F}{\mathcal F}
+\newcommand{\ph}{\varphi}
+\newcommand{\Om}{\Omega}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\raggedbottom
+\newcommand{\U}{\mathbb U}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\hs}{\mathcal H}
+\newcommand{\cb}{\mathrm{cb}}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\la}{\langle}
+\newcommand{\ra}{\rangle}
+\newcommand{\ttl}[1]{\par\medskip{\color{ink}\bfseries #1}\par}
+\begin{document}
+{\color{accent}\small\textsc{Constructive search \quad / \quad Research note}}\par
+{\huge\bfseries\color{ink} Finite matrices for a quantum group action\par}
+\vspace{5pt}
+Fix a candidate spectrum and use its corepresentation on the whole GNS Hilbert space. The unknowns are the vectors representing the matrix units. We derive an exact positivity criterion for the action, test two levels at \(b=1\), and give a separate obstruction to approximating the coproduct uniformly on full matrix algebras. The numerical results are finite feasibility tests. Existence of an infinite solution is open here.
+
+\medskip
+\sect{01 \quad Prescription}{One positive matrix at each level}
+Write \(M=L^\infty(G_b)\subset\B(\LL)\). Use [1, (6.7), (8.4)--(8.6), (8.17), (8.29)] and take
+\[
+ \K=\C\Om\oplus\bigoplus_j\hs_{\nu_j},\qquad
+ \U=1\oplus\bigoplus_j\PP_{\nu_j}\in M\wt\B(\K),\qquad J= C\oplus\bigoplus_j J_{\nu_j}.
+\]
+Each copy is listed separately. There is one vacuum. The results below take the stated LCQG and corepresentation formulas as inputs. No classification of all irreducibles is required.
+
+Suppose first that \(N\subset\B(\K)\) with cyclic separating vector \(\Om\) and modular conjugation \(J\) has an increasing weakly dense union of unital matrix algebras \(A_n=M_{d_n}\). Let \(\theta=\omega_\Om\), \(\theta|_{A_n}=\Tr(\rho_n\,\cdot)\). At one level suppress \(n\), and put \(f_{ij}=E_{ij}\Om\). With inner products linear in the second variable define
+\begin{equation}\label{K}
+ \boxed{\quad K_{ia,jb}=(1\otimes\la J f_{ba}|)\,\U^*\,(1\otimes|f_{ij}\ra)\in M.\quad}
+\end{equation}
+The test is \(K\geq0\) in \(M_{d^2}(M)\). With \(K_{ij}=[K_{ia,jb}]_{a,b}\), the finite map is
+\begin{equation}\label{beta}
+ \beta_n(E_{ij})=(1\otimes\rho_n^{-1/2})K_{ij}(1\otimes\rho_n^{-1/2})
+ \quad\in M\wt A_n ,
+\end{equation}
+where we put the group leg first. This congruence makes \(K\) equivalent to its Choi matrix. Test \eqref{K} directly to avoid tiny denominators. Since \(J\Om=\Om\) and \(\U\) fixes the vacuum,
+\[
+ \sum_i K_{ia,ib}=(\rho_n)_{ab}1,\qquad
+ \sum_a K_{ia,ja}=(\rho_n)_{ji}1 .
+\]
+Thus a positive test gives a unital completely positive (UCP) map with invariant \(\theta_n\). Neither multiplicativity nor the coaction identity is imposed at this level. If \(A_n\) embeds by tensoring with the identity, the \emph{weighted} matrices obey
+\[
+ K^{(n)}_{ia,jb}=\sum_{s,t}
+ K^{(n+1)}_{(i,s)(a,t),\,(j,s)(b,t)} .
+\]
+This follows just by expanding each matrix unit. Positivity descends under restriction.
+
+\newpage
+\sect{02 \quad Equivalence}{Why positivity suffices}
+\begin{thm}\label{criterion}
+Under the preceding standard form and density hypotheses, the matrices \eqref{K} are positive for every \(n\) if and only if
+\[
+ \alpha(x)=\U^*(1\otimes x)\U\in M\wt N\qquad(x\in N).
+\]
+In this case \(\alpha\) is a normal injective action preserving \(\theta\). It is ergodic if the fixed vectors are exactly the vacuum multiples.
+\end{thm}
+\begin{proof}
+Set \(A=\bigcup A_n\), \(B=JAJ\subset N'\), and let \(i_v:\xi\mapsto\xi\otimes v\). Define on \(A\odot B\)
+\[
+ F(x\otimes y)=i_{y^*\Om}^*\U^*i_{x\Om}.
+\]
+The matrix units of \(B_n\) are \(J E_{ab}J\). Hence \eqref{K} is exactly the Choi matrix of \(F|_{A_n\otimes B_n}\). When the inclusion holds,
+\[
+ F(x\otimes y)=i_\Om^*\alpha(x)(1\otimes y)i_\Om
+\]
+because the ranges commute. This proves necessity by compression of a representation at each finite level.
+
+Conversely, positivity makes \(F\) UCP on every such level, and \(F(1\otimes y)=\omega_\Om(y)1\). For \(x\in A\) define \(T_x\) by the forms
+\[
+ \la\eta\otimes y\Om,T_x(\xi\otimes z\Om)\ra
+ =\la\eta,F(x\otimes y^*z)\xi\ra,\qquad y,z\in B .
+\]
+For \(0\le x\le1\), on any finite sum of vectors the form is between zero and the squared norm. Indeed apply complete positivity to the matrices \([x\otimes y_i^*y_j]\) and \([(1-x)\otimes y_i^*y_j]\). The same argument with \([x_{ij}]\ge0\) and multiplication on the left and right by the test elements of \(B\) proves complete positivity. Since \(B\Om\) is dense, we obtain a UCP map \(x\mapsto T_x\). Moving elements of \(B\) across the form shows that \(T_x\) commutes with \(1\otimes B\). Its group coefficients belong to \(M\), so \(T_x\in M\wt N\).
+
+Taking \(z=1\) gives \(T_x i_\Om=\U^*i_{x\Om}\). Hence the positive Schwarz defect \(T_{x^*x}-T_x^*T_x\) has zero compression to \(\LL\otimes\Om\), by unitarity. Its square root kills this subspace and commutes with \(1\otimes B\), so the defect vanishes. Polarizing gives \(T_xT_a=T_{xa}\). Consequently
+\[
+ T_x\U^*i_{a\Om}=\U^*i_{xa\Om}\qquad(a\in A).
+\]
+Density identifies \(T_x=\U^*(1\otimes x)\U\). Normality extends the inclusion to \(N\). The corepresentation identity gives coassociativity, and the fixed vacuum gives invariance. If \(x\) is fixed then \(x\Om\) is invariant. Separation gives the final assertion.
+\end{proof}
+\newpage
+\sect{03 \quad Variables}{How to search without a preassigned state}
+The hypotheses of Theorem~\ref{criterion} matter. The following sufficient parametrization also captures every symmetric solution equipped with the proposed exhaustive matrix chain. Use the \(V_\nu\) coordinates of [1]. In these coordinates the prescribed \(J\) is complex conjugation in position and the positive operator \(D\) is the identity on the vacuum and \(e^{2\pi Qp}\) on every other summand, by [1, (6.18), (6.22), (8.35)]. Write \(S=JD^{1/2}\). Choose the vectors \(f^{(n)}_{ij}\) and positive definite trace-one matrices \(\rho_n\) subject to
+\begin{align}
+ \textstyle\sum_i f^{(n)}_{ii}&=\Om,&
+ f^{(n)}_{ij}&=\textstyle\sum_s f^{(n+1)}_{(i,s),(j,s)},\label{tower}\\
+ \la f^{(n)}_{ij},f^{(n)}_{kl}\ra&=\delta_{ik}(\rho_n)_{lj},&
+ S f^{(n)}_{ij}&=f^{(n)}_{ji}.\label{gram}
+\end{align}
+The density is already encoded by \(\la\Om,f_{ij}\ra=\rho_{ji}\). In particular, restriction of the states is automatic. No product assumption is necessary. A crucial exhaustion condition is
+\begin{equation}\label{core}
+ \overline{\operatorname{span}\{f^{(n)}_{ij}\}}^{\,\|\cdot\|_S}=\operatorname{Dom}S,
+ \qquad \|v\|_S^2=\|v\|^2+\|Sv\|^2.
+\end{equation}
+This is graph density. To test a packet \(u\) against a finite list \(f_j\), solve the linear least squares problem for the columns \((f_j,\overline{S f_j})\) and target \((u,\overline{Su})\) using ordinary coordinate conjugation. The conjugation in the second component compensates for the antilinearity of \(S\). In a search one can require approximation of an increasing list of fixed graph-core packets, for example smooth compact momentum packets on each copy and the vacuum. An increasing sequence of accurate approximations to every such packet is essential.
+
+\ttl{Reconstruction from these data}
+Equations \eqref{tower}--\eqref{gram} identify the local GNS spaces consistently. Left multiplication by \(x\in A_n\) on all later levels has norm at most \(\|x\|\). It extends to \(\K\), with adjoint given by \(x^*\). Take the weak closure \(N\) of this representation. The vacuum is cyclic by \eqref{core}. Closedness of \(S\) and bounded strong* approximation by local elements give \(Sx\Om=x^*\Om\) for all \(x\in N\). Thus the left ideal \(\{x:x\Om=0\}\) is self-adjoint, hence two-sided. It annihilates the dense space \(N\Om\), so it is zero. Now \eqref{core} identifies the actual closed Tomita operator with \(S\), including its domain. In particular \(J\) is the required modular conjugation. Theorem~\ref{criterion} applies.
+
+\ttl{Scope of the search}
+This supplies the action and the symmetry condition. The spectrum must still meet the chosen compactness and multiplicity conditions. Regularity of the quantum automorphic forms in [1, \S8] is an additional question. Neither finite positivity nor a sequence of unrelated feasible frames guarantees \eqref{core}. An infinite tracial tower, for example, cannot realize these nontrivial modular data.
+\newpage
+\sect{04 \quad Limit}{What the finite maps recover}
+Let \(D\) be the modular operator of an exact solution. For each \(n\), represent \(A_n\) on its own Hilbert--Schmidt space by left multiplication, with vector \(\sqrt{\rho_n}\) and conjugation \(J_n(X)=X^*\). Define isometries to \(\K\) by
+\[
+ V_n(x\sqrt{\rho_n})=x\Om,\qquad T_n=J V_n J_n,\qquad P_n=V_n V_n^* .
+\]
+In general \(V_n\) and \(T_n\) are different. The first intertwines the left local algebra. The second intertwines its right counterpart. This gives
+\begin{equation}\label{acc}
+ (1\otimes L)(\beta_n(x))=(1\otimes T_n^*)\alpha(x)(1\otimes T_n),\qquad x\in A_n,
+\end{equation}
+where \(L\) denotes left multiplication on the finite Hilbert--Schmidt space and \(1\otimes L\) denotes amplification. Indeed, the right side commutes with the finite right algebra and hence is left multiplication by some group-valued matrix \(Y\). Since \(T_n\sqrt{\rho_n}=\Om\) and \(T_n J_n(E_{ba}\sqrt{\rho_n})=J f_{ba}\), the corresponding matrix element from \eqref{K} is
+\[
+  \big[\sqrt{\rho_n}\,Y\sqrt{\rho_n}\big]_{ab}\quad\text{for }x=E_{ij}.
+\]
+This is \eqref{beta}. The compression need not fix \(A_n\), even for the identity transformation. Replacing \(J\) by \(J_n\) in the search would change the problem.
+
+\ttl{Strong* convergence for each fixed local input}
+We give details to clarify which topology is relevant. The finite Tomita graphs in \(\K\oplus\K\) increase with dense union in the graph of the full Tomita operator \(S\), by bounded strong* approximation. Use real Hilbert spaces for these antilinear graphs. Their orthogonal projections converge strongly. The lower-left blocks and their real adjoints therefore converge strongly,
+\[
+ B_n=V_n J_n\frac{D_n^{1/2}}{1+D_n}V_n^*
+ \longrightarrow B=J\frac{D^{1/2}}{1+D},
+\]
+where \(D_n\) is the finite modular operator. The block formula follows by minimizing \(\|u-v\|^2+\|S v\|^2\) over \(v\), for input \((u,0)\). Now \(|B_n|\to|B|\) strongly by bounded functional calculus and \(|B|\) has dense range. On vectors \(|B|v\), replacing \(|B|v\) by \(|B_n|v\) proves \(V_nJ_nV_n^*\to J\) strongly. The adjoints also converge, so \(V_nT_n^*\to1\) strongly*.
+
+For fixed local \(x\), transporting \eqref{acc} with \(V_n\) gives the embedded \(\beta_n(x)\) times \(1\otimes P_n\) on the right, since \(V_n\) intertwines the left algebra. The other side tends strongly* to \(\alpha(x)\). As \(P_n\uparrow1\), the maps are uniformly bounded on \(x\), and the ranges commute with \(1\otimes P_n\) at that level, we obtain \(\beta_n(x)\to\alpha(x)\) strongly*. This statement presumes the coherent solution and the uncompressed group leg. 
+
+\newpage
+\sect{05 \quad Computation}{Evaluating the group coefficients at \(b=1\)}
+In [1, (5.63)] the three linear observables \(\mathbf a,\mathbf b,\mathbf c\) have the same pairwise commutators in this order, equal to \(-(2\pi i)^{-1}\). Thus \(\mathbf b-\mathbf a-\mathbf c\) is central. A linear canonical change of coordinates, ignoring a spectator multiplicity, gives a field of Schrödinger models
+\[
+ \mathbf a=r,\qquad \mathbf c=d_r=(2\pi i)^{-1}\partial_r,\qquad
+ \mathbf b=r+d_r+\lambda,\qquad \lambda\in\R .
+\]
+Indeed complete the canonical pair to a symplectic basis with the nonzero central linear form as a further position coordinate. The real line of \(\lambda\) carries Lebesgue measure. Matrix elements below are continuous in \(\lambda\) by strong continuity. Thus dense fiber tests with dense packets would suffice. The numerical test samples finitely many of each.
+
+On a nontrivial summand put \(p=(2\pi i)^{-1}\partial_x\). The formula for the unitary in these coordinates is
+\[
+ P_\nu(\lambda)=\phi_1(r-x+p/2)^*\Theta_\nu(p)
+ \phi_1(r+d_r+\lambda+x+p/2)\Theta_\nu(p)^*e^{2\pi i d_rp},
+\]
+where \(\Theta_\nu(p)=s_1(p+\nu)s_1(p-\nu)\). We apply its adjoint in \eqref{K}. The code uses unitary discrete Fourier transforms and the shear \(e^{\pi i a p^2}x e^{-\pi i a p^2}=x+a p\). For real \(z<0\), closing the contour of [1, (5.29)] above and summing the double-pole residues at \(i\pi n\), \(n\ge1\), gives
+\[
+ \log\phi_1(z)=\frac{i}{2\pi}
+ \big[\operatorname{Li}_2(e^{2\pi z})+2\pi z\log(1-e^{2\pi z})\big].
+\]
+At zero use \(i\pi/12\). For \(z>0\) use \(\phi_1(z)\phi_1(-z)=e^{i\pi z^2+i\pi/6}\) and \(s_1(z)=e^{-i\pi/12-i\pi z^2/2}\phi_1(z)\). The program checks this convention against contour quadrature.
+
+\ttl{Precomputation}
+For each summand choose profiles \(u_k\) and group packets \(h_r\). Cache
+\[
+ B_{kl,rs}=\la h_r\otimes J u_k,P_\nu(\lambda)^*(h_s\otimes u_l)\ra .
+\]
+If \(f_{ij}=\rho_{ji}\Om+\sum_{c,k}F^{c}_{k,ij}u^c_k\) with copy label \(c\), the entire search then uses
+\[
+ K_{iar,jbs}=\rho_{ji}\rho_{ab}\delta_{rs}
+    +\sum_{c,k,l} F^{c}_{k,ba}B^{c}_{kl,rs} F^{c}_{l,ij}.
+\]
+There is no conjugate on the first coefficient because \(J\) and the bra are both antilinear. Including off-diagonal packet entries tests complete positivity. The numerical problem is nonlinear in the frame even with a fixed spectrum.
+
+\newpage
+\sect{06 \quad Experiment}{A coherent pair of finite levels}
+Use one copy of \(\nu=1/2\) at the first level. In momentum coordinates take the real orthonormalization, in the indicated order, of
+\[
+ u_j^{\rm raw}(p)=e^{-\pi(2p^2+p)}\cos(2\pi\,0.55 j p),\qquad j=0,\ldots,5 .
+\]
+These are fixed by \(S f(p)=e^{-2\pi p}\overline{f(-p)}\). Choose a real orthonormal three-frame \(W\) in the six profiles for the vectors \(X\Om,Y\Om,Z\Om\) of the Pauli matrices. This gives \(\rho_1=I_2/2\). The initial frame was deliberately selected from 2200 random frames to exhibit a discrepancy. We use constrained least squares to move it as little as possible while imposing a minimum eigenvalue of \(0.02\) on training tests.
+
+\ttl{The extension}
+Take \(\rho_2=(I_2/2)\otimes (I_2+\mu Z)/2\) with \(\mu=0.2\). The old four vectors for \(a\otimes I\), \(a=I,X,Y,Z\), remain unchanged. For each such \(a\) use a separate further copy of \(\nu=1/2\). Let \(h_1,h_2,h_3\) be the three eigenvectors of smallest eigenvalue of \([\la Ju_i,u_j\ra]\) expressed as profiles. In this copy choose a normalized real \(g\) in the span of \(-p h_j\) orthogonal to \(h_2,h_3\), with \(o=\la h_1,g\ra>0\). Here \(Sg=-g\), \(o\simeq0.99638\). Assign
+\[
+ \begin{aligned}
+ (a\otimes X)\Om&=h_1,\qquad
+ (a\otimes Y)\Om=\sqrt{1-(\mu/o)^2}\,h_2+i(\mu/o)g,\\
+ (a\otimes Z)\Om&=\mu(a\otimes I)\Om+\sqrt{1-\mu^2}\,h_3 .
+ \end{aligned}
+\]
+This enforces the Gram and Tomita equations. For example the first two vectors have inner product \(i\mu\). The multiplicity five is a trial choice. It does not predict the spectrum of a boundary condition.
+
+\ttl{Smallest eigenvalues of the weighted matrices}
+\begin{center}
+\begin{tabular}{lrrrr}
+\hline
+Test & Initial \(M_2\)& Fitted \(M_2\)& Extended \(M_4\)& Mixed \(M_4\)\\\hline
+161 translations & $0.003553$ & $0.026569$ & $0.004251$ & $0.001510$\\
+Six Hermite packets & $-0.015975$ & $0.018716$ & $0.002995$ & $0.001295$\\
+Twelve Hermite packets & $-0.016001$ & $0.018027$ & $0.002884$ & $0.001118$\\\hline
+\end{tabular}
+\end{center}
+Translations use \(e^{-2\pi i t p}\) at \(0\le t\le8\) in steps of \(0.05\). Training used every fourth translation and four Hermite packets per center at \(0,-1.6\) with six fibers. The six-packet test enlarges both sets separately. The twelve-packet test uses a new center \(-0.8\), scale \(1.1\), and twelve fibers. The two finer Fourier grids agreed within \(2\times10^{-14}\) in the cached entries. This is a stability check, with no rigorous quadrature error bound. Positivity on untested packets, further extensions and graph density remain unresolved. 
+ 
+\textbf{Why mix the copies?} The first extension adds no new directions in the first copy. Repeating this would fail the density requirement. In the mixed version we replace \(h_3\) for each \(a=I,X,Y\) by \(\sqrt{1-s^2}\,h_3+s\,w_a\), where \(w_a\) are orthonormal unused directions among the original six profiles. At \(s=0.15\) the tests remain positive. At \(s=0.30\) the twelve-packet minimum falls to \(-0.000509\).
+\newpage
+\sect{A \quad A separate obstruction}{A uniform estimate for full matrix homomorphisms}
+This appendix is an independent derivation conditional on [1, (4.25), (4.34), (5.63)--(5.67)] and the real-axis asymptotics of \(\phi_b\). In particular it applies at \(b=1\), where the asymptotics follow directly from the formula on page 5.
+\begin{prop}
+For a unital \(*\)-homomorphism \(a:M_d\to M\wt M_d\), set
+\[
+ F=(\Delta\otimes\id)a,\qquad G=(\id\otimes a)a,\qquad
+ \delta=\|F-G\|_{\cb}.
+\]
+Then \(\|a-(1\otimes\id_{M_d})\|_{\cb}\le125\delta\). In particular every exact action on \(M_d\) is trivial under these hypotheses.
+\end{prop}
+The norm takes the supremum over matrix amplifications. The estimate does not apply to the UCP maps in \eqref{beta} or to errors measured on finitely many packets. We give the proof in three steps. All estimates are in completely bounded norm unless specified otherwise.
+
+\ttl{1. Translations on the two legs}
+Write \(A,B,C\) for the blocks of the left multiplicative unitary \(\mathbb W=ABC\) in [1, (5.64)]. The first two dilogarithms use only \(\mathbf a_1\) on leg one, the next four only \(\mathbf b_1\), and \(C=e^{2\pi i\mathbf c_1 s_2}\). The generators are
+\[
+ \mathbf a=t/2-p_s,\quad \mathbf b=(s+u-t)/2+p_s+p_t,\quad
+ \mathbf c=(s+u)/2-t+p_s+p_t+p_u .
+\]
+Let \(T_{x,y,z}\) translate them by \((x,y,z)\). This is conjugation by the multiplier \(e^{2\pi i(xs-(x+y)t+(y-z)u)}\). Write \(S_N=T_{-N,-N,0}\), \(L_r=T_{-r,r,r}\), \(R_r=T_{0,0,r}\). By \(\phi_b(-\infty)=1\), translating leg one by \(S_N\) sends \(\mathbb W\) strongly* to \(C\). Translating leg two by \(S_N\) sends the right unitary \(\mathbb V\) strongly* to \(e^{-2\pi i\mathbf c_2 u_1}\). Indeed [1, (5.67)] uses the flip and the swap \(s\leftrightarrow u\), which replaces the generator triple by \((\mathbf b-\mathbf c,\mathbf a+\mathbf c,\mathbf c)\).
+
+Use both realizations
+\[
+ F(x)=\mathbb W_{12}^*a(x)_{23}\mathbb W_{12}
+     =\mathbb V_{12}a(x)_{13}\mathbb V_{12}^* .
+\]
+The translate \(F_N\) of \(F\) on leg one tends pointwise strongly* to \(F_0(x)=C^*a(x)_{23}C\), with fibers \(L_r a(x)\) at \(\mathbf c_1=r\). Similarly the translate on leg two tends to the field \(R_r a(x)\) at \(\mathbf c_2=r\). Here and below a translation of a map acts on its group output.
+
+\newpage
+\sect{B \quad Proof continued}{Recurrence from finite dimension}
+Choose a normal UCP left inverse \(b_0:\B(\LL)\wt M_d\to M_d\) to \(a\) by compressing the representation to a single copy of the defining representation. Put
+\[
+ Y_N=(\id\otimes b_0)F_N,\qquad D(r)=b_0 L_r a .
+\]
+Then \(Y_N\to D(\mathbf c)\) pointwise strongly*, by the fixed isometric compression defining \(b_0\). This is a continuous family of UCP maps on \(M_d\), with \(D(0)=\id\). Since the translation of \(G\) on leg one equals \((\id\otimes a)S_N a\),
+\[
+ \|S_N a-Y_N\|_{\cb}\le\delta,\qquad
+ \|F_N-(\id\otimes a)Y_N\|_{\cb}\le2\delta.
+\]
+Similarly the translate of \(F\) on leg two differs from \((\id\otimes Y_N)a\) by at most \(2\delta\). Passing to the two limits gives, for every \(r\),
+\[
+ \|L_r a-aD(r)\|_{\cb}\le2\delta,\qquad
+ \|R_r a-(\id\otimes D(r))a\|_{\cb}\le2\delta .
+\]
+The passages use lower semicontinuity of the norm at each amplification. The middle matrix leg has a finite basis, so both amplified compositions converge strongly* on fixed inputs. The fiber estimates hold everywhere by strong continuity and full spectrum of \(\mathbf c\), first at fixed matrix input, then taking the supremum.
+
+\ttl{2. Removing the two dilogarithm blocks}
+Since the translations commute, \(T_{-r,r,0}a=R_{-r}L_ra\) is within \(4\delta\) of
+\((\id\otimes D(-r))aD(r)\). The latter set is norm precompact because the UCP maps of \(M_d\) form a compact set. Choose increasing integers \(n_j\) along which these approximants converge. Subtract the estimates at \(n_{2j}\) and \(n_j\), then translate back. For \(r_j=n_{2j}-n_j\to\infty\),
+\[
+ \|T_{\pm r_j,\mp r_j,0}a-a\|_{\cb}\le8\delta+o(1).
+\]
+The corresponding estimate on the first leg of \(F\) costs \(10\delta+o(1)\) by comparison with \(G\).
+
+Translate \(\mathbf a_1\) alone to \(-\infty\) in that estimate. The limit is the same bound on translates of \(F_a(x)=C^*B^*a(x)_{23}BC\). It ignores shifts of \(\mathbf a_1\). Choose the sign sending \(\mathbf b_1\) to \(-\infty\) and take \(j\to\infty\). We get \(\|F_a-F_0\|_{\cb}\le10\delta\), equivalently \(\|[a(\cdot)_{23},B]\|_{\cb}\le10\delta\). Interchanging the roles gives the same estimate with \(A\). Thus \(\|F-F_0\|_{\cb}\le20\delta\). Applying \(\id\otimes b_0\) to \(G-F_0\) gives
+\[
+ \|a-D(\mathbf c)\|_{\cb}\le21\delta .
+\]
+
+\newpage
+\sect{C \quad End of proof}{The last translation estimate}
+\ttl{3. Bounding the variation of the field}
+The preceding bounds imply \(\|[D(\mathbf c_2)(\cdot),B]\|_{\cb}\le52\delta\). The four linear arguments in \(B\) are \(\mathbf b_1+L_j\), with the following operators on leg two,
+\[
+ \begin{aligned}
+ L_1&=-p_s-t/2,&L_2&=-p_s-p_t+(s+u-t)/2,\\
+ L_3&=-p_s-p_t+(s-u+t)/2,&L_4&=-p_s+s+t/2 .
+ \end{aligned}
+\]
+Conjugation by \(e^{2\pi i v\mathbf c_2}\) translates these by \((0,0,0,2v)\), directly from the canonical commutation relations. Thus the first three factors commute with \(D(\mathbf c_2)(x)\) for every \(x\). Removing them and then translating \(\mathbf b_1\) by any \(R\in\R\) gives, with \(X=\mathbf b_1+L_4\),
+\[
+ \big\|[D(\mathbf c_2)(\cdot),\phi_b(X+R)]\big\|_{\cb}\le52\delta.
+\]
+The commutator with \(\phi_b(X+R)^*\phi_b(X+R+r)\) is therefore bounded by \(104\delta\). By [1, (5.33)--(5.34)] the inversion product is a constant phase times \(e^{i\pi x^2}\). Using \(\phi_b(-\infty)=1\), we obtain
+\[
+ e^{-i\pi(2Rr+r^2)}\phi_b(X+R)^*\phi_b(X+R+r)\longrightarrow e^{2\pi irX}
+ \qquad(R\to+\infty)
+\]
+strongly* by dominated convergence in the spectral calculus. Conjugation by this limiting unitary shifts \(\mathbf c_2\) by \(-2r\). Hence
+\[
+ \|D(v-2r)-D(v)\|_{\cb}\le104\delta\qquad(v,r\in\R).
+\]
+Again we use continuity and full spectrum. Setting \(v=2r\) uses \(D(0)=\id\). The result follows from \(21+104=125\). \hfill\(\square\)
+
+\ttl{Consequence for the search}
+Even allowing the size to grow, unital matrix homomorphisms that satisfy the coproduct equation with vanishing global completely bounded error approach the trivial action in that norm. The positive matrices on page 1 have different requirements. They describe finite correlations of a representation that stays infinite-dimensional. The reconstruction uses compatibility, density and unitarity at the limit.
+
+\ttl{Reference}
+[1] D. Mazáč, \emph{Conformal field theory from automorphic forms on a quantum group}, \href{https://arxiv.org/abs/2611.06907v1}{arXiv:2611.06907v1}. Equation numbers refer to this version. The criterion and the quantitative bound above are derivations in this note.
+\end{document}

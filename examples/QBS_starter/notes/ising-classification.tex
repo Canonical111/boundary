@@ -1,0 +1,226 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathpazo,microtype}
+\usepackage[top=24mm,bottom=23mm,left=25mm,right=25mm,headheight=15pt]{geometry}
+\usepackage{xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{143952}
+\definecolor{accent}{HTML}{006D69}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,pdftitle={Ising classification from positivity}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Quantum boundary spaces}}
+\fancyhead[R]{\small\color{ink}Ising classification from positivity}
+\fancyfoot[L]{\footnotesize\color{accent}Research note \quad / \quad 20 December 2026}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{5pt}
+\newcommand{\sect}[2]{\par{\color{accent}\small\textsc{#1}}\par\vspace{2pt}{\Large\bfseries\color{ink}#2\par}\vspace{4pt}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\K}{\mathcal K}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\B}{\mathcal B}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\wt}{\bar\otimes}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\F}{\mathcal F}
+\newcommand{\ph}{\varphi}
+\newcommand{\Om}{\Omega}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\raggedbottom
+\newcommand{\U}{\mathbb U}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\hs}{\mathcal H}
+\newcommand{\cb}{\mathrm{cb}}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\la}{\langle}
+\newcommand{\ra}{\rangle}
+\newcommand{\ttl}[1]{\par\medskip{\color{ink}\bfseries #1}\par}
+\newcommand{\ps}{\psi}
+\newcommand{\sg}{\sigma}
+\newcommand{\wtau}{\tau}
+\newcommand{\w}{\mathcal W}
+\newcommand{\Ga}{\Gamma}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\FF}{\mathfrak F}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\mat}{\mathrm M}
+\newcommand{\vac}{\mathbf{1}}
+\begin{document}
+{\color{accent}\small\textsc{Weak Hopf algebras \quad / \quad Direct classification}}\par
+{\huge\bfseries\color{ink} Ising boundary spaces from positivity\par}
+\medskip
+\textbf{Theorem.} For the regular path realization of the Ising weak Hopf \(C^*\)-algebra, the full GNS positivity condition with ergodic Haar projection admits exactly two solutions up to equivariant state-preserving \(*\)-isomorphism. They have the following spectra and ordinary algebras.
+\[
+\begin{array}{c|c|c}
+\text{GNS spectrum} & N & \dim N\\ \hline
+ V_{\vac} & \C^3 &3\\
+ V_{\vac}\oplus V_\psi & M_2(\C)\oplus\C\oplus\C &6
+\end{array}
+\]
+No dimension cutoff, list of candidate spectra, or multiplicativity of the trial map is required. In finite dimension, ordinary positivity of that map already suffices.
+
+\sect{01 \quad Initial data}{Why the search is finite}
+Use a left coaction of \(M=H^*\) with \(H=M_3\oplus M_3\oplus M_4\) in the path conventions on page 2. Let \(\varphi\) and \(\eps\) denote the Haar functional and counit of \(M\). We normalize \(\varphi\) by the Haar integral \(h=\frac13\sum_{a,b} E^{\vac}_{ab}\in H\), so \(\varphi(1_M)=3\).
+
+Start with a faithful normal state \(\theta\) on a von Neumann algebra \(N\), the GNS space \((\K,\Omega)\), and any unital \(*\)-representation \(\pi\) of \(H\) on \(\K\). The associated corepresentation is \(U(k)=\pi(k)\) under duality with \(k\in H\). Put \(V=U^*\). The ergodicity input is
+\[
+ (\varphi\otimes\id)V=\pi(h)=|\Omega\rangle\langle\Omega|.
+\]
+For a genuine ergodic action, this follows by applying the Haar average to \(\Lambda(x)\), since \((\varphi\otimes\id)\alpha(x)=\theta(x)1_N\). Conversely, the rank of \(\pi(h)\) counts copies of \(V_{\vac}\). Thus ergodicity fixes exactly one vacuum copy.
+
+With the inner product linear in its second entry, the full GNS test asks for complete positivity of the linear map on \(N\odot N'\) given by
+\[
+ \FF(x\otimes y)=(1\otimes\langle y^*\Omega|)V(1\otimes|x\Omega\rangle).
+\]
+For now we use only positivity on positive elementary tensors. Since \(M\) is finite dimensional and \(\varphi\) faithful, \(0\le\eps\le C\varphi\) for some finite \(C\). For \(x\ge0\), \(z\in N'\), the counit and Haar slices give
+\[
+ \langle z\Omega,xz\Omega\rangle=\eps\FF(x\otimes z^*z)
+ \le C\varphi\FF(x\otimes z^*z)=C\theta(x)\|z\Omega\|^2.
+\]
+Density of \(N'\Omega\) implies \(x\le C\theta(x)1\). Every nonzero projection has weight at least \(1/C\). A von Neumann algebra with a uniform finite bound on the number of mutually orthogonal nonzero projections is finite dimensional. Here one can take \(C=12\) (page 5).
+
+\ttl{Necessity for a genuine action}
+For a weak coaction, \(V(1\otimes x\Omega)=\alpha(x)(1\otimes\Omega)\) as columns. Thus \(\FF(x\otimes y)\) is the compression of \(\alpha(x)(1\otimes y)\) to the GNS vector on the second leg. The two ranges commute. This proves positivity and shows that the initial test applies to all ergodic actions in question.
+
+\newpage
+\sect{02 \quad Spectral decomposition}{What the weak unit determines}
+Let \(I=(\vac,\psi,\sigma)\), \(d_a=(1,1,\sqrt2)_a\), and
+\(\mathcal P_x=\{(a,b):b\subset a\otimes x\}\).
+The coefficients \(w^x_{ij}\in M\) are dual to the path matrix units of \(H\). For \(i=(a,b)\) put \(t_i=d_b/d_a\), \(\bar i=(b,a)\). We abbreviate the vacuum and fermion path indices by their starting vertices. Let \(e_{ac}=w^{\vac}_{ac}\). For \(i=(a,b),j=(c,d)\) the path rules give
+\[
+ e_{ac} w^x_{ij} e_{bd}=w^x_{ij},\qquad
+ (w^x_{ij})^*=\sqrt{t_j/t_i}\, w^x_{\bar i,\bar j}.
+\]
+The nine \(e_{ac}\) are nonzero orthogonal projections summing to \(1_M\).
+
+\ttl{Positivity in matrix coordinates}
+Since \(N\) is finite dimensional, \(\Lambda:X\mapsto X\Omega\) is a vector space isomorphism. Transport \(V\) to a linear map \(T:N\to M\otimes N\) by
+\((\id\otimes\Lambda)T(X)=V(1\otimes\Lambda(X))\), interpreted as a column. Write \(N=\bigoplus_s M_{k_s}\) and \(\theta(X)=\sum_s\Tr(\rho_s X_s)\). With \(f^s_{ij}=\Lambda(E^s_{ij})\) and the trial modular conjugation \(J\), the full test reads
+\[
+ K^{st}_{ia,jb}=(1\otimes\langle J f^t_{ba}|)V(1\otimes|f^s_{ij}\rangle)
+ =\left[(1\otimes\sqrt{\rho_t})\,T(E^s_{ij})_t\,(1\otimes\sqrt{\rho_t})\right]_{ab}.
+\]
+The first expression is the Choi matrix of \(\FF\) on a pair of blocks. The last follows in Hilbert--Schmidt coordinates \(\Lambda(X)=X\sqrt\rho\). Thus positivity of all \(K^{st}\) is equivalent to complete positivity of \(T\). In particular \(T\) is positive.
+
+\ttl{An arbitrary number of copies}
+Write \(\K=V_{\vac}\oplus m V_\psi\oplus n V_\sigma\) with unknown \(m,n\ge0\). For each copy choose the reversed path basis for \(V=U^*\), and define elements \(z_i^x\) by taking their GNS vectors to be these orthonormal basis vectors divided by \(\sqrt3\). Suppressing the copy index gives
+\begin{equation}\label{action}
+ T(z_i^x)=\sum_{j\in\mathcal P_x}\sqrt{t_i/t_j}\ w^x_{ij}\otimes z_j^x .
+\end{equation}
+The ratio comes from the dual involution. It is one throughout the vacuum and fermion blocks. A bare transpose would give the wrong Hilbert normalization on the spin block.
+
+Put \(p_a=z^{\vac}_{(a,a)}\). The Haar vector gives \(\sum_a p_a=1\) and \(\theta(p_a)=1/3\). Positivity of \(T(1)=\sum_{a,c}e_{ac}\otimes p_c\) gives \(0\le p_c\le1\). Since \(\theta(p_c^2)=1/3\) by the GNS norm, faithfulness forces the \(p_c\) to be projections. They are orthogonal because they sum to one.
+
+\newpage
+\sect{03 \quad Integer constraints}{Only one candidate contains spin}
+The element \(P=T(1)\) is now a projection. For \(0\le X\le1\), positivity gives \(0\le T(X)\le P\). Extending linearly gives \(T(X)=P T(X)P\) for all \(X\). Comparing the coefficients of \(w^x_{ij}\) in \eqref{action} forces
+\[
+ z^x_{(c,d)}=p_c z^x_{(c,d)}p_d .
+\]
+This applies to every vector in every copy. Since these vectors are a basis, the dimensions of the corners are determined exactly. The paths in the three blocks are
+\[
+\begin{array}{c|l}
+ \vac &(\vac,\vac),\ (\psi,\psi),\ (\sigma,\sigma)\\
+ \psi &(\vac,\psi),\ (\psi,\vac),\ (\sigma,\sigma)\\
+ \sigma &(\vac,\sigma),\ (\psi,\sigma),\ (\sigma,\vac),\ (\sigma,\psi).
+\end{array}
+\]
+Thus, with \(R_{sa}=\operatorname{rank}(p_a|_{M_{k_s}})\),
+\[
+ D_{ab}=\dim p_aNp_b=\sum_s R_{sa}R_{sb},\qquad
+ D=\begin{pmatrix}1&m&n\\m&1&n\\n&n&1+m\end{pmatrix}=R^{\mathsf T}R.
+\]
+The antisymmetric direction of the first two coordinates has eigenvalue \(1-m\). On their symmetric direction and the third coordinate the matrix is
+\[
+ \begin{pmatrix}1+m&\sqrt2\,n\\ \sqrt2\,n&1+m\end{pmatrix}.
+\]
+Consequently \(m\le1\) and \(2n^2\le(1+m)^2\). Nonnegative integrality leaves exactly three cases.
+\[
+\begin{array}{c|c|c|c}
+(m,n) & \dim N & \text{nonzero rows of }R & N\\ \hline
+(0,0)&3&(1,0,0),(0,1,0),(0,0,1)&\C^3\\
+(1,0)&6&(1,1,0),(0,0,1),(0,0,1)&M_2(\C)\oplus\C^2\\
+(1,1)&10&(1,1,1),(0,0,1)&M_3(\C)\oplus\C
+\end{array}
+\]
+Indeed the first two columns of \(R\) are coordinate vectors, equal if \(m=1\) and orthogonal otherwise. Their overlap with the last column and its squared length \(1+m\) fix the rest. No row is empty since \(\sum p_a=1\).
+
+\ttl{The two atoms at the spin vertex}
+In either case with \(m=1\), write \(q_a=z^\psi_{(a,a\psi)}\), \(p_\sigma=r+s\) for the two minimal projections of \(p_\sigma Np_\sigma\), and \(t=3\theta(r)\in(0,1)\). In the ten-dimensional case take \(r\) in \(M_3\). The element \(q_\sigma\) spans the centered line in that corner. In particular
+\[
+ r=t p_\sigma+\lambda q_\sigma,\qquad
+ \lambda(q_\sigma)_{rr}=1-t,\qquad \lambda(q_\sigma)_{ss}=-t .
+\]
+Here subscripts denote scalar entries on the two atoms. This holds for every choice of phase.
+
+\newpage
+\sect{04 \quad The obstruction}{A negative two-dimensional compression}
+Assume \((m,n)=(1,1)\). Label the coordinates of the matrix block \(1,\psi,r\), so \(p_1=E_{11}\), \(p_\psi=E_{\psi\psi}\), \(r=E_{rr}\). The last summand is generated by \(s\). The state vanishes on the off-diagonal matrix units by GNS orthogonality. Its density in \(M_3\) is \(\operatorname{diag}(1,1,t)/3\).
+
+Set
+\[
+ f=w^\sigma_{(1,\sigma),(\psi,\sigma)},\quad g=w^\psi_{\sigma\sigma},\quad
+ P_\pm=\tfrac12(e_{\sigma\sigma}\pm g).
+\]
+The product in \(M\) gives \(g=g^*\), \(g^2=e_{\sigma\sigma}\), and
+\[
+ ff^*=e_{1\psi},\qquad f^*f=P_-.
+\]
+In the second product the two paths from \(\sigma\) back to \(\sigma\) use distinct intermediate vertices \(1\) and \(\psi\). Their rows of \(F^{\sigma\sigma\sigma}_\sigma=2^{-1/2}
+ \left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)\)
+multiply entrywise to \((1/2,-1/2)\). This is the source of the minus sign. In a faithful representation of \(M\), take a unit vector \(\eta\in P_-\mathcal L\) and set \(\xi=f\eta\).
+
+\ttl{Three entries of the test}
+Use rows \((1,\psi)\) and \((r,r)\) of the Choi matrix for the matrix block, and group-leg vectors \(\xi,\eta\), respectively. Before weighting the entries are
+\begin{align*}
+ \langle\xi,T(p_1)_{\psi\psi}\xi\rangle&=1,\\
+ \langle\eta,T(r)_{rr}\eta\rangle
+ &=\langle\eta,[t e_{\sigma\sigma}+(1-t)g]\eta\rangle=2t-1,\\
+ \langle\xi,T(E_{1r})_{\psi r}\eta\rangle&=e^{\ii\gamma}.
+\end{align*}
+For the last identity, \(E_{1r}\) and \(E_{\psi r}\) span the two indicated spin path spaces. They have equal GNS norms \(\sqrt{t/3}\) and the two path ratios \(t_i\) coincide. Hence \(T(E_{1r})_{\psi r}=e^{\ii\gamma}f\) for some phase. Hermiticity fixes the other entry. The actual weighted compression is therefore
+\[
+ \boxed{K_{\rm sub}=\frac13\begin{pmatrix}
+ 1 & \sqrt t\,e^{\ii\gamma}\\
+ \sqrt t\,e^{-\ii\gamma}&t(2t-1)
+ \end{pmatrix},\qquad
+ \det K_{\rm sub}=-\frac{2t(1-t)}9<0.}
+\]
+This excludes spin for every faithful state. Even ordinary positivity of \(T\) fails. For \(X=(|1\rangle+|r\rangle)(\langle1|+\langle r|)\), compress \(T(X)\) onto \(\xi\otimes|\psi\rangle,\eta\otimes|r\rangle\). The path supports kill the other terms, leaving the same three unweighted entries. Their Hermitian completion has determinant \(2(t-1)<0\).
+
+\ttl{A numerical check with fixed weights}
+The two diagonal tests on page 5 apply to both candidates with \(m=1\), so one may first impose \(t=1/2\). The weighted compression then has smallest eigenvalue \((1-\sqrt3)/6\simeq -0.12200847\), independently of the phase. The determinant test at general \(t\) makes clear why one must keep track of faithfulness when a fitted density approaches a singular matrix.
+
+\newpage
+\sect{05 \quad Surviving solutions}{Multiplication, state and converse}
+For \((m,n)=(0,0)\) the projections \(p_a\) already span \(N=\C^3\), with \(\theta(p_a)=1/3\) and \(T(p_a)=\sum_c e_{ac}\otimes p_c\).
+
+For \((m,n)=(1,0)\), use the decomposition on page 3. Compressing \(T(r)\) on the first atom and \(T(s)\) on the second, each with group-leg projection \(P_-\), gives \(2t-1\ge0\) and \(1-2t\ge0\), respectively. Thus \(t=1/2\). Orthogonality to the unit and the GNS norms make \(q_\sigma=(1,-1)\) on the scalar blocks, up to a common fermion phase. Choose that phase as indicated. Now \(q_\sigma=q_\sigma^*\). Positivity implies \(T(q_\sigma)^*=T(q_\sigma)\). Comparing the three coefficients \(w^\psi_{\sigma b}\) gives \(q_a^*=q_{\tau(a)}\), where \(\tau\) exchanges \(1\) with \(\psi\) and fixes \(\sigma\). The norms fix \(q_1=E_{12}\), \(q_\psi=E_{21}\) up to diagonal unitary conjugation.
+
+In either case put \(z_a^{\vac}=p_a\) and include \(z_a^\psi=q_a\) only in the second case. For the available labels \(x,y\in\{\vac,\psi\}\), the complete answer is
+\[
+ z_a^x z_c^y=\delta_{c,ax}z_a^{xy},\qquad
+ (z_a^x)^*=z_{ax}^x,\qquad
+ \alpha(z_a^x)=\sum_b w^x_{ab}\otimes z_b^x,\qquad
+ \theta(z_a^x)=\tfrac13\delta_{x,\vac}.
+\]
+For the free boundary this means \(\theta(A,u,v)=\Tr(A)/3+(u+v)/6\). The row sums \(z_a^x\mapsto\sum_b w^x_{ab}\) give a unital embedding into \(M\), since \(w^x_{ab}w^y_{cd}=\delta_{c,ax}\delta_{d,bx}w^{xy}_{ab}\). The coaction is the restricted coproduct. This proves the weak unit, coassociativity, multiplicativity, adjoint and positivity conditions. The Haar average is \(\theta(\cdot)1\), so both solutions are ergodic.
+
+\ttl{The finite bound on page 1}
+For \(Z=\sum_{x,i,j} Z^x_{ij}w^x_{ij}\), direct evaluation using the vacuum fusion column and the counit gives
+\[
+ \varphi(Z^*Z)=\sum_{x,i,j}\frac{|Z^x_{ij}|^2}{3d_x t_i},\qquad
+ \eps(Z^*Z)=\sum_a\left|\sum_{x,i=(a,b)} Z^x_{ii}\right|^2 .
+\]
+Weighted Cauchy--Schwarz gives the bound since \(\sum_{x,i=(a,b)}3d_xt_i=3\sum_x d_x^2=12\). The code verifies these two Gram matrices, the spin compression, and every Choi block of both solutions.
+
+\small
+\textbf{Conventions and references.} L. Vainerman and J.-M. Vallin, \href{https://mfat.imath.kiev.ua/article/2017/01/mfat_2017_01_949.pdf}{Tannaka--Krein reconstruction for coactions of finite quantum groupoids} (2017), \S3, uses right coactions. M.-D. Choi, \href{https://doi.org/10.1016/0024-3795(75)90075-0}{Completely positive linear maps on complex matrices} (1975). The classification above uses no classification theorem for actions.
+\end{document}

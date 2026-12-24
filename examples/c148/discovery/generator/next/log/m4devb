@@ -1,0 +1,28 @@
+1.1481 4 24 28 lift seed [17.10415 17.37693 17.62178 18.16437 18.34187 18.60389 18.75892 19.1988 ] anti 1 False
+1.1481 4 24 28 1e-10 drop False score95.02496 signed0.484769 common0.3522751 h18.16698 steps88 shift4.75e-09
+1.1481 4 24 28 1e-11 drop False score119.4701 signed0.3572449 common0.2368006 h18.16855 steps88 shift4.66e-09
+1.1481 4 24 28 1e-12 drop False score215.6033 signed0.346512 common0.2364136 h18.16869 steps45 shift4.67e-09
+1.1481 4 24 28 1e-10 drop True score95.28803 signed0 common0 h18.16437 steps18 shift4.74e-09
+1.1481 4 24 28 1e-11 drop True score120.6757 signed0 common0 h18.16437 steps13 shift4.67e-09
+1.1481 4 24 28 1e-12 drop True score221.3388 signed0 common0 h18.16437 steps14 shift4.68e-09
+1.1481 4 24 32 lift seed [17.10415 17.37693 17.62178 18.16437 18.34187 18.60389 18.75892 19.1988 ] anti 1 False
+1.1481 4 24 32 1e-10 drop False score100.8869 signed0.4816158 common0.3379465 h18.16762 steps88 shift4.76e-09
+1.1481 4 24 32 1e-11 drop False score128.3325 signed0.3295899 common0.2107778 h18.16917 steps88 shift4.65e-09
+1.1481 4 24 32 1e-12 drop False score235.1167 signed0.3070302 common0.2060426 h18.16889 steps48 shift4.68e-09
+1.1481 4 24 32 1e-10 drop True score101.393 signed0 common0 h18.16437 steps17 shift4.74e-09
+1.1481 4 24 32 1e-11 drop True score129.5362 signed0 common0 h18.16437 steps14 shift4.67e-09
+1.1481 4 24 32 1e-12 drop True score240.465 signed0 common0 h18.16437 steps13 shift4.69e-09
+1.15 4 24 28 lift seed [17.06267 17.31994 17.50115 17.99561 18.34143 18.54894 18.70897 19.14866] anti 1 False
+1.15 4 24 28 1e-10 drop False score92.48159 signed23.13039 common12.405 h17.9949 steps34 shift5.33e-09
+1.15 4 24 28 1e-11 drop False score98.6106 signed23.12957 common12.40488 h17.99497 steps13 shift5.28e-09
+1.15 4 24 28 1e-12 drop False score101.5547 signed23.13164 common12.40586 h17.99501 steps16 shift5.28e-09
+1.15 4 24 28 1e-10 drop True score4861.258 signed0 common0 h17.99561 steps56 shift7.11e-08
+1.15 4 24 28 1e-11 drop True score7175.034 signed0 common0 h17.99561 steps59 shift3.94e-09
+1.15 4 24 28 1e-12 drop True score10715.42 signed0 common0 h17.99561 steps51 shift5.6e-09
+1.15 4 24 32 lift seed [17.06267 17.31994 17.50115 17.99561 18.34143 18.54894 18.70897 19.14866] anti 1 False
+1.15 4 24 32 1e-10 drop False score98.48601 signed23.13922 common12.41241 h17.99495 steps37 shift5.29e-09
+1.15 4 24 32 1e-11 drop False score106.2681 signed23.13413 common12.40769 h17.99501 steps15 shift5.27e-09
+1.15 4 24 32 1e-12 drop False score110.8268 signed23.13145 common12.40551 h17.995 steps14 shift5.28e-09
+1.15 4 24 32 1e-10 drop True score5206.231 signed0 common0 h17.99561 steps58 shift7.54e-08
+1.15 4 24 32 1e-11 drop True score7871.113 signed0 common0 h17.99561 steps58 shift3e-09
+1.15 4 24 32 1e-12 drop True score11649.35 signed0 common0 h17.99561 steps57 shift5.39e-09

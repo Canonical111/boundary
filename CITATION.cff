@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using these data or the numerical example."
+type: dataset
+title: "Numerical companion to New irrational 2d CFTs from boundary bootstrap"
+authors:
+  - family-names: Mazáč
+    given-names: Dalimil
+  - family-names: Zheng
+    given-names: Zechuan
+repository-code: "https://github.com/Canonical111/boundary"
+license: MIT
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Mazáč
+      given-names: Dalimil
+    - family-names: Zheng
+      given-names: Zechuan
+  title: "New irrational 2d CFTs from boundary bootstrap"
+  year: 2026
+  notes: "Manuscript in preparation."

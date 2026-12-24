@@ -1,0 +1,6 @@
+run,chi,model,role,nlast,nvalues,c_min,c_median,c_max,ntilt,tilt_min,tilt_median,tilt_max
+t9,16,graph 9,low rank,21,5,1.14999032,1.15023658,1.15083521,2,1.14780409,1.14783518,1.14786628
+h9,24,graph 9,main,26,8,1.14819233,1.14839211,1.14906676,8,1.14876476,1.14889905,1.14896471
+b9,28,graph 9,main,22,6,1.14725698,1.14797634,1.1495236,10,1.14863108,1.14890345,1.14913941
+fixed28,28,graph 9 fixed,fixed weights,12,2,1.14174519,1.14389714,1.14604909,0,,,
+fixed36,36,graph 9 fixed,fixed weights,10,0,,,,0,,,

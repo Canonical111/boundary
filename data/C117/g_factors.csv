@@ -1,0 +1,9 @@
+fit,X,preserves_g,g0,partner
+tylink3,A,True,0.5153960286548362,
+tylink3,B,False,0.3644400268584509,A
+tylink3,C,False,0.45769502847113286,D
+tylink3,D,True,0.6472785166946159,
+tylink3,E,False,0.6537211005177892,G
+tylink3,F,False,0.6306978434126719,H
+tylink3,G,True,0.9245012463617228,
+tylink3,H,True,0.8919414439136631,

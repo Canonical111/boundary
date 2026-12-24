@@ -1,0 +1,6 @@
+theory,c_work,status,scalar_count_Delta_lt_2,internal_symmetry,interpretation
+C117,1.11752526217,primary,11,Z2 and likely Ising duality,Self-orbifold conjecture. Narrow bounds require the 245-orbit premise.
+C148,1.14810343,primary,13,No nontrivial sign action seen on relevant scalars,Heavier tensors have positivity problems.
+X,1.16207792,primary,13,Integer-spin SU(2)_7 line category proposed,One relevant singlet. Ordinary nontrivial lines excluded conditionally.
+T,1.1713545,primary,13,Z2,Parent. Eight invariant and five odd.
+T_gauged,1.1713545,partner,15,Quantum Z2,Eight invariant and seven projected twisted.

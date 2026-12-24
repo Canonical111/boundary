@@ -1,0 +1,12 @@
+UV,UV_reference_c,IR_target,IR_reference_c,calculation,model,estimated_end_c,relevant_at_estimated_end,notes
+PF5,8/7,C117,1.11752526217,forward,quadratic mixed,1.106733,11,"six even, five odd"
+PF5,8/7,C117,1.11752526217,forward,cubic mixed,1.119257,11,"odd rank 5 too high, RMS 0.08073"
+PF5/C,8/7,C117,1.11752526217,forward,cubic invariant and linear twist response,1.119257,11,"same even trajectory, fifth twist too high"
+C148,1.14810343,PF5/C,8/7,forward,quadratic 13,1.146062,12,tuned short branch
+C148,1.14810343,PF5/C,8/7,forward,cubic trajectory,1.145609,,48 percent of desired drop
+C148,1.14810343,PF5/C,8/7,forward,coupled cubic 13 flat,1.145971,12,incorrect middle splitting
+C148,1.14810343,PF5/C,8/7,forward,coupled cubic 13 linear metric,1.146007,12,tangent 2.20715
+C148,1.14810343,PF5/C,8/7,forward,14 leading response,1.143662,12,leading improvement unstable
+C148,1.14810343,PF5/C,8/7,forward,14 full cubic,1.137909,12,"overshoot, tangent 2.55858"
+C148,1.14810343,PF5/C,8/7,reverse,one coupling,1.144342,,predicts UV charge
+C148,1.14810343,PF5/C,8/7,reverse,partial cubic 15,1.146181,13,"predicts UV charge, tangent 1.92076"

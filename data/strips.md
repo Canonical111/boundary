@@ -1,0 +1,21 @@
+# Boundary spectra and changing fields
+
+A strip has a boundary condition at each end. With the same end $a$ on both sides the strip describes operators living on that boundary. With distinct ends $a,b$ it describes operators changing one boundary condition into the other. The lowest $ab$ weight need not be zero. A low weight in this channel does not by itself indicate an instability of either boundary.
+
+The [summary](boundaries.csv) lists the vacuum overlap $g$ and the first nonidentity self weight for each fitted end or symmetry representative. Labels such as A are local to a theory. The following tables give additional levels and selected ordered vertices. Coverage varies by fit. A missing level or coupling should not be read as zero.
+
+| Theory | Strip levels | Further data |
+|---|---|---|
+| C117 | [Joint self and changing spectra](C117/strips.csv), [changing fields with explicit image labels](C117/changing_levels.csv) | [Vacuum overlaps](C117/g_factors.csv), [one-points](C117/one_points.csv), [bulk-to-boundary coefficients](C117/bulk_boundary.csv), [selected ordered AB₊ vertices](C117/changing_vertices.csv) |
+| C148 | [A through E](C148/gx232_edges.csv), [G, H and J](C148/parity_levels.csv), [changing levels](C148/changing_levels.csv) | [Ordered vertices](C148/changing_vertices.csv), [G, H and J parity vertices](C148/parity_opes.csv), [one-points](C148/one_points.csv) |
+| X | [Self and changing levels](X/exact_open.csv) | [Vertices](X/exact_network.csv), [line images](X/exact_open_boundaries.csv) |
+| T and T_gauged | [Self and changing levels on both sides](T/strips.csv) | [Triangle comparisons](T/main_transfer.csv), [parent cyclic vertices](T/xupgplus_levels.csv), [orbifold cyclic vertices](T/xuogfloor2_levels.csv), [tests on omitted words](T/holdout_summary.csv), [bulk-to-boundary coefficients](T/bulk_boundary.csv) |
+
+## Reading the indices
+
+* **C117.** The joint fit is `tylink3`. A self strip starts at its first nonidentity primary. Use the separate `sector` column in the changing-level table for explicit ± labels. Its `source` field records the original fit label. The first A to B₊ weight is about 0.556235. In the selected AB₊ vertices, `aa_probe` labels the A self insertion, `ab_slot` labels the changing ket and the changing bra is the ground field. The independent fixed-A inputs come from three- and four-probe fits. Read `real` and `imag` together in the fit's phase convention. The last two boundary triples in the [results](../docs/results.md) remain tentative.
+* **C148.** In `changing_levels.csv` the index zero is the changing ground field. For example, CH_0 has weight about 0.072768. Join the `field` label to `field1`, `field2` and `field3` of the vertex table. The coefficient `T` uses unit metric on the undivided disk. Converting the normalization for a self field on $a$ introduces a factor $\sqrt{g_a}$. Keep the ordering and phase conventions when comparing entries. The columns for alternative fits describe sensitivity to the truncation.
+* **X.** Use `h_common` for tied levels. For example, `AA.1 AB.0 AB.0` gives the strip and slot for each insertion. The vertex columns `real` and `imag` specify a complex coefficient. The filenames beginning with `exact` refer to imposed line relations.
+* **T and T_gauged.** Use `sector` together with `edge`. The label `parent` denotes T and `orbifold` denotes the projected theory. In the triangle table the latter is abbreviated to `orb`. The first weight `h1` is the first nonidentity primary on a self strip or the ground primary on a changing strip. The triangle table compares magnitudes and ratios for selected triples. The cyclic-fit tables give `re` and `im` for two opposite-changing insertions and one self insertion, indexed by `edge`, `m` and intermediate boundary `via`. They use fixed input weights and separately fitted amplitudes, with $g_A=1$ for the parent and $g_Q=1$ for the orbifold. Orientation reversal conjugates the coefficient. It is not a complete signed tensor. See [gauging checks](T/README.md) for the limitations of these reconstructions.
+
+Boundary vertices carry the ordering of the insertions and the intermediate strip labels. Sorting their indices as for three bulk scalars would generally lose information.
