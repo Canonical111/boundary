@@ -476,12 +476,12 @@ This is interesting because the numerical continuation became substantially more
 
 There is, however, an interesting pattern. The parafermion sequence begins
 
-$$
+```math
 \begin{array}{c|ccccc}
 k&3&4&5&6&7\\ \hline
 c&4/5&1&8/7&5/4&4/3
 \end{array}
-$$
+```
 
 The interval $1<c<1.2$ contains exactly one member of this sequence, namely 8/7. That is also where our large-gap search found its strongest stable solution.
 
