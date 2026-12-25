@@ -55,7 +55,7 @@ I saved the timestamped prediction before opening `after_fit/`. The leading visi
 
 ### 23:11:24 CET · Assistant progress
 
-The blind fit matches all six positive reference weights through 12 for the $Z_5$ parafermion vacuum. The two scored squared couplings differ by $2.4\times10^{-8}$ and $2.8\times10^{-6}$. The even projection also matches the orbifold list, but it comes from the same fit. I’ll treat the fractional example as a separate transfer test and scan nearby central charges.
+The blind fit matches all six positive reference weights through 12 for the $Z_5$ parafermion vacuum. The two scored squared couplings differ by 2.4 × 10⁻⁸ and 2.8 × 10⁻⁶. The even projection also matches the orbifold list, but it comes from the same fit. I’ll treat the fractional example as a separate transfer test and scan nearby central charges.
 
 ### 23:13:48 CET · Assistant progress
 
@@ -63,15 +63,15 @@ The fractional transfer search found 0.28571428 and 1.28571427 using the fitted 
 
 ### 23:17:43 CET · Assistant progress
 
-With the entire alternating product $XYXY$ withheld, the parent fit predicted it to $4.9\times10^{-7}$ on fresh cross-ratios. The direct quantum-group integrals are less precise. Their residuals vary with how many heavy states I include, so I’m reporting that variation separately from quadrature error.
+With the entire alternating product $XYXY$ withheld, the parent fit predicted it to 4.9 × 10⁻⁷ on fresh cross-ratios. The direct quantum-group integrals are less precise. Their residuals vary with how many heavy states I include, so I’m reporting that variation separately from quadrature error.
 
 ### 23:18:26 CET · Assistant progress
 
-The nearby-charge scan is showing a sharp loss of agreement away from $8/7$. I’m testing whether extra states can repair it. I’ll also use the PDF skill to package the spectrum, residual plots, and limitations alongside the runnable code and CSVs.
+The nearby-charge scan is showing a sharp loss of agreement away from 8/7. I’m testing whether extra states can repair it. I’ll also use the PDF skill to package the spectrum, residual plots, and limitations alongside the runnable code and CSVs.
 
 ### 23:39:13 CET · Assistant progress
 
-The strongest nearby trial was at $c=1.18$. It passed the two-field tests, including fresh quantum-group packets. When I used the inferred weight near 5 as a third external field, its residual jumped to 0.37. The same test gave about $10^{-7}$ at $8/7$. I’ll check whether refitting the low couplings can rescue it.
+The strongest nearby trial was at $c=1.18$. It passed the two-field tests, including fresh quantum-group packets. When I used the inferred weight near 5 as a third external field, its residual jumped to 0.37. The same test gave about 10⁻⁷ at 8/7. I’ll check whether refitting the low couplings can rescue it.
 
 ### 23:41:24 CET · Assistant progress
 
@@ -79,7 +79,7 @@ Refitting all four low couplings rescued the three-field equations at $c=1.18$. 
 
 ### 23:46:06 CET · Assistant progress
 
-The fourth-field test rules out the $c=1.18$ fit within the tested spectrum. Its residual stayed above 0.18 even after I added many possible exchanges and relaxed the coupling constraints. The calibrated example reached about $10^{-6}$. I’m checking a second known central charge to see how well that diagnostic transfers.
+The fourth-field test rules out the $c=1.18$ fit within the tested spectrum. Its residual stayed above 0.18 even after I added many possible exchanges and relaxed the coupling constraints. The calibrated example reached about 10⁻⁶. I’m checking a second known central charge to see how well that diagnostic transfers.
 
 ### 23:49:07 CET · Assistant progress
 
@@ -87,11 +87,11 @@ The fourth-field test also found a low residual near $c=5/4$. A higher-order ref
 
 ### 23:50:30 CET · Assistant progress
 
-The fractional fit kept two nearby weights around $5.285714$ when I let them move separately. Removing one raised the worst point error from about $10^{-9}$ to $10^{-2}$. I’ll now test whether the same couplings work when the weight-three field also appears as an external probe.
+The fractional fit kept two nearby weights around 5.285714 when I let them move separately. Removing one raised the worst point error from about 10⁻⁹ to 10⁻². I’ll now test whether the same couplings work when the weight-three field also appears as an external probe.
 
 ### 23:52:06 CET · Assistant progress
 
-With the weight-three field promoted, the fractional fit predicted the parent’s squared coupling $24.2083554$ within $4.7\times10^{-7}$. One nearly vanishing product still had a large relative error. I’m preserving its raw terms and the stronger assumptions that reduced that error.
+With the weight-three field promoted, the fractional fit predicted the parent’s squared coupling 24.2083554 within 4.7 × 10⁻⁷. One nearly vanishing product still had a large relative error. I’m preserving its raw terms and the stronger assumptions that reduced that error.
 
 ### 23:53:20 CET · Assistant progress
 
@@ -125,7 +125,7 @@ The separate blind run reproduced all six reported weights and the three low cou
 
 ### 00:08:30 CET · Assistant progress
 
-The higher-order fit failed when I promoted each of three extra exchanges in turn. Its residuals were 0.14–0.22, compared with about $10^{-6}$ for the known controls. I’ll report $c=1.18$ as a failed candidate and include the fitted tensors so the comparison can be checked.
+The higher-order fit failed when I promoted each of three extra exchanges in turn. Its residuals were 0.14–0.22, compared with about 10⁻⁶ for the known controls. I’ll report $c=1.18$ as a failed candidate and include the fitted tensors so the comparison can be checked.
 
 ### 00:10:37 CET · Assistant progress
 
@@ -141,7 +141,7 @@ I found two places where a stricter comparison would help. I’m repeating the f
 
 ### 00:15:55 CET · Assistant progress
 
-The stricter checks support the same conclusion. Removing the second fractional direction still raised the best error to $4.29\times10^{-4}$, and the five-probe control stayed below $10^{-5}$ on fresh points after pruning. I also verified the channel sums for all 83 packet files.
+The stricter checks support the same conclusion. Removing the second fractional direction still raised the best error to 4.29 × 10⁻⁴, and the five-probe control stayed below 10⁻⁵ on fresh points after pruning. I also verified the channel sums for all 83 packet files.
 
 ### 00:19:03 CET · Assistant progress
 
@@ -151,15 +151,15 @@ I let all nine new fifth-field couplings vary while keeping the original four-fi
 
 | $c$ | Recovered positive primary weights | Multiplicity evidence | Max spread, cutoffs / restarts | Fixed inputs |
 |---|---|---|---|---|
-| $8/7$ | 2.99999998, 3.99999999, 5.00000001, 7.99999997, 9.99999993, 11.99999995 | One visible direction each | $8.26\times10^{-6}$ / 0.00223 | Sparse spacing and parity, no positive weights supplied |
-| $8/7$ | 4, 8, 10, 12 | One visible direction each | $8.26\times10^{-6}$ / 0.00223 | Even projection of first fit |
-| $8/7$ | 0.28571428, 1.28571428, 3, 3.28571429, 4, 5, 5.28571426 | Two directions near 5.28571426 | $1.75\times10^{-5}$ / 0.00260 | Post-score transfer, followed by releasing the weights |
-| 1.18 | Approximately 3, 4, 5, 6, 7, 8 | Unresolved | $5.19\times10^{-7}$ / 0.0454 | Two-probe continuation |
-| $5/4$ | 3, 4, 5, 6 | Unresolved | Fixed | Higher-charge control |
+| 8/7 | 2.99999998, 3.99999999, 5.00000001, 7.99999997, 9.99999993, 11.99999995 | One visible direction each | 8.26 × 10⁻⁶ / 0.00223 | Sparse spacing and parity, no positive weights supplied |
+| 8/7 | 4, 8, 10, 12 | One visible direction each | 8.26 × 10⁻⁶ / 0.00223 | Even projection of first fit |
+| 8/7 | 0.28571428, 1.28571428, 3, 3.28571429, 4, 5, 5.28571426 | Two directions near 5.28571426 | 1.75 × 10⁻⁵ / 0.00260 | Post-score transfer, followed by releasing the weights |
+| 1.18 | Approximately 3, 4, 5, 6, 7, 8 | Unresolved | 5.19 × 10⁻⁷ / 0.0454 | Two-probe continuation |
+| 5/4 | 3, 4, 5, 6 | Unresolved | Fixed | Higher-charge control |
 
 The vacuum has multiplicity one by construction. The spreads measure numerical sensitivity within each branch. The weight near 12 in the first fit was tied to the fitted spacing.
 
-**The blind rediscovery succeeded.** At $c=8/7$, all six low weights agree with the starter's parafermion vacuum spectrum to within $6.63\times10^{-8}$. I saved the timestamped prediction (`results/blind/sealed_20261220T221051Z.json`) before opening `after_fit`. A separate clean rerun without the scoring folder reproduced the selected spectrum exactly.
+**The blind rediscovery succeeded.** At $c=8/7$, all six low weights agree with the starter's parafermion vacuum spectrum to within 6.63 × 10⁻⁸. I saved the timestamped prediction (`results/blind/sealed_20261220T221051Z.json`) before opening `after_fit`. A separate clean rerun without the scoring folder reproduced the selected spectrum exactly.
 
 #### What the method predicted
 
@@ -167,20 +167,20 @@ The shared multiplication approach won over the matrix-action pilot. Its common 
 
 | Independent check | Result |
 |---|---:|
-| $\lvert C_{444}\rvert^2$ | 1.2892024116, absolute error $2.42\times10^{-8}$ |
-| $\sum\lvert C_{448}\rvert^2$ | 86.4809205951, absolute error $2.75\times10^{-6}$ |
-| Alternating XYXY product omitted from refitting after support selection | Worst normalized error $4.87\times10^{-7}$ across 11 fresh points |
-| Direct quantum-group XXYY packet using the starter kernels | Normalized error $1.35\times10^{-4}$ |
+| $\lvert C_{444}\rvert^2$ | 1.2892024116, absolute error 2.42 × 10⁻⁸ |
+| $\sum\lvert C_{448}\rvert^2$ | 86.4809205951, absolute error 2.75 × 10⁻⁶ |
+| Alternating XYXY product omitted from refitting after support selection | Worst normalized error 4.87 × 10⁻⁷ across 11 fresh points |
+| Direct quantum-group XXYY packet using the starter kernels | Normalized error 1.35 × 10⁻⁴ |
 
-The fractional transfer also strongly supports a second direction near $37/7$. Removing it increased the best refitted point error from $2.27\times10^{-9}$ to $4.29\times10^{-4}$. Exact degeneracy and full multiplicities remain unresolved.
+The fractional transfer also strongly supports a second direction near 37/7. Removing it increased the best refitted point error from 2.27 × 10⁻⁹ to 4.29 × 10⁻⁴. Exact degeneracy and full multiplicities remain unresolved.
 
 The matrix-action pilot failed positivity on unseen probes even after increasing the matrix dimension.
 
 #### Strongest prospective candidate
 
-**No new quantum boundary space was established.** The most promising branch was $c=1.18$. A denser four-probe multiplication achieved a worst point error of $4.65\times10^{-10}$, but promoting an additional inferred state exposed a substantial inconsistency.
+**No new quantum boundary space was established.** The most promising branch was $c=1.18$. A denser four-probe multiplication achieved a worst point error of 4.65 × 10⁻¹⁰, but promoting an additional inferred state exposed a substantial inconsistency.
 
-Even allowing all nine new fifth-field couplings to vary, while retaining the original four-field couplings, left a residual of **0.179**. The analogous five-probe controls at $8/7$ and $5/4$ reached approximately $3\times10^{-6}$ and $2\times10^{-6}$. This challenges the fitted extension while leaving other solutions at $c=1.18$ open.
+Even allowing all nine new fifth-field couplings to vary, while retaining the original four-field couplings, left a residual of **0.179**. The analogous five-probe controls at 8/7 and 5/4 reached approximately 3 × 10⁻⁶ and 2 × 10⁻⁶. This challenges the fitted extension while leaving other solutions at $c=1.18$ open.
 
 #### Research deliverables
 
@@ -264,12 +264,12 @@ I saved the prediction before opening the starter's `after_fit` directory.
 
 | Numerical prediction | Known weight | Absolute error |
 |---:|---:|---:|
-| 2.9999999834 | 3 | $1.66\times10^{-8}$ |
-| 3.9999999898 | 4 | $1.02\times10^{-8}$ |
-| 5.0000000052 | 5 | $5.18\times10^{-9}$ |
-| 7.9999999678 | 8 | $3.22\times10^{-8}$ |
-| 9.9999999338 | 10 | $6.62\times10^{-8}$ |
-| 11.9999999515 | 12 | $4.85\times10^{-8}$ |
+| 2.9999999834 | 3 | 1.66 × 10⁻⁸ |
+| 3.9999999898 | 4 | 1.02 × 10⁻⁸ |
+| 5.0000000052 | 5 | 5.18 × 10⁻⁹ |
+| 7.9999999678 | 8 | 3.22 × 10⁻⁸ |
+| 9.9999999338 | 10 | 6.62 × 10⁻⁸ |
+| 11.9999999515 | 12 | 4.85 × 10⁻⁸ |
 
 **Every distinct positive primary weight through 12 matched.** The last weight was tied to the fitted spacing. The others were individually movable.
 
@@ -306,7 +306,7 @@ $$
 
 over eleven fresh real and complex evaluation points.
 
-The direct quantum-group calculation also worked. For a Gaussian $XXYY$ packet, two different numerical integration grids gave normalized associativity defects of $0.000135096$ and $0.000135090$.
+The direct quantum-group calculation also worked. For a Gaussian $XXYY$ packet, two different numerical integration grids gave normalized associativity defects of 0.000135096 and 0.000135090.
 
 This agreement between quadratures indicates that the remaining discrepancy is dominated by the truncated multiplication or spectral tail.
 
@@ -322,18 +322,18 @@ I obtained the following spectrum.
 
 | Numerical result | Known value |
 |---:|---:|
-| 0.28571428 | $2/7$ |
-| 1.28571428 | $9/7$ |
-| 3.00000000 | $3$ |
-| 3.28571429 | $23/7$ |
-| 4.00000000 | $4$ |
-| 5.00000001 | $5$ |
-| 5.28571425 | $37/7$ |
-| 5.28571426 | $37/7$ |
+| 0.28571428 | 2/7 |
+| 1.28571428 | 9/7 |
+| 3.00000000 | 3 |
+| 3.28571429 | 23/7 |
+| 4.00000000 | 4 |
+| 5.00000001 | 5 |
+| 5.28571425 | 37/7 |
+| 5.28571426 | 37/7 |
 
-The most interesting feature was the apparent doublet at $37/7$.
+The most interesting feature was the apparent doublet at 37/7.
 
-The optimizer identified two different coupling directions, one in an even sector and another in an imaginary odd sector. Removing the latter and reoptimizing the remaining weights increased the best point error from $2.27\times10^{-9}$ to $4.29\times10^{-4}$.
+The optimizer identified two different coupling directions, one in an even sector and another in an imaginary odd sector. Removing the latter and reoptimizing the remaining weights increased the best point error from 2.27 × 10⁻⁹ to 4.29 × 10⁻⁴.
 
 That is strong numerical evidence for two directions. Exact degeneracy remains unresolved.
 
@@ -356,13 +356,13 @@ I then systematically promoted inferred intermediate states to external fields. 
 | Test at $c=1.18$ | Outcome |
 |---|---|
 | Two external fields | Excellent fit, weaker withheld-product prediction |
-| Three external fields | Point error $1.38\times10^{-9}$ |
+| Three external fields | Point error 1.38 × 10⁻⁹ |
 | Four fields, sparse spectrum | Failed |
-| Four fields, expanded spectrum | Point error $4.65\times10^{-10}$ |
+| Four fields, expanded spectrum | Point error 4.65 × 10⁻¹⁰ |
 | Five fields, expanded spectrum | Failed |
 | Five fields, nine additional adjustable couplings | Still failed |
 
-The final five-field relaxed residual was approximately $0.179$. Comparable tests on the known $8/7$ and $5/4$ solutions achieved residuals around $3\times10^{-6}$ and $2\times10^{-6}$.
+The final five-field relaxed residual was approximately 0.179. Comparable tests on the known 8/7 and 5/4 solutions achieved residuals around 3 × 10⁻⁶ and 2 × 10⁻⁶.
 
 These are derivative residuals, measured differently from the point errors in the table.
 
@@ -416,11 +416,11 @@ I’ll check the boundary labels against the starter’s scoring data and the li
 
 | $c$ | Recovered spectrum | Known identification | Confidence |
 |---|---|---|---|
-| $8/7$ | $0,3,4,5,8,10,12,\ldots$ | $\mathbb Z_5$ parafermion vacuum boundary | Very high |
-| $8/7$ | $0,4,8,10,12,\ldots$ | Charge-conjugation orbifold vacuum boundary | High, conditional on projection |
-| $8/7$ | $0,\frac27,\frac97,3,\frac{23}7,4,5,\frac{37}7,\frac{37}7,\ldots$ | $\mathbb Z_5$ parafermion Cardy boundary $(j,n)=(\frac12,1)$ | High |
-| $5/4$ | $0,3,4,5,6,\ldots$ | $\mathbb Z_6$ parafermion vacuum boundary | High, fixed-weight control |
-| $1.18$ | $0,3,4,5,6,7,8,\ldots$ | Unidentified | Failed higher-product tests |
+| 8/7 | $0,3,4,5,8,10,12,\ldots$ | $\mathbb Z_5$ parafermion vacuum boundary | Very high |
+| 8/7 | $0,4,8,10,12,\ldots$ | Charge-conjugation orbifold vacuum boundary | High, conditional on projection |
+| 8/7 | $0,\frac27,\frac97,3,\frac{23}7,4,5,\frac{37}7,\frac{37}7,\ldots$ | $\mathbb Z_5$ parafermion Cardy boundary $(j,n)=(\frac12,1)$ | High |
+| 5/4 | $0,3,4,5,6,\ldots$ | $\mathbb Z_6$ parafermion vacuum boundary | High, fixed-weight control |
+| 1.18 | $0,3,4,5,6,7,8,\ldots$ | Unidentified | Failed higher-product tests |
 
 #### 1. The large-gap solution is the $W_5$ minimal model
 
@@ -458,15 +458,15 @@ $$
 h_{1,0}=\frac{1(1+1)}{5+2}=\frac27.
 $$
 
-Its Virasoro decomposition explains the entire fractional sequence we recovered, including the multiplicity two at $37/7$.
+Its Virasoro decomposition explains the entire fractional sequence we recovered, including the multiplicity two at 37/7.
 
 This is a standard A-type parafermion boundary, described in [Maldacena, Moore and Seiberg, sections 2–3](https://arxiv.org/abs/hep-th/0105038).
 
 There is an identification ambiguity here. Symmetry-related Cardy boundaries have identical self-spectra, so our measurements cannot determine the particular representative of the symmetry orbit.
 
-#### 3. The $5/4$ solution belongs to the same family
+#### 3. The 5/4 solution belongs to the same family
 
-Taking $k=6$ gives $c=5/4$. The recovered couplings agree with the known $W_6$ values to within $3.4\times10^{-7}$.
+Taking $k=6$ gives $c=5/4$. The recovered couplings agree with the known $W_6$ values to within 3.4 × 10⁻⁷.
 
 This is interesting because the numerical continuation became substantially more consistent near precisely this central charge.
 
@@ -483,9 +483,9 @@ c&4/5&1&8/7&5/4&4/3
 \end{array}
 $$
 
-The interval $1<c<1.2$ contains exactly one member of this sequence, namely $8/7$. That is also where our large-gap search found its strongest stable solution.
+The interval $1<c<1.2$ contains exactly one member of this sequence, namely 8/7. That is also where our large-gap search found its strongest stable solution.
 
-I suspect that the sparsity and parity assumptions in the search strongly favor extended chiral algebras of this type. The failure of the continuation at $1.18$ may reflect the difficulty of continuing these algebras away from their allowed unitary values.
+I suspect that the sparsity and parity assumptions in the search strongly favor extended chiral algebras of this type. The failure of the continuation at 1.18 may reflect the difficulty of continuing these algebras away from their allowed unitary values.
 
 That is a hypothesis worth testing. We have no numerical exclusion of other boundary spaces at those central charges.
 
@@ -521,7 +521,7 @@ I randomized the starting values over the following ranges.
 
 | Parameter | Input |
 |---|---|
-| External weight $x$ | Several intervals covering $0.04$ to $5.25$ |
+| External weight $x$ | Several intervals covering 0.04 to 5.25 |
 | First exchange $y$ | Initially between $0.72x$ and $1.68x+1$ |
 | Spacing $D$ | Variable lower bounds between 1.41 and 1.88, upper bound 2.83 |
 | Exchange strengths | Unknown, nonnegative |
@@ -603,11 +603,11 @@ Those involved even more prior information.
 
 | Solution | Spectral information supplied |
 |---|---|
-| Parafermion vacuum at $8/7$ | Unknown arithmetic progression, sparsity, parity, manually selected omissions and rank restrictions |
-| Orbifold vacuum at $8/7$ | Even projection of the preceding solution |
-| Fractional boundary at $8/7$ | Previously recovered parent spectrum, its spacing and a half-spacing offset for the new sequence. The scoring examples had already been inspected |
-| Vacuum at $5/4$ | Inherited, fixed low weights |
-| Candidate at $1.18$ | Continuation of the previously discovered spectral pattern, followed by expanded support |
+| Parafermion vacuum at 8/7 | Unknown arithmetic progression, sparsity, parity, manually selected omissions and rank restrictions |
+| Orbifold vacuum at 8/7 | Even projection of the preceding solution |
+| Fractional boundary at 8/7 | Previously recovered parent spectrum, its spacing and a half-spacing offset for the new sequence. The scoring examples had already been inspected |
+| Vacuum at 5/4 | Inherited, fixed low weights |
+| Candidate at 1.18 | Continuation of the previously discovered spectral pattern, followed by expanded support |
 
 Only the first search was conducted before inspecting the scoring data. I preserved that prediction in the timestamped record (`results/blind/sealed_20261220T221051Z.json`).
 
@@ -669,7 +669,7 @@ The first three-probe scan finished 1,024 random starts. Some of the smallest er
 
 ### 06:30:49 CET · Assistant progress
 
-The continuum control reproduced a crossed vacuum block to about $4\times10^{-13}$ relative error for arbitrary probe weights. That confirms a smooth tail can make crossing look excellent without discovering any discrete states. I’m now testing how much the discrete part of each fit actually predicts.
+The continuum control reproduced a crossed vacuum block to about 4 × 10⁻¹³ relative error for arbitrary probe weights. That confirms a smooth tail can make crossing look excellent without discovering any discrete states. I’m now testing how much the discrete part of each fit actually predicts.
 
 ### 06:32:15 CET · Assistant progress
 
@@ -923,11 +923,11 @@ The first calibration sweep exposed a false positive. With only one field’s se
 
 ### 07:33:19 CET · Assistant progress
 
-The first 2,048 two-generator fits are complete. Many fit the training equations much better than the withheld $1212$ product, and some send a weight to the lower bound. I’m now fitting all six two-generator products and will test whether those fits extend to a third field. I’ve kept the unrestricted and parity-restricted runs separate.
+The first 2,048 two-generator fits are complete. Many fit the training equations much better than the withheld 1212 product, and some send a weight to the lower bound. I’m now fitting all six two-generator products and will test whether those fits extend to a third field. I’ve kept the unrestricted and parity-restricted runs separate.
 
 ### 07:35:51 CET · Assistant progress
 
-The momentum-space generator matrices now pass their first independent check. At $c=8/7$, two test triples agreed with the starter pack’s position-space integral to about $10^{-6}$ on the finer grid. The adjoint and right-multiplication checks were within $4\times10^{-6}$. That verifies the conventions on those packets. The candidate spectra still have to pass the same tests.
+The momentum-space generator matrices now pass their first independent check. At $c=8/7$, two test triples agreed with the starter pack’s position-space integral to about 10⁻⁶ on the finer grid. The adjoint and right-multiplication checks were within 4 × 10⁻⁶. That verifies the conventions on those packets. The candidate spectra still have to pass the same tests.
 
 ### 07:40:48 CET · Assistant progress
 
@@ -935,7 +935,7 @@ I found a failure mode in the three-field fits. Some of the smallest residuals c
 
 ### 07:45:02 CET · Assistant progress
 
-Several independent fits now put the first three weights near $0.86,\ 1.30,\ 3.28$. One has a normalized training error of $5.2\times10^{-5}$, but its direct packet errors are still several percent. Another fit looked comparably good until a single heavy coupling dominated the packet test. I’m increasing the heavy-state coverage and checking which low weights survive.
+Several independent fits now put the first three weights near $0.86,\ 1.30,\ 3.28$. One has a normalized training error of 5.2 × 10⁻⁵, but its direct packet errors are still several percent. Another fit looked comparably good until a single heavy coupling dominated the packet test. I’m increasing the heavy-state coverage and checking which low weights survive.
 
 ### 07:47:39 CET · Assistant progress
 
@@ -959,15 +959,15 @@ The first reconstruction gave an important warning. With a cutoff of 12, the rig
 
 ### 08:16:13 CET · Assistant progress
 
-The second packet family gave $C_{444}=-1.135576$, within $1.5\times10^{-4}$ of the reference. I also found several original calibration starts near $2/7$ and $9/7$. I’ll revisit those with more states and complex couplings. Since I’ve now seen the scoring data, I’ll label the follow-up as a targeted recovery.
+The second packet family gave $C_{444}=-1.135576$, within 1.5 × 10⁻⁴ of the reference. I also found several original calibration starts near 2/7 and 9/7. I’ll revisit those with more states and complex couplings. Since I’ve now seen the scoring data, I’ll label the follow-up as a targeted recovery.
 
 ### 08:18:38 CET · Assistant progress
 
-The quantum-group action check now separates matching and deliberately displaced labels. On the finest grid, three test cases gave relative errors between $2\times10^{-5}$ and $1.6\times10^{-4}$. Shifting the output representation raised them to 4.5–19%. This verifies the transformation conventions on the vacuum. The harder test uses a nonvacuum input and sums over the spectrum.
+The quantum-group action check now separates matching and deliberately displaced labels. On the finest grid, three test cases gave relative errors between 2 × 10⁻⁵ and 1.6 × 10⁻⁴. Shifting the output representation raised them to 4.5–19%. This verifies the transformation conventions on the vacuum. The harder test uses a nonvacuum input and sums over the spectrum.
 
 ### 08:20:10 CET · Assistant progress
 
-The larger search is starting to reject some low-loss fits. In one case the training error was below $4\times10^{-4}$, but a withheld product involving the third field missed by about $0.04$ on the same scale. I’m keeping those failures in the results so the selection process is inspectable.
+The larger search is starting to reject some low-loss fits. In one case the training error was below 4 × 10⁻⁴, but a withheld product involving the third field missed by about 0.04 on the same scale. I’m keeping those failures in the results so the selection process is inspectable.
 
 ### 08:22:20 CET · Assistant progress
 
@@ -975,11 +975,11 @@ One fit at $c=1.054206$ predicted the withheld product fairly well, but four lev
 
 ### 08:24:43 CET · Assistant progress
 
-On the known parent, the level count and the average squared couplings independently suggest $g$ around $0.38$. The two estimates agree within about $0.013$ across three windows. I’ve started the same check in the search, with freely moving weights inside each window and an averaged contribution above it.
+On the known parent, the level count and the average squared couplings independently suggest $g$ around 0.38. The two estimates agree within about 0.013 across three windows. I’ve started the same check in the search, with freely moving weights inside each window and an averaged contribution above it.
 
 ### 08:27:27 CET · Assistant progress
 
-The solver can now move $c$ continuously along with the weights and couplings. I checked its derivatives against independent finite differences. I’ll use this to see whether nearby starts return to $8/7$ and whether any promising low-$c$ fits select a particular charge.
+The solver can now move $c$ continuously along with the weights and couplings. I checked its derivatives against independent finite differences. I’ll use this to see whether nearby starts return to 8/7 and whether any promising low-$c$ fits select a particular charge.
 
 ### 08:28:59 CET · Assistant progress
 
@@ -999,19 +999,19 @@ The larger fits brought the two $c=1.100768$ starts even closer together, near $
 
 ### 08:51:28 CET · Assistant progress
 
-I tested the new missing-state calculation on a known solution. Moving one weight from 3.2 to 3.28 left a minimum error above 0.011 on the tested grid, even after allowing extra heavy states. The unchanged control reached $2.4\times10^{-9}$. This gives a way to challenge individual peaks within the finite model.
+I tested the new missing-state calculation on a known solution. Moving one weight from 3.2 to 3.28 left a minimum error above 0.011 on the tested grid, even after allowing extra heavy states. The unchanged control reached 2.4 × 10⁻⁹. This gives a way to challenge individual peaks within the finite model.
 
 ### 08:56:14 CET · Assistant progress
 
-The extra-state test exposed a limitation. At $c=1.135006$, a flexible positive distribution of heavy states fits the tested equations to about $10^{-8}$. Compressing it to 28 states raises the error to $1.6\times10^{-4}$. I’m checking whether the low spectrum survives that compression and predicts new products.
+The extra-state test exposed a limitation. At $c=1.135006$, a flexible positive distribution of heavy states fits the tested equations to about 10⁻⁸. Compressing it to 28 states raises the error to 1.6 × 10⁻⁴. I’m checking whether the low spectrum survives that compression and predicts new products.
 
 ### 08:58:13 CET · Assistant progress
 
-All eight calibration runs that let $c$ move returned within $1.4\times10^{-5}$ of $8/7$, including two without imposed parity. They began near the previously fitted spectrum, so this measures local stability. I’ll use the same test to check whether the search candidates select a particular charge.
+All eight calibration runs that let $c$ move returned within 1.4 × 10⁻⁵ of 8/7, including two without imposed parity. They began near the previously fitted spectrum, so this measures local stability. I’ll use the same test to check whether the search candidates select a particular charge.
 
 ### 09:02:47 CET · Assistant progress
 
-The $c=1.135006$ candidate now fits all two-generator products to about $9\times10^{-7}$ after adding states and using the previously withheld product. That product is now training data. I’m testing the third field’s self-product separately and checking the same test on the $8/7$ control.
+The $c=1.135006$ candidate now fits all two-generator products to about 9 × 10⁻⁷ after adding states and using the previously withheld product. That product is now training data. I’m testing the third field’s self-product separately and checking the same test on the 8/7 control.
 
 ### 09:03:41 CET · Assistant progress
 
@@ -1019,7 +1019,7 @@ The third-field self-product failed on both the candidate and the known control.
 
 ### 09:05:52 CET · Assistant progress
 
-The strongest candidate passed a new check at 22 real and complex points, with a worst relative discrepancy of $6.8\times10^{-5}$. Direct quantum-group packets are much less forgiving. The worst discrepancy was 13%, and refining the grid barely changed it. I’m extending the heavy spectrum to see how much of that error comes from truncation.
+The strongest candidate passed a new check at 22 real and complex points, with a worst relative discrepancy of 6.8 × 10⁻⁵. Direct quantum-group packets are much less forgiving. The worst discrepancy was 13%, and refining the grid barely changed it. I’m extending the heavy spectrum to see how much of that error comes from truncation.
 
 ### 09:11:27 CET · Assistant progress
 
@@ -1031,7 +1031,7 @@ Extending the $c=1.134957$ fit to 55 effective states lowered the worst error on
 
 ### 09:17:32 CET · Assistant progress
 
-The last batch was interrupted. I’ll check which jobs are still running and resume from the saved fits. In the 55-state extension, I held the first three weights fixed. The next three moved by at most $1.4\times10^{-5}$.
+The last batch was interrupted. I’ll check which jobs are still running and resume from the saved fits. In the 55-state extension, I held the first three weights fixed. The next three moved by at most 1.4 × 10⁻⁵.
 
 ### 09:18:51 CET · Assistant progress
 
@@ -1039,11 +1039,11 @@ All saved fits and partial integration grids were readable. I resumed the unfini
 
 ### 09:21:40 CET · Assistant progress
 
-Deleting the peak near $7.1302$ and keeping the next state at least $0.145$ higher raised the candidate’s moment error from $6.5\times10^{-7}$ to $8.0\times10^{-4}$ after refitting. The same test detected the known peak at 4. Several nearby shifts of the lighter fields cost much less, so the fitted decimals carry different levels of uncertainty.
+Deleting the peak near 7.1302 and keeping the next state at least 0.145 higher raised the candidate’s moment error from 6.5 × 10⁻⁷ to 8.0 × 10⁻⁴ after refitting. The same test detected the known peak at 4. Several nearby shifts of the lighter fields cost much less, so the fitted decimals carry different levels of uncertainty.
 
 ### 09:25:38 CET · Assistant progress
 
-I saved a replayable checkpoint (`generator/delivery/interim_models.json`), spectra (`generator/delivery/interim_spectra.csv`), and couplings (`generator/delivery/interim_couplings.csv`). The charge scan is showing a limitation. Nearby values of $c$ fit almost equally well after moving the light weights, so $1.134957$ is a point to investigate, not a measured central charge.
+I saved a replayable checkpoint (`generator/delivery/interim_models.json`), spectra (`generator/delivery/interim_spectra.csv`), and couplings (`generator/delivery/interim_couplings.csv`). The charge scan is showing a limitation. Nearby values of $c$ fit almost equally well after moving the light weights, so 1.134957 is a point to investigate, not a measured central charge.
 
 ### 09:31:19 CET · Assistant progress
 
@@ -1051,23 +1051,23 @@ I’ve extended the two-generator fit to 97 effective states. Its largest error 
 
 ### 09:34:12 CET · Assistant progress
 
-The finer grid confirms the 0.37% result. A harder test exposed a problem. When I freeze the two fitted generator rows, even allowing extra states that couple only to the third field leaves a large error in $2233$. I’m now fitting all three rows together to see whether the low weights survive.
+The finer grid confirms the 0.37% result. A harder test exposed a problem. When I freeze the two fitted generator rows, even allowing extra states that couple only to the third field leaves a large error in 2233. I’m now fitting all three rows together to see whether the low weights survive.
 
 ### 09:37:02 CET · Assistant progress
 
-The joint three-field fit kept the first three weights near $1.8935,\ 3.0147,\ 4.6775$ and reached $4.2\times10^{-7}$ RMS on the fitted moments. The next six orders give $2.2\times10^{-4}$. Separately, the two-generator fit did worse on fresh Hermite packets, with a 4.2% peak error. Those are now part of the validation.
+The joint three-field fit kept the first three weights near $1.8935,\ 3.0147,\ 4.6775$ and reached 4.2 × 10⁻⁷ RMS on the fitted moments. The next six orders give 2.2 × 10⁻⁴. Separately, the two-generator fit did worse on fresh Hermite packets, with a 4.2% peak error. Those are now part of the validation.
 
 ### 09:41:20 CET · Assistant progress
 
-Another run started at $h_1=1.9487,\ h_2=2.2868$ and reached $1.8929,\ 3.0139,\ 4.6760$ at $c=1.135155$. That supports the same pattern from a different start. The withheld $1323$ error is still about 1.1% relative to the channel contributions. I’ll keep that score separate from fits that used $1323$.
+Another run started at $h_1=1.9487,\ h_2=2.2868$ and reached $1.8929,\ 3.0139,\ 4.6760$ at $c=1.135155$. That supports the same pattern from a different start. The withheld 1323 error is still about 1.1% relative to the channel contributions. I’ll keep that score separate from fits that used 1323.
 
 ### 09:43:31 CET · Assistant progress
 
-I’ve extended the starter’s quantum-group action to variable $c$. At $8/7$ it agrees with the original implementation to $1.8\times10^{-13}$ in a direct comparison. I’m now testing action closure on the new candidate. The coarse grid loses substantial norm, so I’ll use changes under refinement to judge those errors.
+I’ve extended the starter’s quantum-group action to variable $c$. At 8/7 it agrees with the original implementation to 1.8 × 10⁻¹³ in a direct comparison. I’m now testing action closure on the new candidate. The coarse grid loses substantial norm, so I’ll use changes under refinement to judge those errors.
 
 ### 09:45:35 CET · Assistant progress
 
-The fresh $8/7$ scan found the starter’s parent spectrum with continuously moving weights. One run gave $2.9897,\ 3.9939,\ 5.0018,\ 7.8249,\ 9.6610,\ 11.9821$. I chose this follow-up’s parity and gap assumptions after seeing the reference data. I’m now relaxing them and increasing the cutoff to see how much of the recovery survives.
+The fresh 8/7 scan found the starter’s parent spectrum with continuously moving weights. One run gave $2.9897,\ 3.9939,\ 5.0018,\ 7.8249,\ 9.6610,\ 11.9821$. I chose this follow-up’s parity and gap assumptions after seeing the reference data. I’m now relaxing them and increasing the cutoff to see how much of the recovery survives.
 
 ### 09:48:40 CET · Assistant progress
 
@@ -1075,11 +1075,11 @@ A second random start gave a stronger recovery. After perturbing the fit and rel
 
 ### 09:53:19 CET · Assistant progress
 
-On the newest action grid, the three tested commutators have relative errors of 0.21%, 0.41%, and 0.31%. The last two still lose appreciable norm outside the grid. A separately selected run at $c=1.135$ also recovered the low-weight pattern, though its withheld $1323$ error was 5.6%.
+On the newest action grid, the three tested commutators have relative errors of 0.21%, 0.41%, and 0.31%. The last two still lose appreciable norm outside the grid. A separately selected run at $c=1.135$ also recovered the low-weight pattern, though its withheld 1323 error was 5.6%.
 
 ### 09:56:44 CET · Assistant progress
 
-Grouping nearby peaks by their independent coupling directions recovers two directions near 14 in the parent control, as its character predicts. For the prospective branch, one grouping gives $g\approx0.50$ from counts and $0.48$ from coupling strengths. Finer grouping raises both estimates, so I’m treating them as rough scales.
+Grouping nearby peaks by their independent coupling directions recovers two directions near 14 in the parent control, as its character predicts. For the prospective branch, one grouping gives $g\approx0.50$ from counts and 0.48 from coupling strengths. Finer grouping raises both estimates, so I’m treating them as rough scales.
 
 ### 09:58:20 CET · Assistant progress
 
@@ -1087,15 +1087,15 @@ I saved the updated spectra (`generator/delivery/stage2_spectra.csv`), couplings
 
 ### 10:04:55 CET · Assistant progress
 
-The three-generator fit now includes all 21 four-point equations for the first three fields. Its worst error on fresh complex positions is $6.9\times10^{-4}$. I’m checking it directly with the quantum-group operators and testing whether it predicts products involving a fourth field.
+The three-generator fit now includes all 21 four-point equations for the first three fields. Its worst error on fresh complex positions is 6.9 × 10⁻⁴. I’m checking it directly with the quantum-group operators and testing whether it predicts products involving a fourth field.
 
 ### 10:06:45 CET · Assistant progress
 
-The direct check reproduced the three-generator fit’s $0.75\%$ peak error on eight reserved packets. I’ve recorded the fourth-field test (`generator/FOURTH.md`) before running it. It withholds four complete product assignments and uses the same procedure on the $8/7$ control and the candidate.
+The direct check reproduced the three-generator fit’s $0.75\%$ peak error on eight reserved packets. I’ve recorded the fourth-field test (`generator/FOURTH.md`) before running it. It withholds four complete product assignments and uses the same procedure on the 8/7 control and the candidate.
 
 ### 10:08:42 CET · Assistant progress
 
-With the first three rows frozen, the candidate predicted $1234,\ 1243,\ 1324,\ 1434$ with relative moment errors of $0.62\%,\ 0.089\%,\ 0.52\%,\ 2.88\%$. The control also reached about $2.9\%$ on its worst assignment. When I withheld only $1434$, the control improved to $0.078\%$ and the candidate to $1.86\%$. I’ll check how much of that gap comes from the high-energy cutoff.
+With the first three rows frozen, the candidate predicted $1234,\ 1243,\ 1324,\ 1434$ with relative moment errors of $0.62\%,\ 0.089\%,\ 0.52\%,\ 2.88\%$. The control also reached about $2.9\%$ on its worst assignment. When I withheld only 1434, the control improved to $0.078\%$ and the candidate to $1.86\%$. I’ll check how much of that gap comes from the high-energy cutoff.
 
 ### 10:10:38 CET · Assistant progress
 
@@ -1107,19 +1107,19 @@ The control’s fourth-field packet error is also large at $18.6\%$, so this cut
 
 ### 10:15:21 CET · Assistant progress
 
-I found a numerical issue that matters for the fourth field. The faster recursion loses accuracy when the external weights are far apart. The reported fourth-field scores used the higher-precision routine, and an independent calculation carrying 352 bits through the final sums agreed within $2\times10^{-15}$. I’m adding that precision option to the optimizer.
+I found a numerical issue that matters for the fourth field. The faster recursion loses accuracy when the external weights are far apart. The reported fourth-field scores used the higher-precision routine, and an independent calculation carrying 352 bits through the final sums agreed within 2 × 10⁻¹⁵. I’m adding that precision option to the optimizer.
 
 ### 10:17:22 CET · Assistant progress
 
-A separate search added an unknown light field to the numerically recovered $3,4$ algebra. With stronger gaps in the mixed products, two scans picked $h=0.28776$, near $2/7$. The looser scans admitted many alternatives. I’m now freeing that weight and the exchange positions to see what survives.
+A separate search added an unknown light field to the numerically recovered $3,4$ algebra. With stronger gaps in the mixed products, two scans picked $h=0.28776$, near 2/7. The looser scans admitted many alternatives. I’m now freeing that weight and the exchange positions to see what survives.
 
 ### 10:19:44 CET · Assistant progress
 
-The off-grid refinement recovered all eight nonvacuum slots below 6 in the fractional starter example. It found $0.2857146,\ 1.2857112,\ 2.9999966,\ 3.2857121,\ 3.9999980,\ 5.0000008,\ 5.2855675,\ 5.2857118$. The last two have different symmetry and coupling directions, consistent with multiplicity two at $37/7$. This is a conditional recovery using the fitted parent and a parity assumption.
+The off-grid refinement recovered all eight nonvacuum slots below 6 in the fractional starter example. It found $0.2857146,\ 1.2857112,\ 2.9999966,\ 3.2857121,\ 3.9999980,\ 5.0000008,\ 5.2855675,\ 5.2857118$. The last two have different symmetry and coupling directions, consistent with multiplicity two at 37/7. This is a conditional recovery using the fitted parent and a parity assumption.
 
 ### 10:22:08 CET · Assistant progress
 
-The mixed equations predict $\lvert C_{XXY}\rvert\approx0.690727$ from the first self-crossing moment, close to the separate current-algebra estimate $0.690726$. The high moments are sensitive to how I constrain the tail. I also found that a symmetry shortcut discarded allowed imaginary couplings in one control extension, so I’m rerunning that comparison with those couplings retained.
+The mixed equations predict $\lvert C_{XXY}\rvert\approx0.690727$ from the first self-crossing moment, close to the separate current-algebra estimate 0.690726. The high moments are sensitive to how I constrain the tail. I also found that a symmetry shortcut discarded allowed imaginary couplings in one control extension, so I’m rerunning that comparison with those couplings retained.
 
 ### 10:24:02 CET · Assistant progress
 
@@ -1131,15 +1131,15 @@ Enlarging the candidate to 123 intermediate states reduced the worst fourth-fiel
 
 ### 10:30:19 CET · Assistant progress
 
-Including packet equations for the training products brought the four withheld errors down to $3.9$–$4.8\%$ on the candidate. With only $1434$ withheld, the error was $2.1\%$. The control varies considerably with the starting point, so I’m checking both against fresh packets and a separate reconstruction from generator words.
+Including packet equations for the training products brought the four withheld errors down to 3.9–$4.8\%$ on the candidate. With only 1434 withheld, the error was $2.1\%$. The control varies considerably with the starting point, so I’m checking both against fresh packets and a separate reconstruction from generator words.
 
 ### 10:32:32 CET · Assistant progress
 
-A separate start at $c=1.12337$ found $h\approx1.9395,\ 3.0767,\ 4.7981$ and a $0.27\%$ error on $1323$. I selected it after seeing that error. I’m testing whether its third self-product closes and whether it connects to the $1.135$ branch.
+A separate start at $c=1.12337$ found $h\approx1.9395,\ 3.0767,\ 4.7981$ and a $0.27\%$ error on 1323. I selected it after seeing that error. I’m testing whether its third self-product closes and whether it connects to the 1.135 branch.
 
 ### 10:38:04 CET · Assistant progress
 
-The $c=1.12337$ fit missed the withheld third self-product by $31\%$. Fitting that product moved all three light weights. The $1.135$ branch also struggled on this test, so I’m checking how much of the failure comes from truncating the heavy spectrum.
+The $c=1.12337$ fit missed the withheld third self-product by $31\%$. Fitting that product moved all three light weights. The 1.135 branch also struggled on this test, so I’m checking how much of the failure comes from truncating the heavy spectrum.
 
 ### 10:39:20 CET · Assistant progress
 
@@ -1147,27 +1147,27 @@ On fresh packets, the four withheld products reached a worst error of $4.6\%$ fo
 
 ### 10:42:04 CET · Assistant progress
 
-I found a blind spot in the earlier search. Its upper limit of $3.24$ on the second generator excluded the known $4,8,\ldots$ example. I’ve started a separate $c=8/7$ calibration with wider ranges and one- and two-generator starts. The optimizer gets no target weights or spacing rule.
+I found a blind spot in the earlier search. Its upper limit of 3.24 on the second generator excluded the known $4,8,\ldots$ example. I’ve started a separate $c=8/7$ calibration with wider ranges and one- and two-generator starts. The optimizer gets no target weights or spacing rule.
 
 ### 10:44:03 CET · Assistant progress
 
-The fresh search has scored 54 fits selected before seeing $1323$. One came in below $1\%$ error and seven below $5\%$. The best so far is at $c=1.1875$, with $h\approx0.823,1.295,3.778$. I verified the selection records and recomputed the scores at higher precision.
+The fresh search has scored 54 fits selected before seeing 1323. One came in below $1\%$ error and seven below $5\%$. The best so far is at $c=1.1875$, with $h\approx0.823,1.295,3.778$. I verified the selection records and recomputed the scores at higher precision.
 
 ### 10:46:12 CET · Assistant progress
 
-I sped up the part of the solver that evaluates the shared couplings and their derivatives. On a 120-state test it took about 2 milliseconds per evaluation, down from 40, and matched the original derivatives to within $6\times10^{-9}$ relative error. That makes larger fourth-field tests practical.
+I sped up the part of the solver that evaluates the shared couplings and their derivatives. On a 120-state test it took about 2 milliseconds per evaluation, down from 40, and matched the original derivatives to within 6 × 10⁻⁹ relative error. That makes larger fourth-field tests practical.
 
 ### 10:51:57 CET · Assistant progress
 
-The fresh fourth-field test is complete. With only $1434$ withheld, the candidate and the known control both had about $2.1\%$ error on the original packets. On fresh chirps, the candidate reached $5.7\%$ and the control $1.5\%$. I’m now testing how those predictions change as $c$ moves.
+The fresh fourth-field test is complete. With only 1434 withheld, the candidate and the known control both had about $2.1\%$ error on the original packets. On fresh chirps, the candidate reached $5.7\%$ and the control $1.5\%$. I’m now testing how those predictions change as $c$ moves.
 
 ### 10:54:00 CET · Assistant progress
 
-The single-generator test exposed a limitation. At $c=8/7$, if I supply $h_1=4$, the largest allowed next weight is near $8.01$, but the fit drops the known nonzero self-coupling. I’m adding the mixed products to see whether they distinguish the known algebra from that alternative.
+The single-generator test exposed a limitation. At $c=8/7$, if I supply $h_1=4$, the largest allowed next weight is near 8.01, but the fit drops the known nonzero self-coupling. I’m adding the mixed products to see whether they distinguish the known algebra from that alternative.
 
 ### 10:57:36 CET · Assistant progress
 
-The mixed-product test gives a much sharper prediction. At $c=1.135$, fixing just the first two weights and leaving the couplings free, the finite test accepts a third gap of $4.6776$ and rejects $4.6826$. The fitted third weight was $4.6776$. I’m checking whether that rejection survives between grid points and at higher order.
+The mixed-product test gives a much sharper prediction. At $c=1.135$, fixing just the first two weights and leaving the couplings free, the finite test accepts a third gap of 4.6776 and rejects 4.6826. The fitted third weight was 4.6776. I’m checking whether that rejection survives between grid points and at higher order.
 
 ### 11:00:56 CET · Assistant progress
 
@@ -1175,15 +1175,15 @@ The first rejection failed the between-grid check. I found a negative direction 
 
 ### 11:02:28 CET · Assistant progress
 
-After adding the missed directions, the $4.6826$ rejection passed the polynomial check for every heavier weight at this truncation. An independent fit using only the two light fields and the proposed gap also recovered $|C_{112}|=1.7215$, close to $1.7213$ from the full nonlinear fit. I’m increasing the truncation and running the same test on the known $4,8$ example.
+After adding the missed directions, the 4.6826 rejection passed the polynomial check for every heavier weight at this truncation. An independent fit using only the two light fields and the proposed gap also recovered $|C_{112}|=1.7215$, close to 1.7213 from the full nonlinear fit. I’m increasing the truncation and running the same test on the known $4,8$ example.
 
 ### 11:04:50 CET · Assistant progress
 
-For the $c=8/7$ control, fixing just $4$ and $8$ gave an upper bound of $10.0001$ on the next weight in the level-62 approximation. The known next weight is $10$. I’m now testing how tightly the same equations constrain the couplings and whether the search can locate the first pair without supplying it.
+For the $c=8/7$ control, fixing just 4 and 8 gave an upper bound of 10.0001 on the next weight in the level-62 approximation. The known next weight is 10. I’m now testing how tightly the same equations constrain the couplings and whether the search can locate the first pair without supplying it.
 
 ### 11:08:51 CET · Assistant progress
 
-At 32 Taylor orders and level 70, the candidate’s third-gap upper bound tightened to $4.67793$, within $0.00035$ of the fitted weight. With the proposed gap fixed, the level-62 test also gives $1.72024<|C_{112}|<1.72216$. These are numerical bounds in truncated equations. They still leave open whether the full system has a solution.
+At 32 Taylor orders and level 70, the candidate’s third-gap upper bound tightened to 4.67793, within 0.00035 of the fitted weight. With the proposed gap fixed, the level-62 test also gives $1.72024<|C_{112}|<1.72216$. These are numerical bounds in truncated equations. They still leave open whether the full system has a solution.
 
 ### 11:12:52 CET · Assistant progress
 
@@ -1191,23 +1191,23 @@ The fourth-field fit now covers 45 products. After fitting all 45, its worst err
 
 ### 11:19:05 CET · Assistant progress
 
-The fourth generator exposed a clear problem. With the earlier products fixed, the predicted $4444$ equation missed by about $85\%$ in Taylor moments and $88\%$ on reserved packets. I’m checking how much a joint fit repairs and running the same test on the known example.
+The fourth generator exposed a clear problem. With the earlier products fixed, the predicted 4444 equation missed by about $85\%$ in Taylor moments and $88\%$ on reserved packets. I’m checking how much a joint fit repairs and running the same test on the known example.
 
 ### 11:21:04 CET · Assistant progress
 
-The two-generator equations also constrain later weights. At $c=1.135$, fixing the first three fitted weights gives a numerical upper bound of $7.13043$ on the fourth, close to the fitted $7.12943$. I’m checking how these conditional bounds change as $c$ moves, and whether including the third generator rules out the fit.
+The two-generator equations also constrain later weights. At $c=1.135$, fixing the first three fitted weights gives a numerical upper bound of 7.13043 on the fourth, close to the fitted 7.12943. I’m checking how these conditional bounds change as $c$ moves, and whether including the third generator rules out the fit.
 
 ### 11:22:44 CET · Assistant progress
 
-The fractional $8/7$ example improved with a longer shared tail. The fit gives $h_Y=1.285717$ and $|C_{XXY}|=0.690708$. Its reserved packet error fell below $0.3\%$ on the interpolation grid. I’m checking that with the original kernels and investigating small couplings that the known current algebra should forbid.
+The fractional 8/7 example improved with a longer shared tail. The fit gives $h_Y=1.285717$ and $|C_{XXY}|=0.690708$. Its reserved packet error fell below $0.3\%$ on the interpolation grid. I’m checking that with the original kernels and investigating small couplings that the known current algebra should forbid.
 
 ### 11:25:30 CET · Assistant progress
 
-The $4.67793$ candidate bound and the $10.0001$ control bound both passed again at descendant level 82, using the same coefficients. I saved 21 conditional tests and their assumptions (`generator/POSITIVITY.md`) with replayable coefficients (`generator/delivery/stage4_dual.json`). Next I’m checking a stricter condition that the relaxed fit leaves open, whether one set of cubic couplings can realize those bounds.
+The 4.67793 candidate bound and the 10.0001 control bound both passed again at descendant level 82, using the same coefficients. I saved 21 conditional tests and their assumptions (`generator/POSITIVITY.md`) with replayable coefficients (`generator/delivery/stage4_dual.json`). Next I’m checking a stricter condition that the relaxed fit leaves open, whether one set of cubic couplings can realize those bounds.
 
 ### 11:27:28 CET · Assistant progress
 
-The stricter test found a discrepancy. Holding the candidate’s four low coupling ratios exactly fixed fails at level 60, even with arbitrary heavier states. The discrepancy is small enough that changes around $10^{-7}$ in the couplings matter. I’m measuring the adjustment needed and testing whether the corrected data survive higher orders.
+The stricter test found a discrepancy. Holding the candidate’s four low coupling ratios exactly fixed fails at level 60, even with arbitrary heavier states. The discrepancy is small enough that changes around 10⁻⁷ in the couplings matter. I’m measuring the adjustment needed and testing whether the corrected data survive higher orders.
 
 ### 11:31:45 CET · Assistant progress
 
@@ -1215,7 +1215,7 @@ Enforcing closure of the known current algebra brought the fractional example’
 
 ### 11:33:46 CET · Assistant progress
 
-With a hard cutoff at $h=36$, the corrected $c=1.135$ fit kept those three peaks within $0.00008$ of the original values. Its error rose from $2.1\times10^{-11}$ on fitted moments to $0.009$ on the next six. That gap makes the extremely small training error a poor measure of convergence.
+With a hard cutoff at $h=36$, the corrected $c=1.135$ fit kept those three peaks within 0.00008 of the original values. Its error rose from 2.1 × 10⁻¹¹ on fitted moments to 0.009 on the next six. That gap makes the extremely small training error a poor measure of convergence.
 
 ### 11:35:16 CET · Assistant progress
 
@@ -1223,11 +1223,11 @@ I found why the cutoff fit needs caution. Near $h=36$, it used couplings hundred
 
 ### 11:38:11 CET · Assistant progress
 
-The new inverse test recovered the $8/7$ orbifold’s next two weights as $9.999999$ and $11.999997$, and $|C_{448}|^2$ to about four parts in $10^8$. I supplied $c$, $4$ and $8$, then maximized the next gap. No higher weights, couplings or arithmetic spacing went into this test. All 24 regression tests passed.
+The new inverse test recovered the 8/7 orbifold’s next two weights as 9.999999 and 11.999997, and $|C_{448}|^2$ to about four parts in 10⁸. I supplied $c$, 4 and 8, then maximized the next gap. No higher weights, couplings or arithmetic spacing went into this test. All 24 regression tests passed.
 
 ### 11:40:49 CET · Assistant progress
 
-The same two-weight test is less decisive at $c=1.135$. Maximizing the next gap gives $4.6790$ at 24 Taylor orders, and the fit improves if I allow that gap to shrink. With the original $4.67758$ gap fixed, adding the Cardy penalty reduced the next-six-moment error from $0.009$ to $0.00010$.
+The same two-weight test is less decisive at $c=1.135$. Maximizing the next gap gives 4.6790 at 24 Taylor orders, and the fit improves if I allow that gap to shrink. With the original 4.67758 gap fixed, adding the Cardy penalty reduced the next-six-moment error from 0.009 to 0.00010.
 
 ### 11:43:11 CET · Assistant progress
 
@@ -1235,15 +1235,15 @@ The original kernels confirmed the fractional fit’s $0.284\%$ worst error on t
 
 ### 11:44:28 CET · Assistant progress
 
-In the fresh search, two of the first 104 selected fits predicted the entire withheld $1323$ product within $1\%$. The median error was $18.4\%$. I’m following the strongest new hit, at $c=1.15027$ with weights $0.8472,\ 1.3398,\ 3.2223$, to see whether it survives adding the third generator.
+In the fresh search, two of the first 104 selected fits predicted the entire withheld 1323 product within $1\%$. The median error was $18.4\%$. I’m following the strongest new hit, at $c=1.15027$ with weights $0.8472,\ 1.3398,\ 3.2223$, to see whether it survives adding the third generator.
 
 ### 11:46:13 CET · Assistant progress
 
-The four-generator fit now covers all 55 products. Its worst reserved packet error was $5.3\%$ at the final step, up from $3.5\%$ earlier. The shared fit helps, but the withheld $4444$ prediction still fails. I’m now testing whether the first four weights admit any positive heavier spectrum, independently of this particular fit.
+The four-generator fit now covers all 55 products. Its worst reserved packet error was $5.3\%$ at the final step, up from $3.5\%$ earlier. The shared fit helps, but the withheld 4444 prediction still fails. I’m now testing whether the first four weights admit any positive heavier spectrum, independently of this particular fit.
 
 ### 11:53:35 CET · Assistant progress
 
-I tested the first two weights at $c=1.135$ across all possible ratios of $C_{111}$ to $C_{112}$. At 24 Taylor orders, the numerical positivity test requires a third weight below $4.67783$, close to the fitted $4.67758$. I’m checking how that bound changes with more orders and more generators.
+I tested the first two weights at $c=1.135$ across all possible ratios of $C_{111}$ to $C_{112}$. At 24 Taylor orders, the numerical positivity test requires a third weight below 4.67783, close to the fitted 4.67758. I’m checking how that bound changes with more orders and more generators.
 
 ### 11:57:32 CET · Assistant progress
 
@@ -1251,7 +1251,7 @@ The four-generator check exposed a numerical problem. Two crossing errors change
 
 ### 12:00:06 CET · Assistant progress
 
-The higher-precision rerun reduced the apparent $1414$ error from $86.6\%$ to $0.79\%$, and $1144$ from $85.1\%$ to $0.59\%$. The $4444$ error stayed at $4.18\%$. That makes $4444$ the clearest remaining discrepancy in the position tests. I also verified the tighter third-weight bound of $4.67762$ at 32 Taylor orders.
+The higher-precision rerun reduced the apparent 1414 error from $86.6\%$ to $0.79\%$, and 1144 from $85.1\%$ to $0.59\%$. The 4444 error stayed at $4.18\%$. That makes 4444 the clearest remaining discrepancy in the position tests. I also verified the tighter third-weight bound of 4.67762 at 32 Taylor orders.
 
 ### 12:05:52 CET · Assistant progress
 
@@ -1259,7 +1259,7 @@ I tested the quantum-group action directly on a finer grid. The three relative e
 
 ### 12:11:27 CET · Assistant progress
 
-I now get a two-sided prediction at $c=1.135$. Fixing the first two weights and assuming at most one further primary below $6.5$, the numerical tests put that primary between $4.67158$ and $4.67759$. The fit gives $4.67758$. The lower bound needs the extra sparsity assumption. The upper bound does not.
+I now get a two-sided prediction at $c=1.135$. Fixing the first two weights and assuming at most one further primary below 6.5, the numerical tests put that primary between 4.67158 and 4.67759. The fit gives 4.67758. The lower bound needs the extra sparsity assumption. The upper bound does not.
 
 ### 12:18:37 CET · Assistant progress
 
@@ -1267,7 +1267,7 @@ A stricter test at 44 Taylor orders now challenges the exact fitted weights at $
 
 ### 12:37:30 CET · Assistant progress
 
-The same gap test recovered the known weight $10$ between $9.9999$ and $10.0001$, given $4,8$ and a gap after the third level. For the $c=1.135$ candidate, I now have corrected fits at 30, 38 and 44 orders. I’m checking whether those small shifts resolve the conflict with positivity.
+The same gap test recovered the known weight 10 between 9.9999 and 10.0001, given $4,8$ and a gap after the third level. For the $c=1.135$ candidate, I now have corrected fits at 30, 38 and 44 orders. I’m checking whether those small shifts resolve the conflict with positivity.
 
 ### 12:41:10 CET · Assistant progress
 
@@ -1279,15 +1279,15 @@ The higher-level check also excludes the corrected 44-order triple under the sam
 
 ### 12:51:25 CET · Assistant progress
 
-I found a stronger test for the $c=1.135$ candidate. It checks the third weight and the unknown coupling ratio together. The first calculation suggests the fitted gap up to $7.13$ is too large, even if the third weight moves. I’m replaying all 26 pieces at one common truncation before drawing that conclusion.
+I found a stronger test for the $c=1.135$ candidate. It checks the third weight and the unknown coupling ratio together. The first calculation suggests the fitted gap up to 7.13 is too large, even if the third weight moves. I’m replaying all 26 pieces at one common truncation before drawing that conclusion.
 
 ### 12:58:45 CET · Assistant progress
 
-With all fitted data above $h=10.2$ removed, the 112-point auxiliary grid gave $C_{333}=-1.7545$ and $-1.7489$. The coarser 56-point grids disagreed with each other, so I’m testing denser grids and a stricter version that keeps just the first three weights and the generator couplings among them.
+With all fitted data above $h=10.2$ removed, the 112-point auxiliary grid gave $C_{333}=-1.7545$ and -1.7489. The coarser 56-point grids disagreed with each other, so I’m testing denser grids and a stricter version that keeps just the first three weights and the generator couplings among them.
 
 ### 13:00:58 CET · Assistant progress
 
-The first three weights alone didn’t give a stable $C_{333}$ when I allowed another state just above them. Keeping the fourth strong state near $7.13$ gave $-1.7482$ at the lower-noise setting. I’m checking that result using Virasoro blocks independently of the right-word calculation.
+The first three weights alone didn’t give a stable $C_{333}$ when I allowed another state just above them. Keeping the fourth strong state near 7.13 gave -1.7482 at the lower-noise setting. I’m checking that result using Virasoro blocks independently of the right-word calculation.
 
 ### 13:03:29 CET · User
 
@@ -1303,15 +1303,15 @@ I’m cautiously interested. I have more confidence in the recurring low weights
 
 ### 13:12:50 CET · Assistant progress
 
-The archive passed all 32 tests in a clean directory, and I reproduced the moment errors for the known example and the candidate. I’m now checking how readily the same positivity test rejects an approximate fit to a known boundary. That comparison matters for interpreting the rejection near $1.135$.
+The archive passed all 32 tests in a clean directory, and I reproduced the moment errors for the known example and the candidate. I’m now checking how readily the same positivity test rejects an approximate fit to a known boundary. That comparison matters for interpreting the rejection near 1.135.
 
 ### 13:15:42 CET · Assistant progress
 
-A fresh search at $c=1.135$ recovered $1.89361,\ 3.01414,\ 4.67184$ while withholding a whole mixed product. Its error on that product was 5.57%, ranking 14th among 175 fits across 40 charges. This makes me more confident that the pattern recurs, but gives me little reason to single out $1.135$ as the exact charge.
+A fresh search at $c=1.135$ recovered $1.89361,\ 3.01414,\ 4.67184$ while withholding a whole mixed product. Its error on that product was 5.57%, ranking 14th among 175 fits across 40 charges. This makes me more confident that the pattern recurs, but gives me little reason to single out 1.135 as the exact charge.
 
 ### 13:17:04 CET · Assistant progress
 
-The weak peak at $4.88$ is too small to fix the discrepancy on its own. Holding that fit’s first two weights fixed and allowing the third to move by $10^{-6}$, the test requires a coupling norm at $4.88$ about 28 times larger than fitted. I’ll check how much that conclusion changes if the missing strength can move anywhere below 6.5.
+The weak peak at 4.88 is too small to fix the discrepancy on its own. Holding that fit’s first two weights fixed and allowing the third to move by 10⁻⁶, the test requires a coupling norm at 4.88 about 28 times larger than fitted. I’ll check how much that conclusion changes if the missing strength can move anywhere below 6.5.
 
 ### 13:20:51 CET · Assistant progress
 
@@ -1328,7 +1328,7 @@ I’ve added a figure (`generator/figures/candidate.png`) comparing the coupling
 h_i=1.8935,\ 3.0147,\ 4.6776,\ 7.1294,\ 8.4326,\ 9.4091,\ldots
 $$
   without imposing arithmetic spacing.
-- Two different calculations using the same two-generator data predict $C_{333}\approx-1.75$. A subsequent three-generator fit gives $-1.74568$.
+- Two different calculations using the same two-generator data predict $C_{333}\approx-1.75$. A subsequent three-generator fit gives -1.74568.
 - The method successfully rediscovered known examples at $c=8/7$.
 
 #### What worries me
@@ -1375,7 +1375,7 @@ I’ve written up the assumptions for each example, including which couplings we
 
 ### 13:33:30 CET · Assistant progress
 
-The clean copy passed all 36 tests, verified the 22 saved models, and reproduced the parent calculation using the four active products. The key distinction is that the strongest search without target weights found a different spectrum beginning at $6/5$. The starter’s $2/7$ example required the fitted parent as input.
+The clean copy passed all 36 tests, verified the 22 saved models, and reproduced the parent calculation using the four active products. The key distinction is that the strongest search without target weights found a different spectrum beginning at 6/5. The starter’s 2/7 example required the fitted parent as input.
 
 ### 13:35:31 CET · Assistant
 
@@ -1471,7 +1471,7 @@ $$
 3.48858,\quad4.34207,\quad6.05654.
 $$
 
-Its initial lower bounds were $2.94774,2.94774,4.57007$, with no fourth state initially allowed below $6.41696$.
+Its initial lower bounds were $2.94774,2.94774,4.57007$, with no fourth state initially allowed below 6.41696.
 
 After relaxing these restrictions and increasing the support to 41 states, I obtained prominent peaks at
 
@@ -1498,13 +1498,13 @@ There are three distinct observations here.
 
 - Projecting the parent solution onto its even sector reproduces this spectrum. This is automatic once the parent is recovered.
 - A separate continuous search produced $3.99893,7.99856,9.99813$. However, the selected initialization already began at $3.98628,7.93760,9.06625$.
-- In a separate inverse problem, I **supplied $4$ and $8$ exactly**, assumed they were simple lowest weights, and maximized the next gap subject to positivity.
+- In a separate inverse problem, I **supplied 4 and 8 exactly**, assumed they were simple lowest weights, and maximized the next gap subject to positivity.
 
 The last calculation predicted
 $$
 9.999999,\quad11.999997,\quad13.999997,\quad15.999998
 $$
-and recovered $|C_{448}|^2$ to relative accuracy $3.8\times10^{-8}$.
+and recovered $|C_{448}|^2$ to relative accuracy 3.8 × 10⁻⁸.
 
 That is an excellent conditional prediction. I would not count it as an independent discovery of the orbifold vacuum.
 
@@ -1521,11 +1521,11 @@ I scanned 157 possible initial values of $h_X$ and subsequently allowed continuo
 
 | Recovered | Exact |
 |---:|---:|
-| 0.2857146 | $2/7$ |
-| 1.2857112 | $9/7$ |
-| 3.2857121 | $23/7$ |
-| 5.2855675 | $37/7$ |
-| 5.2857118 | $37/7$ |
+| 0.2857146 | 2/7 |
+| 1.2857112 | 9/7 |
+| 3.2857121 | 23/7 |
+| 5.2855675 | 37/7 |
+| 5.2857118 | 37/7 |
 
 The near-degeneracy emerged numerically, although the existence of two distinct symmetry sectors was assumed.
 
@@ -1546,15 +1546,15 @@ It converged to
 
 | Numerical | Subsequent identification |
 |---:|---:|
-| 1.199993 | $6/5$ |
-| 2.999928 | $3$ |
-| 3.199902 | $16/5$ |
-| 3.999972 | $4$ |
-| 4.999971 | $5$ |
-| 7.199948 | $36/5$ |
-| 7.999886 | $8$ |
-| 9.200038 | $46/5$ |
-| 9.999662 | $10$ |
+| 1.199993 | 6/5 |
+| 2.999928 | 3 |
+| 3.199902 | 16/5 |
+| 3.999972 | 4 |
+| 4.999971 | 5 |
+| 7.199948 | 36/5 |
+| 7.999886 | 8 |
+| 9.200038 | 46/5 |
+| 9.999662 | 10 |
 
 I subsequently identified this with a charge-conjugation orbit boundary of the parafermion orbifold, consistent with the [known orbifold fusion rules](https://arxiv.org/pdf/1904.01798#page=19).
 
@@ -1698,9 +1698,9 @@ I have now recomputed the ranking across the complete saved scan.
 
 | Criterion | Candidate value | Rank among 3,746 |
 |---|---:|---:|
-| Fitted residual | $5.71\times10^{-6}$ | **1st** |
-| Higher-order residual | $2.74\times10^{-3}$ | 16th |
-| Combined score | $4.17\times10^{-4}$ | **1st** |
+| Fitted residual | 5.71 × 10⁻⁶ | **1st** |
+| Higher-order residual | 2.74 × 10⁻³ | 16th |
+| Combined score | 4.17 × 10⁻⁴ | **1st** |
 
 This is a retrospective ranking. The first follow-ups were selected while the scan was still running.
 
@@ -1723,7 +1723,7 @@ After promoting the third field to an external probe and refitting the mixed equ
 | Recovered $h_2$ | 3.01467757 | 3.01466776 |
 | Recovered $h_3$ | 4.67750542 | 4.67748939 |
 
-Both calculations omitted the mixed equation $1323$ during this refinement. Their relative errors on that equation were respectively 1.68% and 1.43%.
+Both calculations omitted the mixed equation 1323 during this refinement. Their relative errors on that equation were respectively 1.68% and 1.43%.
 
 The agreement between the first three weights is striking, although the heavier spectra differ and these were selected refinements.
 
@@ -1743,7 +1743,7 @@ The averaged tail has very little influence on the leading weights in this parti
 
 Interestingly, the second random start still recovered its original spectrum when I removed those interval restrictions.
 
-The supplied $g=0.368$ was only a proposal parameter. Subsequent estimates from the spectrum and coefficient magnitudes suggested roughly $g=0.48$–$0.57$, with substantial uncertainty.
+The supplied $g=0.368$ was only a proposal parameter. Subsequent estimates from the spectrum and coefficient magnitudes suggested roughly $g=0.48$–0.57, with substantial uncertainty.
 
 #### 6. What determined $c=1.135$ itself?
 
@@ -1763,12 +1763,12 @@ That initially looked very promising. However, when I systematically varied $c$ 
 
 | Fixed $c$ | Fitted residual | Higher-order residual |
 |---:|---:|---:|
-| 1.12910 | $3.71\times10^{-6}$ | $1.80\times10^{-4}$ |
-| 1.13215 | $1.03\times10^{-6}$ | $1.17\times10^{-4}$ |
-| **1.13500** | $9.43\times10^{-7}$ | $1.29\times10^{-4}$ |
-| 1.13785 | $7.46\times10^{-7}$ | $1.85\times10^{-4}$ |
-| 1.14090 | $1.76\times10^{-6}$ | $1.74\times10^{-4}$ |
-| 1.14500 | $1.61\times10^{-4}$ | $1.39\times10^{-3}$ |
+| 1.12910 | 3.71 × 10⁻⁶ | 1.80 × 10⁻⁴ |
+| 1.13215 | 1.03 × 10⁻⁶ | 1.17 × 10⁻⁴ |
+| **1.13500** | 9.43 × 10⁻⁷ | 1.29 × 10⁻⁴ |
+| 1.13785 | 7.46 × 10⁻⁷ | 1.85 × 10⁻⁴ |
+| 1.14090 | 1.76 × 10⁻⁶ | 1.74 × 10⁻⁴ |
+| 1.14500 | 1.61 × 10⁻⁴ | 1.39 × 10⁻³ |
 
 There is a fairly broad region of good solutions. I have yet to establish a distinguished central charge within it.
 
@@ -1802,7 +1802,7 @@ The unrestricted complex fits give an early symmetry clue. The first three self-
 
 ### 13:57:19 CET · Assistant progress
 
-At $c=1.135$, moving the first two weights by about $0.0004$ lets a two-field fit with no fourth state below 6.5 reach a residual of $1.2\times10^{-9}$. Its next six orders disagree by $3.8\times10^{-5}$, so I’ll check it against stronger equations before treating the weak state as dispensable.
+At $c=1.135$, moving the first two weights by about 0.0004 lets a two-field fit with no fourth state below 6.5 reach a residual of 1.2 × 10⁻⁹. Its next six orders disagree by 3.8 × 10⁻⁵, so I’ll check it against stronger equations before treating the weak state as dispensable.
 
 ### 13:58:23 CET · User
 
@@ -1822,7 +1822,7 @@ I’ll test the exact selection rules by setting every forbidden coupling to zer
 
 ### 14:06:14 CET · Assistant progress
 
-With exact reflection imposed at $c=1.135$, keeping 8, 10, or 12 explicit primaries gives the same first three dimensions to six decimal places. Nearby charges also fit well. I’ll use the known $8/7$ solution to check how well this method can distinguish charges.
+With exact reflection imposed at $c=1.135$, keeping 8, 10, or 12 explicit primaries gives the same first three dimensions to six decimal places. Nearby charges also fit well. I’ll use the known 8/7 solution to check how well this method can distinguish charges.
 
 ### 14:09:05 CET · Assistant progress
 
@@ -1838,19 +1838,19 @@ All 27 blocks used for the first three probes passed the higher-precision check.
 
 ### 14:23:16 CET · Assistant progress
 
-The positivity tests give a direction for the search. The discrepancy gets smaller as I move from $c=1.135$ toward $1.141$. I’ve extended the scan past $8/7$ and am checking whether the discrepancy reaches zero or just has a shallow minimum.
+The positivity tests give a direction for the search. The discrepancy gets smaller as I move from $c=1.135$ toward 1.141. I’ve extended the scan past 8/7 and am checking whether the discrepancy reaches zero or just has a shallow minimum.
 
 ### 14:27:41 CET · Assistant progress
 
-At $c=1.145$, the two-probe test no longer excludes a gap up to 6.5. A stronger test that uses more of the proposed spectrum still finds a discrepancy. I’ll compare those tests near $1.147$, where the positive fits have improved further.
+At $c=1.145$, the two-probe test no longer excludes a gap up to 6.5. A stronger test that uses more of the proposed spectrum still finds a discrepancy. I’ll compare those tests near 1.147, where the positive fits have improved further.
 
 ### 14:51:19 CET · Assistant progress
 
-The three-probe fit with a positive heavy spectrum improved sharply. Its weighted residual fell from $0.296$ at $c=1.147$ to $0.0225$ at $1.149$, with no extra low field. I also found that the eleventh primary moves below the old cutoff as $c$ rises, so I’ve adjusted the cutoff to keep that crossing from distorting the comparison.
+The three-probe fit with a positive heavy spectrum improved sharply. Its weighted residual fell from 0.296 at $c=1.147$ to 0.0225 at 1.149, with no extra low field. I also found that the eleventh primary moves below the old cutoff as $c$ rises, so I’ve adjusted the cutoff to keep that crossing from distorting the comparison.
 
 ### 14:57:22 CET · Assistant progress
 
-With 16 explicit low fields and 60 Taylor orders, the best point on the current grid is $c=1.150$. Its weighted residual is about a third of the values at $1.149$ and $1.151$. I’ll check whether the minimum stays there when I raise the order and change the treatment of the heavy fields.
+With 16 explicit low fields and 60 Taylor orders, the best point on the current grid is $c=1.150$. Its weighted residual is about a third of the values at 1.149 and 1.151. I’ll check whether the minimum stays there when I raise the order and change the treatment of the heavy fields.
 
 ### 15:03:20 CET · User
 
@@ -1862,15 +1862,15 @@ I’m fitting $c$ continuously now, with the low dimensions and couplings free t
 
 ### 15:09:13 CET · Assistant progress
 
-On the $8/7$ control, fits started just above and below the known charge converged to the same value, within $5\times10^{-10}$ of $8/7$ in one test. This was a local check initialized near the known spectrum. The candidate behaves differently so far. Its fitted charge moves slowly and still depends on the starting point.
+On the 8/7 control, fits started just above and below the known charge converged to the same value, within 5 × 10⁻¹⁰ of 8/7 in one test. This was a local check initialized near the known spectrum. The candidate behaves differently so far. Its fitted charge moves slowly and still depends on the starting point.
 
 ### 15:13:43 CET · Assistant progress
 
-I let $c$ move continuously alongside the light dimensions and couplings. Three starts ended at $1.14915$, $1.14984$, and $1.15084$. They haven’t converged to a common charge. I’ll check how much of a change in $c$ the other parameters can absorb, then test whether resolving more individual states narrows that range.
+I let $c$ move continuously alongside the light dimensions and couplings. Three starts ended at 1.14915, 1.14984, and 1.15084. They haven’t converged to a common charge. I’ll check how much of a change in $c$ the other parameters can absorb, then test whether resolving more individual states narrows that range.
 
 ### 15:15:42 CET · Assistant progress
 
-At $c=1.15$, an independent derivative calculation shows why the charge is hard to pin down. Increasing $c$ by $10^{-4}$ can be offset to first order by moving the first three dimensions by about $-0.000945$, $-0.000658$, and $-0.001675$, along with changes in the couplings. I’ve also found eight more distinct peaks in the higher spectrum and started fitting them as individual states.
+At $c=1.15$, an independent derivative calculation shows why the charge is hard to pin down. Increasing $c$ by 10⁻⁴ can be offset to first order by moving the first three dimensions by about -0.000945, -0.000658, and -0.001675, along with changes in the couplings. I’ve also found eight more distinct peaks in the higher spectrum and started fitting them as individual states.
 
 <a name="c148-first-clue"></a>
 
@@ -1878,11 +1878,11 @@ At $c=1.15$, an independent derivative calculation shows why the charge is hard 
 
 ### 15:18:09 CET · Assistant progress
 
-The 24-state fit has a new feature. One exchange near $h=18$ loses strength rapidly as $c$ approaches $1.148$. This is a different state from the earlier weak one near $h=4.88$. I’ll test whether its squared coupling crosses zero and whether that point also improves the other equations.
+The 24-state fit has a new feature. One exchange near $h=18$ loses strength rapidly as $c$ approaches 1.148. This is a different state from the earlier weak one near $h=4.88$. I’ll test whether its squared coupling crosses zero and whether that point also improves the other equations.
 
 ### 15:20:10 CET · Assistant progress
 
-I found a numerical issue in the checks using heavier external fields. Interpolation was losing up to about $2\times10^{-9}$ on some kernels. After rescaling, the sampled kernels agree with fresh higher-precision calculations to about $3\times10^{-15}$. I’ll rerun those fits before quoting their structure constants.
+I found a numerical issue in the checks using heavier external fields. Interpolation was losing up to about 2 × 10⁻⁹ on some kernels. After rescaling, the sampled kernels agree with fresh higher-precision calculations to about 3 × 10⁻¹⁵. I’ll rerun those fits before quoting their structure constants.
 
 ### 15:21:39 CET · User
 
@@ -1890,19 +1890,19 @@ It seems like something as high as h=18 shouldn't be that important but who know
 
 ### 15:25:21 CET · Assistant progress
 
-With ten light states and the rest averaged, the control fits from both sides return to within $7\times10^{-9}$ of $8/7$ in the first test. On the candidate, the same method moves to the lower end of the search interval. I’m widening that interval and varying where the averaged tail begins to see whether there’s a genuine minimum.
+With ten light states and the rest averaged, the control fits from both sides return to within 7 × 10⁻⁹ of 8/7 in the first test. On the candidate, the same method moves to the lower end of the search interval. I’m widening that interval and varying where the averaged tail begins to see whether there’s a genuine minimum.
 
 ### 15:28:00 CET · Assistant progress
 
-The averaged-tail fit kept moving to lower $c$ when I widened the interval, down to $1.127$. It also rewards points that fail positivity checks. I’m now requiring nonnegative weights for the entire tail and starting it from scratch above the first ten states, with no prescribed level near $h=18$.
+The averaged-tail fit kept moving to lower $c$ when I widened the interval, down to 1.127. It also rewards points that fail positivity checks. I’m now requiring nonnegative weights for the entire tail and starting it from scratch above the first ten states, with no prescribed level near $h=18$.
 
 ### 15:30:32 CET · Assistant progress
 
-With only ten states singled out, the positive-tail mismatch fell from $0.372$ at $c=1.147$ to $0.034$ at $1.148$ and $0.0019$ at $1.1482$. It stayed small at $1.15$. That suggests a lower edge near $1.148$, with no clear selection of a single charge yet. I’m repeating the test with eight light states and higher-order equations.
+With only ten states singled out, the positive-tail mismatch fell from 0.372 at $c=1.147$ to 0.034 at 1.148 and 0.0019 at 1.1482. It stayed small at 1.15. That suggests a lower edge near 1.148, with no clear selection of a single charge yet. I’m repeating the test with eight light states and higher-order equations.
 
 ### 15:33:38 CET · Assistant progress
 
-The eight-state test shows the same drop near $1.148$. I also put the original $h\approx4.88$ state back into the light fit. At $c=1.15$, its strength in the first two fields fell from the old $8.2\times10^{-4}$ to about $3\times10^{-5}$, and its preferred position moved when I changed the tail weighting. I don’t see evidence yet for a particular charge where it vanishes.
+The eight-state test shows the same drop near 1.148. I also put the original $h\approx4.88$ state back into the light fit. At $c=1.15$, its strength in the first two fields fell from the old 8.2 × 10⁻⁴ to about 3 × 10⁻⁵, and its preferred position moved when I changed the tail weighting. I don’t see evidence yet for a particular charge where it vanishes.
 
 ### 15:36:08 CET · User
 
@@ -1910,15 +1910,15 @@ Isn't the sharper prediction of the control at c=8/7 due to the fact that we kno
 
 ### 15:38:23 CET · Assistant progress
 
-I checked the inputs. The earlier local derivative test did start from the exact first ten control dimensions. The broader scan used fitted dimensions but included $8/7$ as a sample. I’m building a separate comparison whose tables use only rough estimates of the first three external dimensions. I’ll vary the number of additional light states and measure how much a change in $c$ costs after all those dimensions and couplings have readjusted.
+I checked the inputs. The earlier local derivative test did start from the exact first ten control dimensions. The broader scan used fitted dimensions but included 8/7 as a sample. I’m building a separate comparison whose tables use only rough estimates of the first three external dimensions. I’ll vary the number of additional light states and measure how much a change in $c$ costs after all those dimensions and couplings have readjusted.
 
 ### 15:42:52 CET · Assistant progress
 
-The new comparison varies $c,h_1,h_2,h_3$ independently. It also recomputes the averaged tail as they move. I checked the derivative with respect to $c$ against finite differences on both branches. The relative discrepancies were below $10^{-6}$ in the first test.
+The new comparison varies $c,h_1,h_2,h_3$ independently. It also recomputes the averaged tail as they move. I checked the derivative with respect to $c$ against finite differences on both branches. The relative discrepancies were below 10⁻⁶ in the first test.
 
 ### 15:47:43 CET · Assistant progress
 
-I removed the starting dimensions for states 4 through 10 in both examples. A positive spectral fit inferred the control peaks near $4.0002,5.0062,7.2070,8.0073,9.1956,9.9954,10.2076$. The joint fit then returned to $1.1428571465$, while the candidate went to the edge of its charge window. This still used approximate couplings among the first three fields. I’ll test whether those can be inferred too.
+I removed the starting dimensions for states 4 through 10 in both examples. A positive spectral fit inferred the control peaks near $4.0002,5.0062,7.2070,8.0073,9.1956,9.9954,10.2076$. The joint fit then returned to 1.1428571465, while the candidate went to the edge of its charge window. This still used approximate couplings among the first three fields. I’ll test whether those can be inferred too.
 
 ### 15:49:44 CET · User
 
@@ -1950,7 +1950,7 @@ Does it look like there is any global symmetry in the candidate (it would should
 
 ### 15:57:03 CET · Assistant progress
 
-The three-field search has now recovered the next seven peaks in both examples without any starting OPE coefficients or higher dimensions. I supplied a neighborhood for $c,h_1,h_2,h_3$ and imposed parity. After refitting, the control returned to within about $2\times10^{-9}$ of $8/7$. The candidate’s charge is still much less sharply determined. This strengthens my confidence in its low spectrum.
+The three-field search has now recovered the next seven peaks in both examples without any starting OPE coefficients or higher dimensions. I supplied a neighborhood for $c,h_1,h_2,h_3$ and imposed parity. After refitting, the control returned to within about 2 × 10⁻⁹ of 8/7. The candidate’s charge is still much less sharply determined. This strengthens my confidence in its low spectrum.
 
 ### 15:58:53 CET · User
 
@@ -1970,11 +1970,11 @@ I’ll compare the low dimensions across the latest fits and separate two source
 
 ### 16:04:06 CET · Assistant progress
 
-The first six levels also survive a search that starts with approximate values of $c,h_1,h_2,h_3$ and no supplied OPE coefficients. I’m now testing how much fixing even one dimension would sharpen the apparent estimate of $c$, using the same procedure on the $8/7$ control.
+The first six levels also survive a search that starts with approximate values of $c,h_1,h_2,h_3$ and no supplied OPE coefficients. I’m now testing how much fixing even one dimension would sharpen the apparent estimate of $c$, using the same procedure on the 8/7 control.
 
 ### 16:06:07 CET · Assistant progress
 
-The matched test found a large difference. Once all ten dimensions and their couplings can move, shifting $c$ by $10^{-6}$ changes the candidate’s fit score by about $0.0001$, while the control’s score rises from about 52 to over 250. Fixing $h_1$ alone would make the candidate look about a million times more sensitive to $c$ in this test.
+The matched test found a large difference. Once all ten dimensions and their couplings can move, shifting $c$ by 10⁻⁶ changes the candidate’s fit score by about 0.0001, while the control’s score rises from about 52 to over 250. Fixing $h_1$ alone would make the candidate look about a million times more sensitive to $c$ in this test.
 
 ### 16:06:43 CET · User
 
@@ -1986,7 +1986,7 @@ Of course, we must treat the bulk spectrum as unknown, but it would be interesti
 
 ### 16:10:20 CET · Assistant progress
 
-The annulus check reproduces the $8/7$ control’s $g=0.541626$ and its first two bulk dimensions, $0.11429$ and $0.17143$, using 24 boundary levels. For the candidate near $c=1.15$, the same calculation suggests $g$ around $0.44$–$0.45$. Its lightest bulk peaks move more as I vary the resolution. I’ll test what positivity alone forces before interpreting them.
+The annulus check reproduces the 8/7 control’s $g=0.541626$ and its first two bulk dimensions, 0.11429 and 0.17143, using 24 boundary levels. For the candidate near $c=1.15$, the same calculation suggests $g$ around 0.44–0.45. Its lightest bulk peaks move more as I vary the resolution. I’ll test what positivity alone forces before interpreting them.
 
 ### 16:14:10 CET · Assistant progress
 
@@ -1998,15 +1998,15 @@ I'm not sure how much time to spend on the annulus. It's probably worth explorin
 
 ### 16:19:17 CET · Assistant progress
 
-At $c=1.15$, I estimated $C_{444}$ while withholding $4444$ and all three $444i$ correlators. At Taylor order 31 I got $6.90224005$. Including the withheld equations moved it to $6.90224001$. That’s encouraging for the light data. I’m also testing the higher spectrum explicitly, since this first comparison lets the heavy contribution adjust.
+At $c=1.15$, I estimated $C_{444}$ while withholding 4444 and all three $444i$ correlators. At Taylor order 31 I got 6.90224005. Including the withheld equations moved it to 6.90224001. That’s encouraging for the light data. I’m also testing the higher spectrum explicitly, since this first comparison lets the heavy contribution adjust.
 
 ### 16:21:35 CET · Assistant progress
 
-With ten explicit levels at $c=1.15$, adding field 4 shifts each of the first six dimensions by less than $7\times10^{-9}$ at Taylor orders 31, 47 and 63 in the matched fits. With only eight explicit levels the shifts reach $6\times10^{-7}$. The difference shows why I’m keeping the choice of boundary cutoff in the uncertainty estimate.
+With ten explicit levels at $c=1.15$, adding field 4 shifts each of the first six dimensions by less than 7 × 10⁻⁹ at Taylor orders 31, 47 and 63 in the matched fits. With only eight explicit levels the shifts reach 6 × 10⁻⁷. The difference shows why I’m keeping the choice of boundary cutoff in the uncertainty estimate.
 
 ### 16:23:06 CET · Assistant progress
 
-The stricter prediction test exposed a limitation. When I freeze the whole fitted spectrum, including all high couplings, the withheld $4444$ equation has a large residual. The fit with two or fewer copies of field 4 predicts the light couplings much better than it predicts the heavy $4\times4$ contribution. I’ll compare this with the control and check whether fitting $4444$ changes the light data.
+The stricter prediction test exposed a limitation. When I freeze the whole fitted spectrum, including all high couplings, the withheld 4444 equation has a large residual. The fit with two or fewer copies of field 4 predicts the light couplings much better than it predicts the heavy $4\times4$ contribution. I’ll compare this with the control and check whether fitting 4444 changes the light data.
 
 ### 16:27:40 CET · User
 
@@ -2022,7 +2022,7 @@ Since we are now including the fourth state as external, we should revisit the q
 
 ### 16:33:30 CET · Assistant progress
 
-Including $4444$ in the positive four-probe fit brought its relative residual below $10^{-8}$ on the next eight Taylor coefficients at $c=1.15$. Nearby charges also do well. I’m now testing whether the fourth probe can distinguish them once all four external dimensions move with $c$.
+Including 4444 in the positive four-probe fit brought its relative residual below 10⁻⁸ on the next eight Taylor coefficients at $c=1.15$. Nearby charges also do well. I’m now testing whether the fourth probe can distinguish them once all four external dimensions move with $c$.
 
 ### 16:35:31 CET · Assistant progress
 
@@ -2030,15 +2030,15 @@ The four-probe fits at $c=1.1481,\ 1.1500,\ 1.1530$ still give similar scores af
 
 ### 16:36:34 CET · Assistant progress
 
-The coupling matrices agree too. At $c=1.15$, the next six concentrations match within $3\times10^{-5}$ in dimension and about $0.012\%$ in their shared OPE products. Each is dominated by one coupling direction. Both fits also lose the weaker feature near $h=18$ at $c=1.1481$. That makes it worth checking as a possible lower edge of the branch.
+The coupling matrices agree too. At $c=1.15$, the next six concentrations match within 3 × 10⁻⁵ in dimension and about $0.012\%$ in their shared OPE products. Each is dominated by one coupling direction. Both fits also lose the weaker feature near $h=18$ at $c=1.1481$. That makes it worth checking as a possible lower edge of the branch.
 
 ### 16:42:30 CET · Assistant progress
 
-Near $c=1.15$, both fits predict almost the same motion of the first four dimensions when $c$ changes. For example, increasing $c$ by $10^{-5}$ lowers $h_4$ by about $0.00029$. I’m testing how much the fourth field constrains $c$ once the fit can follow that motion.
+Near $c=1.15$, both fits predict almost the same motion of the first four dimensions when $c$ changes. For example, increasing $c$ by 10⁻⁵ lowers $h_4$ by about 0.00029. I’m testing how much the fourth field constrains $c$ once the fit can follow that motion.
 
 ### 16:44:25 CET · Assistant progress
 
-A first check found a numerical trap. A linear approximation to the blocks made $c$ look sharply determined even when it distorted the fit at the known $8/7$ solution. I’m increasing the interpolation order and checking displaced charges with fresh block calculations before assigning any precision to $c$.
+A first check found a numerical trap. A linear approximation to the blocks made $c$ look sharply determined even when it distorted the fit at the known 8/7 solution. I’m increasing the interpolation order and checking displaced charges with fresh block calculations before assigning any precision to $c$.
 
 ### 16:46:18 CET · User
 
@@ -2050,15 +2050,15 @@ Since you seem to think that you know the low-lying spectrum reasonably accurate
 
 ### 16:49:36 CET · Assistant progress
 
-The known $8/7$ solution also does poorly on the withheld $4444$ test. With the same fitting procedure, the mismatch is about 45%, compared with 68% for the candidate. That weakens the case against the candidate from this test. Both fits leave too much freedom in the heavy couplings to field 4.
+The known 8/7 solution also does poorly on the withheld 4444 test. With the same fitting procedure, the mismatch is about 45%, compared with 68% for the candidate. That weakens the case against the candidate from this test. Both fits leave too much freedom in the heavy couplings to field 4.
 
 ### 16:51:02 CET · Assistant progress
 
-The three-field fit at $c=1.15$ has now passed a separate numerical check on fresh test functions. The largest relative discrepancies were $4.5\times10^{-5}$ for Gaussians and $1.0\times10^{-3}$ for the more oscillatory Hermite tests. I’m running the same checks on the control. The fifth-field block calculations are underway for both.
+The three-field fit at $c=1.15$ has now passed a separate numerical check on fresh test functions. The largest relative discrepancies were 4.5 × 10⁻⁵ for Gaussians and 1.0 × 10⁻³ for the more oscillatory Hermite tests. I’m running the same checks on the control. The fifth-field block calculations are underway for both.
 
 ### 16:55:36 CET · Assistant progress
 
-I’m adding a second test for field 5. Alongside predicting its own correlators, I’ll check whether the new mixed equations help predict $4444$ when the fit still hasn’t seen it. That tests whether the fifth probe resolves the ambiguity we saw with four.
+I’m adding a second test for field 5. Alongside predicting its own correlators, I’ll check whether the new mixed equations help predict 4444 when the fit still hasn’t seen it. That tests whether the fifth probe resolves the ambiguity we saw with four.
 
 ### 16:57:35 CET · Assistant progress
 
@@ -2066,7 +2066,7 @@ With a 1% increase in the allowed training error, choosing the smallest rescaled
 
 ### 17:03:47 CET · Assistant progress
 
-The first accuracy check for field 5 looks good. I recomputed a sample of the new blocks through descendant level 121 instead of 104, at higher precision. The largest change in the normalized moments was $3.3\times10^{-15}$. This checks the block calculation. The test with all five dimensions moving still needs the remaining derivative tables.
+The first accuracy check for field 5 looks good. I recomputed a sample of the new blocks through descendant level 121 instead of 104, at higher precision. The largest change in the normalized moments was 3.3 × 10⁻¹⁵. This checks the block calculation. The test with all five dimensions moving still needs the remaining derivative tables.
 
 ### 17:07:33 CET · Assistant progress
 
@@ -2082,7 +2082,7 @@ I found a better fit at $c=1.1481$, but it asks for a small **negative squared c
 
 ### 17:14:45 CET · Assistant progress
 
-The fresh three-probe tests are complete. At $c=1.15$, the pooled relative errors were $8.6\times10^{-6}$, $7.4\times10^{-6}$ and $1.5\times10^{-4}$ across the three packet families. The $8/7$ control gave $2.5\times10^{-5}$, $1.9\times10^{-5}$ and $2.6\times10^{-4}$. That’s encouraging for the tested products. Several charges do comparably well, so these checks don’t single out $1.15$.
+The fresh three-probe tests are complete. At $c=1.15$, the pooled relative errors were 8.6 × 10⁻⁶, 7.4 × 10⁻⁶ and 1.5 × 10⁻⁴ across the three packet families. The 8/7 control gave 2.5 × 10⁻⁵, 1.9 × 10⁻⁵ and 2.6 × 10⁻⁴. That’s encouraging for the tested products. Several charges do comparably well, so these checks don’t single out 1.15.
 
 ### 17:16:11 CET · Assistant progress
 
@@ -2090,11 +2090,11 @@ The fourth field reproduces the turn in the fitted curve. At $h_1=1.60528$, the 
 
 ### 17:18:35 CET · Assistant progress
 
-In a matched four-field test, two displaced starts recovered $c=1.1428571393$ for the control, within $4\times10^{-9}$ of $8/7$. The candidate ended at $1.14998855$ and $1.15000227$, with nearly equal scores. Both tests used inferred higher levels and left the dimensions free. I’m repeating them with more accurate interpolation because the candidate’s small differences are sensitive to that choice.
+In a matched four-field test, two displaced starts recovered $c=1.1428571393$ for the control, within 4 × 10⁻⁹ of 8/7. The candidate ended at 1.14998855 and 1.15000227, with nearly equal scores. Both tests used inferred higher levels and left the dimensions free. I’m repeating them with more accurate interpolation because the candidate’s small differences are sensitive to that choice.
 
 ### 17:21:11 CET · Assistant progress
 
-I’ve started a separate check on the input assumptions. I give the solver $c$, the first four dimensions and their reflection parities, then remove every OPE coefficient and all higher positions. I’ll see whether the positive spectrum puts the fifth field back near $8.204$, and repeat the check on the control.
+I’ve started a separate check on the input assumptions. I give the solver $c$, the first four dimensions and their reflection parities, then remove every OPE coefficient and all higher positions. I’ll see whether the positive spectrum puts the fifth field back near 8.204, and repeat the check on the control.
 
 ### 17:23:31 CET · User
 
@@ -2102,23 +2102,23 @@ Is it possible that the candidate has c=8/7 exactly?
 
 ### 17:27:56 CET · Assistant progress
 
-The earlier scan did reach $8/7$ on the candidate branch, with $h_1\simeq1.85177$. The known solution there has $h_1=1.2$. I found a tentative positivity violation for the candidate’s first three dimensions and am checking it at higher precision, including a test that lets the third dimension vary.
+The earlier scan did reach 8/7 on the candidate branch, with $h_1\simeq1.85177$. The known solution there has $h_1=1.2$. I found a tentative positivity violation for the candidate’s first three dimensions and am checking it at higher precision, including a test that lets the third dimension vary.
 
 ### 17:29:26 CET · Assistant progress
 
-In the separate four-field test, I removed all input OPE coefficients and every dimension above $h_4$. At $c=1.15$, the first new concentration of positive weight moved from $8.2031$ to $8.2040$ as the fit improved. That agrees with the proposed fifth field. I’ll now let the first four dimensions move too.
+In the separate four-field test, I removed all input OPE coefficients and every dimension above $h_4$. At $c=1.15$, the first new concentration of positive weight moved from 8.2031 to 8.2040 as the fit improved. That agrees with the proposed fifth field. I’ll now let the first four dimensions move too.
 
 ### 17:31:28 CET · Assistant progress
 
-With all four external dimensions moving again, the fit gives $h_5\simeq8.20398$ and puts the first odd reflection parity at level 10. For the $8/7$ check, allowing $h_3$ to move by $10^{-5}$ already makes the first positivity test inconclusive. I’ll quantify how narrow the obstruction is.
+With all four external dimensions moving again, the fit gives $h_5\simeq8.20398$ and puts the first odd reflection parity at level 10. For the 8/7 check, allowing $h_3$ to move by 10⁻⁵ already makes the first positivity test inconclusive. I’ll quantify how narrow the obstruction is.
 
 ### 17:33:48 CET · Assistant progress
 
-Splitting the possible OPE ratios into eight intervals found a stronger test. Together the intervals cover every ratio, even with $h_3$ allowed to move by $10^{-5}$. I’m rechecking each interval over the full range of heavier dimensions, with $8/7$ entered as a rational number. The first two dimensions are still fixed in this test.
+Splitting the possible OPE ratios into eight intervals found a stronger test. Together the intervals cover every ratio, even with $h_3$ allowed to move by 10⁻⁵. I’m rechecking each interval over the full range of heavier dimensions, with 8/7 entered as a rational number. The first two dimensions are still fixed in this test.
 
 ### 17:38:00 CET · Assistant progress
 
-The fresh fit at $8/7$ moved both $h_1$ and $h_2$ by less than $9\times10^{-10}$, and $h_3$ by $1.8\times10^{-9}$. That makes the earlier triple a good numerical target. I’m checking whether the positivity violation survives those small shifts.
+The fresh fit at 8/7 moved both $h_1$ and $h_2$ by less than 9 × 10⁻¹⁰, and $h_3$ by 1.8 × 10⁻⁹. That makes the earlier triple a good numerical target. I’m checking whether the positivity violation survives those small shifts.
 
 <a name="c148-first-estimate"></a>
 
@@ -2134,11 +2134,11 @@ Let's assume that c=8/7 for now and push the candidate fit.
 
 ### 17:43:24 CET · Assistant progress
 
-I’ve started two fixed-$8/7$ fits that allow extra states from $h=4.62$ upward. One starts with the candidate’s higher spectrum, the other rebuilds it from a positive mesh. I’m also preparing the blocks for a fifth external probe at $8/7$.
+I’ve started two fixed-8/7 fits that allow extra states from $h=4.62$ upward. One starts with the candidate’s higher spectrum, the other rebuilds it from a positive mesh. I’m also preparing the blocks for a fifth external probe at 8/7.
 
 ### 17:50:06 CET · Assistant progress
 
-I’m pausing the broader charge scans at their saved checkpoints to give $8/7$ more computing time. A higher-order test suggests that adding weight only above the proposed third field may be insufficient. I’ve opened the interval between the second and third fields too.
+I’m pausing the broader charge scans at their saved checkpoints to give 8/7 more computing time. A higher-order test suggests that adding weight only above the proposed third field may be insufficient. I’ve opened the interval between the second and third fields too.
 
 ### 18:03:36 CET · Assistant progress
 
@@ -2146,7 +2146,7 @@ Opening the spectrum below the third field brings the fitted crossing error down
 
 ### 18:07:30 CET · Assistant progress
 
-With three probes and 16 resolved levels, the fit that allows signed corrections in the tail keeps $h_1$ near $1.8517736509$ through derivative order 111. The positivity test still rejects that neighborhood under the proposed gap. I’m now testing whether the conflict persists when the light dimensions and couplings vary together.
+With three probes and 16 resolved levels, the fit that allows signed corrections in the tail keeps $h_1$ near 1.8517736509 through derivative order 111. The positivity test still rejects that neighborhood under the proposed gap. I’m now testing whether the conflict persists when the light dimensions and couplings vary together.
 
 ### 18:10:30 CET · User
 
@@ -2154,11 +2154,11 @@ Can you just search for a solution reasonably close to the candidate solution, b
 
 ### 18:13:14 CET · Assistant progress
 
-The two-generator rebuild is running from 32 perturbed starts. Some keep only the first two fields as starting guesses and regenerate everything above them. Others start with a longer piece of the candidate. Every dimension and allowed coupling moves in the fit, with $c$ fixed at $8/7$.
+The two-generator rebuild is running from 32 perturbed starts. Some keep only the first two fields as starting guesses and regenerate everything above them. Others start with a longer piece of the candidate. Every dimension and allowed coupling moves in the fit, with $c$ fixed at 8/7.
 
 ### 18:17:40 CET · Assistant progress
 
-The best two-generator restart started with six perturbed fields. After adding the third probe, the mixed correlators predicted $C_{333}=-1.48729$. Including the remaining correlators moved it to $-1.48722$. I’m now using the higher states suggested by that fit to build the next stage.
+The best two-generator restart started with six perturbed fields. After adding the third probe, the mixed correlators predicted $C_{333}=-1.48729$. Including the remaining correlators moved it to -1.48722. I’m now using the higher states suggested by that fit to build the next stage.
 
 ### 18:19:03 CET · Assistant progress
 
@@ -2166,7 +2166,7 @@ The five-field and six-field restarts both found peaks near $10.3725,\ 11.1482,\
 
 ### 18:26:03 CET · Assistant progress
 
-One positive two-generator fit now satisfies all 182 fitted equations to machine precision. It uses many extra weak exchanges, and its error rises to about $6.5\times10^{-5}$ on unused derivatives. I’m increasing the order and trying a second start with less extra spectral weight to see what the fit actually needs.
+One positive two-generator fit now satisfies all 182 fitted equations to machine precision. It uses many extra weak exchanges, and its error rises to about 6.5 × 10⁻⁵ on unused derivatives. I’m increasing the order and trying a second start with less extra spectral weight to see what the fit actually needs.
 
 ### 18:31:28 CET · User
 
@@ -2178,7 +2178,7 @@ I’ll test that directly at $c=8/7$, keeping the same light states and parities
 
 ### 18:34:01 CET · Assistant progress
 
-With two probes and the original ten light states, the first 70 equations fit to about $10^{-12}$ RMS. The error grows as I add equations. I’m checking whether changing the heavy spectrum can absorb that discrepancy while the light states move together.
+With two probes and the original ten light states, the first 70 equations fit to about 10⁻¹² RMS. The error grows as I add equations. I’m checking whether changing the heavy spectrum can absorb that discrepancy while the light states move together.
 
 ### 18:36:24 CET · Assistant progress
 
@@ -2186,7 +2186,7 @@ I’ve started a stricter version using the earlier $c=1.15$ fit. It preserves a
 
 ### 18:41:29 CET · Assistant progress
 
-The stricter three-probe run reaches $4.14\times10^{-7}$ RMS on 594 equations, close to the result with a fresh heavy spectrum. I’m now testing the two-probe fit away from the crossing-symmetric point, where a few accurate derivatives can hide a larger mismatch.
+The stricter three-probe run reaches 4.14 × 10⁻⁷ RMS on 594 equations, close to the result with a fresh heavy spectrum. I’m now testing the two-probe fit away from the crossing-symmetric point, where a few accurate derivatives can hide a larger mismatch.
 
 ### 18:43:43 CET · User
 
@@ -2206,15 +2206,15 @@ How are you dealing with the heavy tails?
 
 ### 18:48:50 CET · Assistant progress
 
-Independent high-precision checks now give $1.30\times10^{-13}$ RMS for 98 two-probe equations and $1.69\times10^{-14}$ for 108 three-probe equations. These are separate fits with the same 16 light states. The three-probe fit includes fewer derivatives, so I’m comparing them at matching orders as well.
+Independent high-precision checks now give 1.30 × 10⁻¹³ RMS for 98 two-probe equations and 1.69 × 10⁻¹⁴ for 108 three-probe equations. These are separate fits with the same 16 light states. The three-probe fit includes fewer derivatives, so I’m comparing them at matching orders as well.
 
 ### 18:51:02 CET · Assistant progress
 
-I’ve saved the 16-level comparison (`generator/next/results/fixed87_sixteen.csv`) and couplings (`generator/next/results/fixed87_couplings.csv`). The four-probe fit is a caution. Its averaged tail predicts $C_{444}$ within $10^{-9}$ of the refit, but one explicit positive fit moved $h_5$ by about $0.0015$. I’m checking how much of that shift comes from the heavy spectrum and how the fit weights different correlators.
+I’ve saved the 16-level comparison (`generator/next/results/fixed87_sixteen.csv`) and couplings (`generator/next/results/fixed87_couplings.csv`). The four-probe fit is a caution. Its averaged tail predicts $C_{444}$ within 10⁻⁹ of the refit, but one explicit positive fit moved $h_5$ by about 0.0015. I’m checking how much of that shift comes from the heavy spectrum and how the fit weights different correlators.
 
 ### 18:54:34 CET · Assistant progress
 
-The three-probe positive fit now reaches derivative order 71. Its RMS fell from $4.14\times10^{-7}$ at order 43 to $3.35\times10^{-7}$, and the next eight orders give $1.45\times10^{-6}$ without refitting. The 16-state five-probe fit also gives a new mixed-row prediction, $C_{555}=68.53561018$, versus $68.53561016$ after including the withheld rows. That comparison still uses the averaged tail.
+The three-probe positive fit now reaches derivative order 71. Its RMS fell from 4.14 × 10⁻⁷ at order 43 to 3.35 × 10⁻⁷, and the next eight orders give 1.45 × 10⁻⁶ without refitting. The 16-state five-probe fit also gives a new mixed-row prediction, $C_{555}=68.53561018$, versus 68.53561016 after including the withheld rows. That comparison still uses the averaged tail.
 
 ### 18:57:21 CET · User
 
@@ -2226,43 +2226,43 @@ what does including the withheld rows mean?
 
 ### 19:00:22 CET · Assistant progress
 
-I checked the omitted Cardy mean by integrating farther, up to $h=135$. For three probes through order 71, the part above $h=72$ contributes about $1.7\times10^{-18}$ RMS. That’s far below the observed discrepancy. The harder question is how the actual OPE weight is distributed between $16.65$ and $72$.
+I checked the omitted Cardy mean by integrating farther, up to $h=135$. For three probes through order 71, the part above $h=72$ contributes about 1.7 × 10⁻¹⁸ RMS. That’s far below the observed discrepancy. The harder question is how the actual OPE weight is distributed between 16.65 and 72.
 
 ### 19:02:20 CET · Assistant progress
 
-For field five, the weighted residual norm on the 160 withheld equations was $28.12$ before refitting and $27.92$ afterward. For field four it fell from $51.14$ to $22.38$. So the tiny shifts in the two self-couplings hide a real difference in how well the rest of the correlators were predicted. These are scores under the averaged-tail model.
+For field five, the weighted residual norm on the 160 withheld equations was 28.12 before refitting and 27.92 afterward. For field four it fell from 51.14 to 22.38. So the tiny shifts in the two self-couplings hide a real difference in how well the rest of the correlators were predicted. These are scores under the averaged-tail model.
 
 ### 19:06:03 CET · Assistant progress
 
-Through derivative order 87, the three-probe positive fit gives $3.13\times10^{-7}$ RMS. The next eight orders give $1.64\times10^{-6}$. The first six weights moved by less than $10^{-6}$ from the order-71 fit. The six-probe blocks at the reference dimensions are ready, and I’m using them for the first mixed-correlator prediction while the derivatives needed to move those dimensions finish computing.
+Through derivative order 87, the three-probe positive fit gives 3.13 × 10⁻⁷ RMS. The next eight orders give 1.64 × 10⁻⁶. The first six weights moved by less than 10⁻⁶ from the order-71 fit. The six-probe blocks at the reference dimensions are ready, and I’m using them for the first mixed-correlator prediction while the derivatives needed to move those dimensions finish computing.
 
 ### 19:09:53 CET · Assistant progress
 
-I split the $66ij$ equations into two groups, using $i=j$ and $i\ne j$ separately. They give $C_{666}\approx27.78432$ and $27.78428$. Individual pairs can give much less consistent answers, so I’d quote $27.7843$ only as a working estimate under the averaged-tail assumptions.
+I split the $66ij$ equations into two groups, using $i=j$ and $i\ne j$ separately. They give $C_{666}\approx27.78432$ and 27.78428. Individual pairs can give much less consistent answers, so I’d quote 27.7843 only as a working estimate under the averaged-tail assumptions.
 
 ### 19:12:30 CET · Assistant progress
 
-For the sixth probe, I first fit the equations with one or two copies of field 6. “Including the withheld rows” means I then add the derivatives of $666i$ and $6666$ to the fit. The key test is how well the first fit predicted those derivatives before it saw them. I’m checking that prediction again with the six external dimensions free to move.
+For the sixth probe, I first fit the equations with one or two copies of field 6. “Including the withheld rows” means I then add the derivatives of $666i$ and 6666 to the fit. The key test is how well the first fit predicted those derivatives before it saw them. I’m checking that prediction again with the six external dimensions free to move.
 
 ### 19:14:26 CET · Assistant progress
 
-I also checked whether the heavy cutoff was driving the three-probe result. Through derivative order 95, adding 126 positive quadrature points above $h=72$ and refitting changed the RMS from $3.015\times10^{-7}$ to $3.021\times10^{-7}$. The first six dimensions agree to about $10^{-8}$ in that comparison. I’ll repeat it through order 111, where the omitted tail contributes more.
+I also checked whether the heavy cutoff was driving the three-probe result. Through derivative order 95, adding 126 positive quadrature points above $h=72$ and refitting changed the RMS from 3.015 × 10⁻⁷ to 3.021 × 10⁻⁷. The first six dimensions agree to about 10⁻⁸ in that comparison. I’ll repeat it through order 111, where the omitted tail contributes more.
 
 ### 19:20:09 CET · Assistant progress
 
-With all six external dimensions free, the first run through order 31 gives $C_{666}=27.78427687$ before adding the reserved equations and $27.78427689$ afterward. The dimensions moved by at most $3.2\times10^{-9}$ in this fit. That agreement still depends on the averaged heavy spectrum. I’m checking how much survives when all exchanges must come from explicit, shared OPE coefficients.
+With all six external dimensions free, the first run through order 31 gives $C_{666}=27.78427687$ before adding the reserved equations and 27.78427689 afterward. The dimensions moved by at most 3.2 × 10⁻⁹ in this fit. That agreement still depends on the averaged heavy spectrum. I’m checking how much survives when all exchanges must come from explicit, shared OPE coefficients.
 
 ### 19:21:39 CET · Assistant progress
 
-Through order 111, the two positive three-probe fits give RMS errors of $2.96\times10^{-7}$ and $3.03\times10^{-7}$, with and without the extra high points respectively reversed in size. The first six dimensions still agree within $10^{-7}$. Extending the tail hasn’t resolved the discrepancy, so I’m recomputing the derivatives independently at higher precision.
+Through order 111, the two positive three-probe fits give RMS errors of 2.96 × 10⁻⁷ and 3.03 × 10⁻⁷, with and without the extra high points respectively reversed in size. The first six dimensions still agree within 10⁻⁷. Extending the tail hasn’t resolved the discrepancy, so I’m recomputing the derivatives independently at higher precision.
 
 ### 19:22:49 CET · Assistant progress
 
-At the same order 47 as the initial six-probe run, freeing the external dimensions changes $C_{666}$ by about $1.7\times10^{-6}$. The mixed fit gives $27.784276965$, and adding $666i$ and $6666$ gives $27.784276973$. Their weighted residual norm barely changes, from 28.68 to 28.61. That supports the coupling estimate within this model, while leaving a measurable crossing error.
+At the same order 47 as the initial six-probe run, freeing the external dimensions changes $C_{666}$ by about 1.7 × 10⁻⁶. The mixed fit gives 27.784276965, and adding $666i$ and 6666 gives 27.784276973. Their weighted residual norm barely changes, from 28.68 to 28.61. That supports the coupling estimate within this model, while leaving a measurable crossing error.
 
 ### 19:26:54 CET · Assistant progress
 
-The largest three-probe error stays in the same equation as I raise the cutoff from order 79 to 111. It’s the order-15 row of $1313$, with residual about $2.3\times10^{-6}$. That gives us a specific low-order discrepancy to investigate. The order-111 RMS is $2.96\times10^{-7}$ with the original high points and $3.03\times10^{-7}$ with the extended tail.
+The largest three-probe error stays in the same equation as I raise the cutoff from order 79 to 111. It’s the order-15 row of 1313, with residual about 2.3 × 10⁻⁶. That gives us a specific low-order discrepancy to investigate. The order-111 RMS is 2.96 × 10⁻⁷ with the original high points and 3.03 × 10⁻⁷ with the extended tail.
 
 ### 19:29:52 CET · User
 
@@ -2305,12 +2305,12 @@ The displayed precision is conditional on the averaged-tail approximation.
 **Encouraging findings**
 
 - We successfully introduced the sixth external probe, reaching 11,232 crossing equations through derivative order 63.
-- Before including the 192 withheld equations, we predicted $C_{666}=27.784276983$. After including them, we obtained $27.784276992$.
-- With three external probes, we reached derivative order 111 using explicit positive OPE products. Extending the heavy spectrum from $h=72$ to $91$ changed the first six dimensions by less than $10^{-7}$.
+- Before including the 192 withheld equations, we predicted $C_{666}=27.784276983$. After including them, we obtained 27.784276992.
+- With three external probes, we reached derivative order 111 using explicit positive OPE products. Extending the heavy spectrum from $h=72$ to 91 changed the first six dimensions by less than 10⁻⁷.
 
 **Reasons for caution**
 
-- The positive three-probe fits retain an RMS crossing error around $3\times10^{-7}$. The largest discrepancy persists in derivative order 15 of the $1313$ correlator.
+- The positive three-probe fits retain an RMS crossing error around 3 × 10⁻⁷. The largest discrepancy persists in derivative order 15 of the 1313 correlator.
 - The positive four-probe fit shifts some light dimensions appreciably, particularly $h_5$, which moves by about 0.0015.
 - The positive five- and six-probe fits remain preliminary.
 - A separate numerical positivity test suggests a possible obstruction very close to the estimated spectrum. Its independent verification is unfinished.
@@ -2331,7 +2331,7 @@ What's your overall assessment? Do you think we're close to a genuine quantum bo
 
 ### 21:19:53 CET · Assistant progress
 
-I’ll check the saved results against the known $8/7$ control and the positivity tests. I’ll keep the numerical runs paused.
+I’ll check the saved results against the known 8/7 control and the positivity tests. I’ll keep the numerical runs paused.
 
 ### 21:21:14 CET · Assistant
 
@@ -2351,7 +2351,7 @@ We could therefore be following a very precise continuation of a solution into a
 
 There is now fairly direct evidence for this interpretation in the additional boundary-crossing checks (`boundary-check/full/README.md`).
 
-- At $8/7$, a numerical positivity test finds an obstruction even when the first three dimensions and seven light OPE coefficients vary independently within a small neighborhood, allowing **arbitrary positive spectral matrices above $h=6.5$**. This test makes no Cardy assumption.
+- At 8/7, a numerical positivity test finds an obstruction even when the first three dimensions and seven light OPE coefficients vary independently within a small neighborhood, allowing **arbitrary positive spectral matrices above $h=6.5$**. This test makes no Cardy assumption.
 - The obstruction is numerical, with finite descendant truncation and interpolation errors. It remains possible that a larger deformation or an additional weak state resolves it.
 
 #### The most interesting development
@@ -2360,10 +2360,10 @@ The comparison with the nearby charge $c_*\approx1.14810345$ is striking. Using 
 
 | | $c=8/7$ | $c=c_*$ |
 |---|---:|---:|
-| Fitted RMS | $4.73\times10^{-7}$ | $1.71\times10^{-10}$ |
-| Withheld RMS | $1.53\times10^{-6}$ | $2.47\times10^{-10}$ |
+| Fitted RMS | 4.73 × 10⁻⁷ | 1.71 × 10⁻¹⁰ |
+| Withheld RMS | 1.53 × 10⁻⁶ | 2.47 × 10⁻¹⁰ |
 
-At $c_*$, a positive four-external-field fit also reaches $5.94\times10^{-11}$ RMS on 2,432 equations. Its extrapolation to higher derivatives remains substantially worse.
+At $c_*$, a positive four-external-field fit also reaches 5.94 × 10⁻¹¹ RMS on 2,432 equations. Its extrapolation to higher derivatives remains substantially worse.
 
 The particular value of $c_*$ comes from the possible decoupling of an exchange near $h=18.15$. Its apparent precision is conditional on that assumption. Charge investigation (`boundary-check/charge/README.md`)
 
@@ -2371,9 +2371,9 @@ The particular value of $c_*$ comes from the possible decoupling of an exchange 
 
 I suspect we may be seeing a continuous family of approximate crossing solutions, with a physical endpoint somewhere near $c=1.1481$. The signed-tail approximation may be allowing us to continue smoothly past that endpoint.
 
-That would explain both the extraordinary stability of the light data and the difficulties with positivity at $8/7$.
+That would explain both the extraordinary stability of the light data and the difficulties with positivity at 8/7.
 
-**I would absolutely continue investigating this branch.** My priority would be establishing whether the apparent positivity transition near $1.1481$ survives increasingly accurate treatments of the heavy spectrum. I would put that ahead of adding a seventh external field.
+**I would absolutely continue investigating this branch.** My priority would be establishing whether the apparent positivity transition near 1.1481 survives increasingly accurate treatments of the heavy spectrum. I would put that ahead of adding a seventh external field.
 
 If the transition survives, I would become substantially more optimistic that we are approaching a genuine new quantum boundary space.
 
@@ -2409,7 +2409,7 @@ We have already partially explored this with the positive fits. However, those c
 4. Track the convergence of the light spectrum and OPE coefficients, including the central charge.
 5. Introduce the fourth external field once the three-field results stabilize.
 
-I would perform this experiment in parallel on the known $8/7$ solution, our candidate at $8/7$, and our candidate near $1.1481$.
+I would perform this experiment in parallel on the known 8/7 solution, our candidate at 8/7, and our candidate near 1.1481.
 
 #### What I would find convincing
 
@@ -2427,11 +2427,11 @@ Ok, let's do this. Start with the known solution at c=8/7 to calibrate the metho
 
 ### 21:25:33 CET · Assistant progress
 
-I’ll start with the known $8/7$ boundary and use it to choose how many derivatives to trust at each spectral cutoff. Then I’ll apply the same procedure to both candidate charges. Every crossing sum will contain only the vacuum and explicit primaries.
+I’ll start with the known 8/7 boundary and use it to choose how many derivatives to trust at each spectral cutoff. Then I’ll apply the same procedure to both candidate charges. Every crossing sum will contain only the vacuum and explicit primaries.
 
 ### 21:26:45 CET · Assistant progress
 
-I’m using the same known $8/7$ orbit boundary as before, whose first three nonvacuum dimensions are $1.2,3,3.2$. I’ll perturb those dimensions and the couplings, let the fits move them, and measure how accurately they return. I’ll also check derivatives that the optimizer never sees.
+I’m using the same known 8/7 orbit boundary as before, whose first three nonvacuum dimensions are $1.2,3,3.2$. I’ll perturb those dimensions and the couplings, let the fits move them, and measure how accurately they return. I’ll also check derivatives that the optimizer never sees.
 
 ### 21:29:55 CET · Assistant progress
 
@@ -2439,15 +2439,15 @@ I’ve reconstructed the control’s low OPE coefficients from its known spectru
 
 ### 21:33:13 CET · Assistant progress
 
-The control already shows how much the cutoff matters. With 23 exact primaries through $h=16.2$, the RMS crossing error is $1.5\times10^{-8}$ through derivative order 1, but $8.4\times10^{-4}$ through order 17. I’ll use that difference to check whether fitting more derivatives improves the light data or pulls them away from their known values.
+The control already shows how much the cutoff matters. With 23 exact primaries through $h=16.2$, the RMS crossing error is 1.5 × 10⁻⁸ through derivative order 1, but 8.4 × 10⁻⁴ through order 17. I’ll use that difference to check whether fitting more derivatives improves the light data or pulls them away from their known values.
 
 ### 21:35:46 CET · Assistant progress
 
-The finite-sum solver is in place. I checked its derivatives against numerical differences, including changes in $c$, and compared the interpolated crossing sums with a fresh block calculation. The first three-field check agreed to about $3\times10^{-12}$ RMS. I’ll now measure how much the fits move the known light spectrum.
+The finite-sum solver is in place. I checked its derivatives against numerical differences, including changes in $c$, and compared the interpolated crossing sums with a fresh block calculation. The first three-field check agreed to about 3 × 10⁻¹² RMS. I’ll now measure how much the fits move the known light spectrum.
 
 ### 21:37:18 CET · Assistant progress
 
-In a first control fit with 25 primaries, I let $c$, the dimensions and the couplings all move. Giving less weight to the higher derivatives improved the worst error in the first three dimensions from $1.6\times10^{-5}$ to $1.2\times10^{-7}$, even though the unweighted residual got worse. I’m repeating this across cutoffs before choosing the candidate tests.
+In a first control fit with 25 primaries, I let $c$, the dimensions and the couplings all move. Giving less weight to the higher derivatives improved the worst error in the first three dimensions from 1.6 × 10⁻⁵ to 1.2 × 10⁻⁷, even though the unweighted residual got worse. I’m repeating this across cutoffs before choosing the candidate tests.
 
 ### 21:38:24 CET · Assistant progress
 
@@ -2455,31 +2455,31 @@ I’ve started both candidate charges with the same 16 explicit states, using th
 
 ### 21:39:33 CET · Assistant progress
 
-With only 16 states, both candidate charges return close to their earlier light dimensions when higher derivatives get less weight. Giving all 24 derivative orders equal weight moves a light dimension by roughly $0.01$ at either charge. This small truncation doesn’t distinguish them, so I’m checking how the two fits improve as I add explicit states.
+With only 16 states, both candidate charges return close to their earlier light dimensions when higher derivatives get less weight. Giving all 24 derivative orders equal weight moves a light dimension by roughly 0.01 at either charge. This small truncation doesn’t distinguish them, so I’m checking how the two fits improve as I add explicit states.
 
 ### 21:40:39 CET · Assistant progress
 
-The first 32-state tests found a real limitation. At both charges, the first three dimensions returned within $10^{-8}$ of the old guesses, yet the next four derivative orders still miss crossing by about $10^{-3}$ RMS. The control showed a similar mismatch when I rebuilt its higher spectrum. I’ll test whether that error falls as the finite spectrum grows.
+The first 32-state tests found a real limitation. At both charges, the first three dimensions returned within 10⁻⁸ of the old guesses, yet the next four derivative orders still miss crossing by about 10⁻³ RMS. The control showed a similar mismatch when I rebuilt its higher spectrum. I’ll test whether that error falls as the finite spectrum grows.
 
 ### 21:41:49 CET · Assistant progress
 
-With 42 states and randomized higher levels, the fit near $1.1481$ has about seven times less crossing error than the candidate at $8/7$ through order 25. The known boundary also did poorly with this initialization, so I’m checking how much of that difference comes from the optimizer.
+With 42 states and randomized higher levels, the fit near 1.1481 has about seven times less crossing error than the candidate at 8/7 through order 25. The known boundary also did poorly with this initialization, so I’m checking how much of that difference comes from the optimizer.
 
 ### 21:43:30 CET · Assistant progress
 
-I’ve checked a faster way to run the fits against the original solver. They give nearly identical results, and recomputing the crossing residual without the speedup changes it by about $10^{-15}$. I’m using the faster solver to give each 42-state fit a longer run from the same starting point.
+I’ve checked a faster way to run the fits against the original solver. They give nearly identical results, and recomputing the crossing residual without the speedup changes it by about 10⁻¹⁵. I’m using the faster solver to give each 42-state fit a longer run from the same starting point.
 
 ### 21:44:40 CET · Assistant progress
 
-After another 2,100 steps, the fit near $1.1481$ still predicts the next four orders about three to four times better than the $8/7$ candidate. The control exposed an issue with that comparison. Its first 16 states only reach $h=14$, while the candidates reach $h\approx16$. I’ll match the starting cutoff as well as the state count.
+After another 2,100 steps, the fit near 1.1481 still predicts the next four orders about three to four times better than the 8/7 candidate. The control exposed an issue with that comparison. Its first 16 states only reach $h=14$, while the candidates reach $h\approx16$. I’ll match the starting cutoff as well as the state count.
 
 ### 21:46:18 CET · Assistant progress
 
-Matching the starting cutoff made a big difference. With 42 states, the control reached $2.2\times10^{-9}$ RMS through order 25, compared with $8.4\times10^{-7}$ near $1.1481$ and $2.8\times10^{-6}$ for the $8/7$ candidate at the same weighting. I’m checking how these gaps change with more states and a fourth external field.
+Matching the starting cutoff made a big difference. With 42 states, the control reached 2.2 × 10⁻⁹ RMS through order 25, compared with 8.4 × 10⁻⁷ near 1.1481 and 2.8 × 10⁻⁶ for the 8/7 candidate at the same weighting. I’m checking how these gaps change with more states and a fourth external field.
 
 ### 21:47:26 CET · Assistant progress
 
-At 54 states, giving every fitted derivative equal weight produced a clearer separation. Through order 31 the RMS errors were $1.4\times10^{-8}$ for the control, $8.0\times10^{-8}$ near $1.1481$, and $6.5\times10^{-7}$ for the $8/7$ candidate. On the next four orders the two candidates were much closer. I’ll try a second way of choosing the higher states to test that pattern.
+At 54 states, giving every fitted derivative equal weight produced a clearer separation. Through order 31 the RMS errors were 1.4 × 10⁻⁸ for the control, 8.0 × 10⁻⁸ near 1.1481, and 6.5 × 10⁻⁷ for the 8/7 candidate. On the next four orders the two candidates were much closer. I’ll try a second way of choosing the higher states to test that pattern.
 
 ### 21:48:19 CET · Assistant progress
 
@@ -2487,35 +2487,35 @@ The independent high-precision calculation reproduced the 42-state errors for th
 
 ### 21:49:25 CET · Assistant progress
 
-The second initialization also favors the higher charge. With 62 explicit primaries and equal weight through order 33, the $8/7$ candidate is already about two orders of magnitude worse than the fit near $1.1481$. I’ll check which equations account for that gap and whether it survives when fewer starting levels come from the old fit.
+The second initialization also favors the higher charge. With 62 explicit primaries and equal weight through order 33, the 8/7 candidate is already about two orders of magnitude worse than the fit near 1.1481. I’ll check which equations account for that gap and whether it survives when fewer starting levels come from the old fit.
 
 ### 21:50:18 CET · Assistant progress
 
-The worst equation at $8/7$ is again the order-15 derivative of $\langle1313\rangle$, the same one that stood out in the earlier work. This time the fit uses 375 free parameters for 459 real crossing equations, with no averaged contribution. I’ll leave orders 14 and 15 out altogether and see how well each fit predicts them.
+The worst equation at 8/7 is again the order-15 derivative of $\langle1313\rangle$, the same one that stood out in the earlier work. This time the fit uses 375 free parameters for 459 real crossing equations, with no averaged contribution. I’ll leave orders 14 and 15 out altogether and see how well each fit predicts them.
 
 ### 21:51:21 CET · Assistant progress
 
-I also tried starting with only the first six candidate fields. Near $1.1481$, crossing put most of the next coupling strength around $10.25$, $11.15$, $11.97$, and an odd state around $12.29$. Several contributions split across neighboring trial heights. I’ll check whether they converge to single primaries when the heights are free.
+I also tried starting with only the first six candidate fields. Near 1.1481, crossing put most of the next coupling strength around 10.25, 11.15, 11.97, and an odd state around 12.29. Several contributions split across neighboring trial heights. I’ll check whether they converge to single primaries when the heights are free.
 
 ### 21:52:14 CET · Assistant progress
 
-With orders 14 and 15 withheld, their RMS errors were $2.4\times10^{-9}$ for the control, $1.0\times10^{-6}$ at $8/7$, $1.8\times10^{-8}$ at $1.1481$, and $6.3\times10^{-9}$ at $1.14810345$. That’s the clearest separation so far. The two higher charges are close enough that I wouldn’t use this alone to select the last digits.
+With orders 14 and 15 withheld, their RMS errors were 2.4 × 10⁻⁹ for the control, 1.0 × 10⁻⁶ at 8/7, 1.8 × 10⁻⁸ at 1.1481, and 6.3 × 10⁻⁹ at 1.14810345. That’s the clearest separation so far. The two higher charges are close enough that I wouldn’t use this alone to select the last digits.
 
 ### 21:53:35 CET · Assistant progress
 
-Starting from six fields at $c=1.1481$, the fit recovered $10.246902,\ 11.150405,\ 11.965494,\ 12.292631$, with parities $+,+,+,-$. All four agree with the old fit to within $1.6\times10^{-5}$. The $8/7$ candidate also recovered its next four within $10^{-4}$, so local recovery alone doesn’t settle which spectrum extends further.
+Starting from six fields at $c=1.1481$, the fit recovered $10.246902,\ 11.150405,\ 11.965494,\ 12.292631$, with parities $+,+,+,-$. All four agree with the old fit to within 1.6 × 10⁻⁵. The 8/7 candidate also recovered its next four within 10⁻⁴, so local recovery alone doesn’t settle which spectrum extends further.
 
 ### 21:54:34 CET · Assistant progress
 
-I’ve reduced the input further to the first three dimensions and their mutual couplings. Before the final refit, this picked out all five expected control levels between $h=4$ and $9.2$. Near $1.1481$ it found three clear levels around $6.86,\ 8.25,\ 9.09$. The $8/7$ initialization also put a weak contribution at the lower search limit, so I’m checking that separately.
+I’ve reduced the input further to the first three dimensions and their mutual couplings. Before the final refit, this picked out all five expected control levels between $h=4$ and 9.2. Near 1.1481 it found three clear levels around $6.86,\ 8.25,\ 9.09$. The 8/7 initialization also put a weak contribution at the lower search limit, so I’m checking that separately.
 
 ### 21:55:37 CET · Assistant progress
 
-Adding the fourth field widened the gap. With 76 explicit states through derivative order 31, the RMS error was $7.0\times10^{-9}$ for the control, $8.5\times10^{-7}$ near $1.1481$, and $7.8\times10^{-5}$ for the $8/7$ candidate. The higher charge still has a substantial gap to the control. I’m testing larger spectra and letting $c$ move independently.
+Adding the fourth field widened the gap. With 76 explicit states through derivative order 31, the RMS error was 7.0 × 10⁻⁹ for the control, 8.5 × 10⁻⁷ near 1.1481, and 7.8 × 10⁻⁵ for the 8/7 candidate. The higher charge still has a substantial gap to the control. I’m testing larger spectra and letting $c$ move independently.
 
 ### 21:56:54 CET · Assistant progress
 
-When I shift the starting charge by $2.5\times10^{-5}$, the known solution returns to $8/7$ within about $2\times10^{-10}$. The candidate retains several millionths of that shift with little change in the error. Crossing favors the higher neighborhood in these runs, but it hasn’t pinned down a unique charge. I’m also building a tougher control with a fourth probe closer in dimension to the candidate’s.
+When I shift the starting charge by 2.5 × 10⁻⁵, the known solution returns to 8/7 within about 2 × 10⁻¹⁰. The candidate retains several millionths of that shift with little change in the error. Crossing favors the higher neighborhood in these runs, but it hasn’t pinned down a unique charge. I’m also building a tougher control with a fourth probe closer in dimension to the candidate’s.
 
 ### 21:57:56 CET · Assistant progress
 
@@ -2523,23 +2523,23 @@ I’ve extended the known boundary’s reference correlators through its sixth f
 
 ### 21:58:55 CET · Assistant progress
 
-After refitting from the three-field input, the control recovered $4,5,7.2,8$ within $5\times10^{-6}$. Near $1.14810345$, the next three dimensions agreed with the earlier estimates within $9\times10^{-6}$. These tests still use the earlier three-field couplings as inputs. I’m going to round those inputs substantially to see how much precision crossing can recover on its own.
+After refitting from the three-field input, the control recovered $4,5,7.2,8$ within 5 × 10⁻⁶. Near 1.14810345, the next three dimensions agreed with the earlier estimates within 9 × 10⁻⁶. These tests still use the earlier three-field couplings as inputs. I’m going to round those inputs substantially to see how much precision crossing can recover on its own.
 
 ### 22:00:19 CET · Assistant progress
 
-The harder control changes how I read the four-field results. At $h_{\max}=28.2$, the exact known spectrum truncated to 76 states gives an RMS error of $1.3\times10^{-6}$ with the lighter probes and $2.0\times10^{-2}$ with the heavier ones, before any refit. I’ll compare the candidates with the refitted heavy-probe control as well.
+The harder control changes how I read the four-field results. At $h_{\max}=28.2$, the exact known spectrum truncated to 76 states gives an RMS error of 1.3 × 10⁻⁶ with the lighter probes and 2.0 × 10⁻² with the heavier ones, before any refit. I’ll compare the candidates with the refitted heavy-probe control as well.
 
 ### 22:01:29 CET · Assistant progress
 
-With the first three dimensions rounded to $0.001$ and their couplings to $0.01$, the fit recovered the three strong levels near $6.86,\ 8.25,\ 9.09$. It also retained two weak contributions below $6.5$. Similar weak contributions showed up in the known control, so I’m repeating the candidate test with the original gap enforced.
+With the first three dimensions rounded to 0.001 and their couplings to 0.01, the fit recovered the three strong levels near $6.86,\ 8.25,\ 9.09$. It also retained two weak contributions below 6.5. Similar weak contributions showed up in the known control, so I’m repeating the candidate test with the original gap enforced.
 
 ### 22:02:29 CET · Assistant progress
 
-With the gap enforced, the rounded-input run at $c=1.1481$ returned the first six dimensions within $6\times10^{-6}$ of the old fit. The harder four-field control reached $2.3\times10^{-7}$ RMS, about four times better than the higher-charge candidate and over 300 times better than the $8/7$ candidate. I’m increasing the cutoff to see which gaps persist.
+With the gap enforced, the rounded-input run at $c=1.1481$ returned the first six dimensions within 6 × 10⁻⁶ of the old fit. The harder four-field control reached 2.3 × 10⁻⁷ RMS, about four times better than the higher-charge candidate and over 300 times better than the 8/7 candidate. I’m increasing the cutoff to see which gaps persist.
 
 ### 22:03:24 CET · Assistant progress
 
-Extending the three-field test through order 41 preserved the separation. With 78 primaries the control reached $3.4\times10^{-9}$ RMS, the higher-charge fits reached $5.9$ to $8.2\times10^{-9}$, and the $8/7$ candidate reached $4.2\times10^{-7}$. The $8/7$ residual has barely moved since the 62-state fit.
+Extending the three-field test through order 41 preserved the separation. With 78 primaries the control reached 3.4 × 10⁻⁹ RMS, the higher-charge fits reached 5.9 to 8.2 × 10⁻⁹, and the 8/7 candidate reached 4.2 × 10⁻⁷. The 8/7 residual has barely moved since the 62-state fit.
 
 ### 22:04:12 CET · User
 
@@ -2551,19 +2551,19 @@ I’ll make $c$ a free variable in the main fits alongside the dimensions and co
 
 ### 22:05:17 CET · Assistant progress
 
-The first charge comparison already shows why the starting point matters. When I move the same 62-state model from $1.14810345$ to $1.14810000$ and refit it, both give about $2.8\times10^{-9}$ RMS. The earlier difference between those two charges largely disappears. I’m now testing wider charge motion and independent starts in the four-field fit.
+The first charge comparison already shows why the starting point matters. When I move the same 62-state model from 1.14810345 to 1.14810000 and refit it, both give about 2.8 × 10⁻⁹ RMS. The earlier difference between those two charges largely disappears. I’m now testing wider charge motion and independent starts in the four-field fit.
 
 ### 22:06:29 CET · Assistant progress
 
-The 62-state fit is nearly flat from $c\approx1.1481$ through $1.1483$. The error stays around $2.7\times10^{-9}$ while $h_3$ moves by about $0.003$. Below $1.1481$ the error rises faster. I’ll test whether this is the edge of a range of good fits and how that range changes with the number of fields.
+The 62-state fit is nearly flat from $c\approx1.1481$ through 1.1483. The error stays around 2.7 × 10⁻⁹ while $h_3$ moves by about 0.003. Below 1.1481 the error rises faster. I’ll test whether this is the edge of a range of good fits and how that range changes with the number of fields.
 
 ### 22:07:28 CET · Assistant progress
 
-With four probes and 102 states, three free-charge starts ended between $1.1481021$ and $1.1481067$, all near $2.5\times10^{-8}$ RMS. That spread measures sensitivity to the starting point. I’m expanding the three-probe calculation across $1.140$ to $1.154$ so it can also move well away from either initial charge.
+With four probes and 102 states, three free-charge starts ended between 1.1481021 and 1.1481067, all near 2.5 × 10⁻⁸ RMS. That spread measures sensitivity to the starting point. I’m expanding the three-probe calculation across 1.140 to 1.154 so it can also move well away from either initial charge.
 
 ### 22:08:26 CET · Assistant progress
 
-The larger four-field fits are independently verified. At 102 states the heavier control reached $1.3\times10^{-8}$ RMS and the higher-charge candidate reached $2.8\times10^{-8}$. The $8/7$ candidate stayed near $7.8\times10^{-5}$, almost unchanged from 76 states. The next four derivatives are still much less accurate in all three cases.
+The larger four-field fits are independently verified. At 102 states the heavier control reached 1.3 × 10⁻⁸ RMS and the higher-charge candidate reached 2.8 × 10⁻⁸. The 8/7 candidate stayed near 7.8 × 10⁻⁵, almost unchanged from 76 states. The next four derivatives are still much less accurate in all three cases.
 
 ### 22:09:47 CET · Assistant progress
 
@@ -2571,47 +2571,47 @@ I’ve saved the equations and input assumptions (`generator/finite/METHOD.md`).
 
 ### 22:11:10 CET · Assistant progress
 
-I checked how much a change in $c$ can be absorbed by the other fitted variables. Near $1.1481$, the effect left over in the crossing equations is thousands of times smaller than for the known boundary. The exact ratio depends on how I handle nearly redundant parameters, but the difference persists across those choices.
+I checked how much a change in $c$ can be absorbed by the other fitted variables. Near 1.1481, the effect left over in the crossing equations is thousands of times smaller than for the known boundary. The exact ratio depends on how I handle nearly redundant parameters, but the difference persists across those choices.
 
 ### 22:12:29 CET · Assistant progress
 
-I saved 19 independently checked fits (`generator/finite/results/checked.csv`) with the dimensions (`generator/finite/results/main_spectrum.csv`) and couplings (`generator/finite/results/main_couplings.csv`). The four-field $8/7$ candidate’s largest error stays at order 11 of $\langle1424\rangle$ as the state count increases. For the heavier control and higher-charge fit, the largest errors are much closer to the top derivative order.
+I saved 19 independently checked fits (`generator/finite/results/checked.csv`) with the dimensions (`generator/finite/results/main_spectrum.csv`) and couplings (`generator/finite/results/main_couplings.csv`). The four-field 8/7 candidate’s largest error stays at order 11 of $\langle1424\rangle$ as the state count increases. For the heavier control and higher-charge fit, the largest errors are much closer to the top derivative order.
 
 ### 22:13:35 CET · Assistant progress
 
-The four-field scan shows the same asymmetry as the three-field one. Lowering $c$ by $2.8\times10^{-5}$ from the earlier estimate raised the error almost fivefold. Increasing it by the same amount left the error nearly unchanged. I’ll check whether a broader free fit keeps moving upward.
+The four-field scan shows the same asymmetry as the three-field one. Lowering $c$ by 2.8 × 10⁻⁵ from the earlier estimate raised the error almost fivefold. Increasing it by the same amount left the error nearly unchanged. I’ll check whether a broader free fit keeps moving upward.
 
 ### 22:14:47 CET · Assistant progress
 
-The wider fit is running. Starting at $8/7$, it has moved past $1.1435$ with decreasing error and no charge target. The start near $1.1481$ is moving much more slowly. I checked the wider interpolation against fresh block evaluations at both starts, with agreement better than $10^{-13}$ RMS.
+The wider fit is running. Starting at 8/7, it has moved past 1.1435 with decreasing error and no charge target. The start near 1.1481 is moving much more slowly. I checked the wider interpolation against fresh block evaluations at both starts, with agreement better than 10⁻¹³ RMS.
 
 ### 22:16:03 CET · Assistant progress
 
-The free run that began at $8/7$ has reached $c=1.14523$ and is still improving. The run from the higher-charge solution reached $1.14815$. I’m continuing the lower start and checking whether the same light spectrum emerges when approached from above.
+The free run that began at 8/7 has reached $c=1.14523$ and is still improving. The run from the higher-charge solution reached 1.14815. I’m continuing the lower start and checking whether the same light spectrum emerges when approached from above.
 
 ### 22:16:58 CET · Assistant progress
 
-The run from $8/7$ has crossed $1.1472$, and its RMS error is below $10^{-7}$. I can also continue the light data smoothly up to $1.1538$ in the three-field test. That shows how far the numerical branch extends at this resolution. It doesn’t establish that every point on it solves full crossing.
+The run from 8/7 has crossed 1.1472, and its RMS error is below 10⁻⁷. I can also continue the light data smoothly up to 1.1538 in the three-field test. That shows how far the numerical branch extends at this resolution. It doesn’t establish that every point on it solves full crossing.
 
 ### 22:17:56 CET · Assistant progress
 
-The upper starts did move downward, but they didn’t converge to one charge. Free fits near $1.14815,\ 1.14905,\ 1.15102$ all reached roughly $2$ to $3\times10^{-9}$ RMS. I’m checking them with fresh block calculations and rebuilding the higher levels independently at different charges to test how much the starting spectrum matters.
+The upper starts did move downward, but they didn’t converge to one charge. Free fits near $1.14815,\ 1.14905,\ 1.15102$ all reached roughly 2 to 3 × 10⁻⁹ RMS. I’m checking them with fresh block calculations and rebuilding the higher levels independently at different charges to test how much the starting spectrum matters.
 
 ### 22:19:09 CET · Assistant progress
 
-In a four-field test I left 152 equations out of both initialization and fitting. Their RMS error was $6.7\times10^{-8}$ for the heavier control, $1.35\times10^{-7}$ near $1.1481$, and $1.36\times10^{-4}$ at $8/7$. The free run that began at $8/7$ has now passed $1.1480$.
+In a four-field test I left 152 equations out of both initialization and fitting. Their RMS error was 6.7 × 10⁻⁸ for the heavier control, 1.35 × 10⁻⁷ near 1.1481, and 1.36 × 10⁻⁴ at 8/7. The free run that began at 8/7 has now passed 1.1480.
 
 ### 22:20:26 CET · Assistant progress
 
-Rebuilding the upper spectrum changed the ranking. A free fit near $c=1.1536$ reached about $3\times10^{-9}$ RMS, comparable to fits near $1.1481$. That’s good reason to keep the charge open. I’ll extend the search above $1.154$ and check whether these higher-charge fits survive stronger tests.
+Rebuilding the upper spectrum changed the ranking. A free fit near $c=1.1536$ reached about 3 × 10⁻⁹ RMS, comparable to fits near 1.1481. That’s good reason to keep the charge open. I’ll extend the search above 1.154 and check whether these higher-charge fits survive stronger tests.
 
 ### 22:21:23 CET · Assistant progress
 
-The run initialized at $8/7$ has reached $c=1.14823$ under joint optimization. Its three lightest dimensions are now about $1.81345,\ 2.93702,\ 4.50758$. It moved there continuously, keeping 62 states throughout. Its residual is still larger than in runs initialized nearby, so I’m treating this as evidence that the two starts belong to the same numerical family.
+The run initialized at 8/7 has reached $c=1.14823$ under joint optimization. Its three lightest dimensions are now about $1.81345,\ 2.93702,\ 4.50758$. It moved there continuously, keeping 62 states throughout. Its residual is still larger than in runs initialized nearby, so I’m treating this as evidence that the two starts belong to the same numerical family.
 
 ### 22:22:00 CET · Assistant progress
 
-At the charge reached from $8/7$, the first eight dimensions agree with the independently continued higher-charge spectrum within $5.2\times10^{-7}$. I’ll use the visualization skill to make the charge dependence and the differences between starts easier to inspect.
+At the charge reached from 8/7, the first eight dimensions agree with the independently continued higher-charge spectrum within 5.2 × 10⁻⁷. I’ll use the visualization skill to make the charge dependence and the differences between starts easier to inspect.
 
 ### 22:24:02 CET · User
 
@@ -2619,31 +2619,31 @@ Does c just want to keep increasing, or is there a point where it prefers to go 
 
 ### 22:24:06 CET · Assistant progress
 
-So far, fits started near $8/7$ move upward, but I haven’t seen a reliable turning point. A fit near $1.1536$ was competitive with those near $1.1481$. I’m checking whether starts farther up move back down when $c$ is free.
+So far, fits started near 8/7 move upward, but I haven’t seen a reliable turning point. A fit near 1.1536 was competitive with those near 1.1481. I’m checking whether starts farther up move back down when $c$ is free.
 
 ### 22:25:50 CET · Assistant progress
 
-The higher-order check now goes through derivative 51 with 96 explicit primaries. The known control returns to $8/7$ within $4.5\times10^{-9}$. The candidate started near $1.1481034$ moves by only $6.5\times10^{-7}$. That run covered a narrow charge range, so it checks local consistency and leaves the wider question open.
+The higher-order check now goes through derivative 51 with 96 explicit primaries. The known control returns to 8/7 within 4.5 × 10⁻⁹. The candidate started near 1.1481034 moves by only 6.5 × 10⁻⁷. That run covered a narrow charge range, so it checks local consistency and leaves the wider question open.
 
 ### 22:27:28 CET · Assistant progress
 
-Changing the starting grid for the heavy primaries moved the reversal slightly. With the new grid, $1.14835$ went up and $1.14860$ went down. I’m now making two copies of each fit, nudging $c$ in opposite directions, and giving both copies the same number of steps to readjust the spectrum.
+Changing the starting grid for the heavy primaries moved the reversal slightly. With the new grid, 1.14835 went up and 1.14860 went down. I’m now making two copies of each fit, nudging $c$ in opposite directions, and giving both copies the same number of steps to readjust the spectrum.
 
 ### 22:29:04 CET · Assistant progress
 
-The paired tests confirm a reversal. With equal readjustment time and shifts of $\pm0.00007$, the higher charge scored better in all five pairs below $1.1484$. The lower charge scored better in all twelve pairs above $1.1495$. The six pairs in between split both ways. That supports a preferred region, with no sharp estimate yet.
+The paired tests confirm a reversal. With equal readjustment time and shifts of $\pm0.00007$, the higher charge scored better in all five pairs below 1.1484. The lower charge scored better in all twelve pairs above 1.1495. The six pairs in between split both ways. That supports a preferred region, with no sharp estimate yet.
 
 ### 22:31:17 CET · Assistant progress
 
-With 54 or 70 explicit primaries, the fit moves up from $1.14835$ and down from $1.14860$. The original 62-primary fit still moved up from $1.14860$, so the truncation matters at that scale. A separate high-precision calculation also confirmed the comparison on the low side.
+With 54 or 70 explicit primaries, the fit moves up from 1.14835 and down from 1.14860. The original 62-primary fit still moved up from 1.14860, so the truncation matters at that scale. A separate high-precision calculation also confirmed the comparison on the low side.
 
 ### 22:33:17 CET · Assistant progress
 
-I found two exceptions farther up. A 54-primary fit moved slightly higher from $1.15360$, and a 70-primary fit did the same from $1.15110$. I’m now following the family by varying $h_1$ and fitting $c$, which lets us distinguish a bend in the family itself from a preference of the optimizer.
+I found two exceptions farther up. A 54-primary fit moved slightly higher from 1.15360, and a 70-primary fit did the same from 1.15110. I’m now following the family by varying $h_1$ and fitting $c$, which lets us distinguish a bend in the family itself from a preference of the optimizer.
 
 ### 22:34:33 CET · Assistant progress
 
-The high-precision check at $c=1.153588$ confirms that lowering $c$ by $0.00007$ helps. The RMS was $3.10\times10^{-9}$ on the lower side and $3.31\times10^{-9}$ on the higher side. The next four derivatives were almost tied, so this is a preference in the fitted equations.
+The high-precision check at $c=1.153588$ confirms that lowering $c$ by 0.00007 helps. The RMS was 3.10 × 10⁻⁹ on the lower side and 3.31 × 10⁻⁹ on the higher side. The next four derivatives were almost tied, so this is a preference in the fitted equations.
 
 ### 22:36:14 CET · Assistant progress
 
@@ -2651,15 +2651,15 @@ The three-probe family now extends to $c\simeq1.15818$ with $h_1\simeq1.6454$. A
 
 ### 22:37:41 CET · Assistant progress
 
-Five of six new free fits above $1.154$ moved down. The highest start, near $1.15817$, moved up by about $0.000005$. I’m also building a separate check that reads only the fitted dimensions and couplings, so we can reproduce the residuals without loading the optimizer or earlier spectrum models.
+Five of six new free fits above 1.154 moved down. The highest start, near 1.15817, moved up by about 0.000005. I’m also building a separate check that reads only the fitted dimensions and couplings, so we can reproduce the residuals without loading the optimizer or earlier spectrum models.
 
 ### 22:38:58 CET · Assistant progress
 
-Across all 43 paired tests with 54, 62 or 70 primaries, the higher charge wins 11 of 11 comparisons below $1.1484$, and the lower charge wins 19 of 20 above $1.1495$. Between them it’s 7 to 5. The separate checker also reproduced every tested derivative of $\langle1313\rangle$ to the saved precision.
+Across all 43 paired tests with 54, 62 or 70 primaries, the higher charge wins 11 of 11 comparisons below 1.1484, and the lower charge wins 19 of 20 above 1.1495. Between them it’s 7 to 5. The separate checker also reproduced every tested derivative of $\langle1313\rangle$ to the saved precision.
 
 ### 22:40:02 CET · Assistant progress
 
-The standalone check matched all 459 fitted rows and 54 higher-order rows of the known $8/7$ control. It reproduced an important limitation too. The RMS increases from $9.2\times10^{-10}$ in the fit to $4.3\times10^{-5}$ on the next four orders, even for this known solution.
+The standalone check matched all 459 fitted rows and 54 higher-order rows of the known 8/7 control. It reproduced an important limitation too. The RMS increases from 9.2 × 10⁻¹⁰ in the fit to 4.3 × 10⁻⁵ on the next four orders, even for this known solution.
 
 ### 22:40:25 CET · User
 
@@ -2667,7 +2667,7 @@ Which aspect are you trying to improve now?
 
 ### 22:41:58 CET · Assistant progress
 
-I’ve checked the two paths from $8/7$ independently. With $c$ free, the fit reaches $1.14823$ and its low dimensions agree with the higher-charge branch. With $c$ fixed at $8/7$, the fourth-probe defect in $\langle1424\rangle$ reappears in the independent calculation. That makes a numerical error in the original crossing evaluator less likely.
+I’ve checked the two paths from 8/7 independently. With $c$ free, the fit reaches 1.14823 and its low dimensions agree with the higher-charge branch. With $c$ fixed at 8/7, the fourth-probe defect in $\langle1424\rangle$ reappears in the independent calculation. That makes a numerical error in the original crossing evaluator less likely.
 
 ### 22:44:08 CET · Assistant progress
 
@@ -2675,23 +2675,23 @@ The bend repeats with a rebuilt heavy spectrum and in a reverse sweep using two 
 
 ### 22:45:25 CET · Assistant progress
 
-At exactly $c=1.1583$, I obtained two three-probe fits with $h_1=1.57306$ and $1.63599$. All dimensions and allowed couplings were free in both fits. Separately, the first four-probe sweep shows a strong asymmetry near $1.1481$. Moving down by $0.00015$ costs much more than moving up by the same amount. I’m refitting those points for longer.
+At exactly $c=1.1583$, I obtained two three-probe fits with $h_1=1.57306$ and 1.63599. All dimensions and allowed couplings were free in both fits. Separately, the first four-probe sweep shows a strong asymmetry near 1.1481. Moving down by 0.00015 costs much more than moving up by the same amount. I’m refitting those points for longer.
 
 ### 22:46:44 CET · Assistant progress
 
-Two four-probe fits started at $1.147803$, one with the heavy primaries rebuilt. Both have already moved up past $1.14804$. At $1.15032$, the three- and four-probe continuations also agree on the first eight dimensions within $9\times10^{-7}$. So far the fourth probe points more clearly to a lower edge than to one preferred charge.
+Two four-probe fits started at 1.147803, one with the heavy primaries rebuilt. Both have already moved up past 1.14804. At 1.15032, the three- and four-probe continuations also agree on the first eight dimensions within 9 × 10⁻⁷. So far the fourth probe points more clearly to a lower edge than to one preferred charge.
 
 ### 22:47:51 CET · Assistant progress
 
-Both fits at $c=1.1583$ passed the direct numerical check. Their RMS errors are $4.6\times10^{-9}$ and $1.0\times10^{-8}$ through derivative 33. Those are two distinct approximate spectra in the three-probe equations. Whether they survive a fourth probe is still open.
+Both fits at $c=1.1583$ passed the direct numerical check. Their RMS errors are 4.6 × 10⁻⁹ and 1.0 × 10⁻⁸ through derivative 33. Those are two distinct approximate spectra in the three-probe equations. Whether they survive a fourth probe is still open.
 
 ### 22:49:15 CET · Assistant progress
 
-The four-probe comparison is more one-sided. Starting near $1.148103$, lowering $c$ by $0.00007$ gave an RMS of $3.41\times10^{-7}$, while raising it gave $2.60\times10^{-8}$. The worst error on the lower side is again $\langle1424\rangle$ at order 11, the same equation that caused trouble at $8/7$.
+The four-probe comparison is more one-sided. Starting near 1.148103, lowering $c$ by 0.00007 gave an RMS of 3.41 × 10⁻⁷, while raising it gave 2.60 × 10⁻⁸. The worst error on the lower side is again $\langle1424\rangle$ at order 11, the same equation that caused trouble at 8/7.
 
 ### 22:50:25 CET · Assistant progress
 
-At the same four-probe start, $c=1.148403$, retaining the heavy primaries gave $1.148369$, while rebuilding them gave $1.148415$. Even the sign changes there. That’s why I’m treating the rise in error below $1.1481$ as stronger evidence than the tiny shifts above it.
+At the same four-probe start, $c=1.148403$, retaining the heavy primaries gave 1.148369, while rebuilding them gave 1.148415. Even the sign changes there. That’s why I’m treating the rise in error below 1.1481 as stronger evidence than the tiny shifts above it.
 
 ### 22:51:46 CET · User
 
@@ -2711,19 +2711,19 @@ I’ll make a matched fixed-$c$ scan, save the best boundary fits at each charge
 
 ### 22:56:54 CET · Assistant progress
 
-The scan now includes the region around $1.1481$, lower charges where the earlier annulus test became restrictive, and the two spectra near the turn. I’ll compare a literal count of every fitted primary with a calculation that counts only the resolved levels and allows unknown positive contributions above them. Neither uses OPE coefficients as multiplicities.
+The scan now includes the region around 1.1481, lower charges where the earlier annulus test became restrictive, and the two spectra near the turn. I’ll compare a literal count of every fitted primary with a calculation that counts only the resolved levels and allows unknown positive contributions above them. Neither uses OPE coefficients as multiplicities.
 
 ### 23:00:50 CET · Assistant progress
 
-The annulus calibration recovered the known first coupled bulk dimension as $0.114288$, versus $4/35=0.114286$, using 24 open levels. Near $c=1.1481$, the first test with 16 levels gives an upper limit around $0.0714$. I’m checking how much that limit moves with the open levels included, and whether positivity alone distinguishes charges.
+The annulus calibration recovered the known first coupled bulk dimension as 0.114288, versus $4/35=0.114286$, using 24 open levels. Near $c=1.1481$, the first test with 16 levels gives an upper limit around 0.0714. I’m checking how much that limit moves with the open levels included, and whether positivity alone distinguishes charges.
 
 ### 23:02:37 CET · Assistant progress
 
-Counting every fitted exchange as a distinct boundary primary fails a useful control. Even the known solution gives a 31% annulus residual that way. Counting its first 16 levels and allowing an unknown positive remainder gives about $5\times10^{-15}$. I’ll save both tests and use the shorter lists to assess $c$.
+Counting every fitted exchange as a distinct boundary primary fails a useful control. Even the known solution gives a 31% annulus residual that way. Counting its first 16 levels and allowing an unknown positive remainder gives about 5 × 10⁻¹⁵. I’ll save both tests and use the shorter lists to assess $c$.
 
 ### 23:05:16 CET · Assistant progress
 
-I found a stronger distinction. For the candidate at $8/7$, a sign check over the entire allowed bulk spectrum rules out the tested 13-level list, even with arbitrary extra boundary weight above $h=10.3$. Near $1.1481$, 16 levels pass the numerical positivity test, but 20 fail a sign check. I’m testing which extra levels cause that failure and whether they’re stable across crossing fits.
+I found a stronger distinction. For the candidate at 8/7, a sign check over the entire allowed bulk spectrum rules out the tested 13-level list, even with arbitrary extra boundary weight above $h=10.3$. Near 1.1481, 16 levels pass the numerical positivity test, but 20 fail a sign check. I’m testing which extra levels cause that failure and whether they’re stable across crossing fits.
 
 ### 23:08:25 CET · User
 
@@ -2731,7 +2731,7 @@ Indeed, we shouldn't take too many of the fitted boundary levels seriously. But 
 
 ### 23:08:29 CET · Assistant progress
 
-I’ll track two counts separately at each $c$: how many levels recur with similar dimensions and couplings when the crossing fit changes, and how many can enter the annulus with unit multiplicity before positivity fails. The preliminary annulus count rises from 19 near $1.1481$ to at least 24 on one branch at $1.1583$. The crossing stability check will tell us how much weight to give that difference.
+I’ll track two counts separately at each $c$: how many levels recur with similar dimensions and couplings when the crossing fit changes, and how many can enter the annulus with unit multiplicity before positivity fails. The preliminary annulus count rises from 19 near 1.1481 to at least 24 on one branch at 1.1583. The crossing stability check will tell us how much weight to give that difference.
 
 ### 23:09:03 CET · User
 
@@ -2739,19 +2739,19 @@ Is the estimate for the light bulk spectrum robust across different values of c?
 
 ### 23:11:53 CET · Assistant progress
 
-The first tests without a gap assumption require bulk weight in three disjoint intervals at both $c=1.1481$ and $1.15$, using 16 boundary levels. The intervals are $0.04$–$0.10$, $0.105$–$0.22$, and $0.22$–$0.37$. I’ll check how far that result survives if the boundary dimensions shift or if we trust fewer levels.
+The first tests without a gap assumption require bulk weight in three disjoint intervals at both $c=1.1481$ and 1.15, using 16 boundary levels. The intervals are 0.04–0.10, 0.105–0.22, and 0.22–0.37. I’ll check how far that result survives if the boundary dimensions shift or if we trust fewer levels.
 
 ### 23:15:12 CET · Assistant progress
 
-The count has improved near $1.1481$. Several nearby fitted exchanges have almost parallel coupling vectors. Replacing each group with one primary and refitting crossing gives 22 levels that pass the annulus test. The three- and four-probe fits agree on the six new dimensions to within $0.009$. I’m testing whether the same simplification works farther along the branch.
+The count has improved near 1.1481. Several nearby fitted exchanges have almost parallel coupling vectors. Replacing each group with one primary and refitting crossing gives 22 levels that pass the annulus test. The three- and four-probe fits agree on the six new dimensions to within 0.009. I’m testing whether the same simplification works farther along the branch.
 
 ### 23:18:03 CET · Assistant progress
 
-The annulus has started to distinguish some of the crossing fits. At $c=1.15$, a good 24-level fit includes the weak state near $h=18.01$. Its unit-count annulus fails a continuous positivity check. At $1.1481$, a 25-level fit without the extra state passes, and at $1.153$ a 24-level fit with it also passes. I’ll map that change and test how sensitive it is to the last few dimensions.
+The annulus has started to distinguish some of the crossing fits. At $c=1.15$, a good 24-level fit includes the weak state near $h=18.01$. Its unit-count annulus fails a continuous positivity check. At 1.1481, a 25-level fit without the extra state passes, and at 1.153 a 24-level fit with it also passes. I’ll map that change and test how sensitive it is to the last few dimensions.
 
 ### 23:21:26 CET · Assistant progress
 
-The exclusion at $1.15$ survives shifts larger than the differences between the three- and four-probe spectra. Near $1.14810345$, a separate check rules out adding another unit-count primary anywhere from $h=17$ to $19$ to the proposed 25-level list. Both results allow arbitrary additional positive boundary weight above $10.3$ outside the stated requirements. This gives us an independent way to test whether the weak state disappears.
+The exclusion at 1.15 survives shifts larger than the differences between the three- and four-probe spectra. Near 1.14810345, a separate check rules out adding another unit-count primary anywhere from $h=17$ to 19 to the proposed 25-level list. Both results allow arbitrary additional positive boundary weight above 10.3 outside the stated requirements. This gives us an independent way to test whether the weak state disappears.
 
 ### 23:21:51 CET · User
 
@@ -2763,7 +2763,7 @@ I saved an interim summary (`generator/finite/annulus/SNAPSHOT.md`) with the 25 
 
 ### 23:26:38 CET · Assistant progress
 
-With the weak state removed and $c$ free, three runs started at $1.14810345$, $1.14815$, and $1.1483$ converged to $1.14810331$. A first four-probe run gave $1.14810360$. That agreement is encouraging for the 25-level hypothesis. I’m checking sensitivity to the unresolved higher levels before assigning precision.
+With the weak state removed and $c$ free, three runs started at 1.14810345, 1.14815, and 1.1483 converged to 1.14810331. A first four-probe run gave 1.14810360. That agreement is encouraging for the 25-level hypothesis. I’m checking sensitivity to the unresolved higher levels before assigning precision.
 
 ### 23:29:00 CET · User
 
@@ -2798,8 +2798,8 @@ Everything is saved, and all numerical jobs have been stopped.
 - **Our strongest candidate is near $c=1.14810$**, conditional on the disappearance of an additional weakly coupled primary around $h=18$. Several fits in which $c$ was freely optimized converge remarkably close to this value.
 - **The candidate at $c=8/7$ is disfavored.** Without Cardy tails, its crossing residuals are substantially worse than those of both the known control and the higher-charge candidate.
 - **The light spectrum is remarkably reproducible.** We have a provisional list of 25 primaries, with substantially greater confidence in the first 16.
-- **The annulus provides genuinely independent constraints.** It excludes particular proposed spectra around $c=1.15$, while admitting the 25-level candidate near $1.14810$. A higher-charge alternative around $1.154$ remains viable.
-- **The bulk spectrum remains unresolved.** Assuming a coupled scalar gap of at least $0.04$, the preferred candidate gives $0.4443<g<0.4453$. Extremal estimates suggest bulk dimensions near $0.0675,\ 0.152,\ 0.224$. Discreteness has not been established.
+- **The annulus provides genuinely independent constraints.** It excludes particular proposed spectra around $c=1.15$, while admitting the 25-level candidate near 1.14810. A higher-charge alternative around 1.154 remains viable.
+- **The bulk spectrum remains unresolved.** Assuming a coupled scalar gap of at least 0.04, the preferred candidate gives $0.4443<g<0.4453$. Extremal estimates suggest bulk dimensions near $0.0675,\ 0.152,\ 0.224$. Discreteness has not been established.
 
 My overall assessment is that we have a promising candidate with meaningful independent evidence, although the interpretation of the higher boundary levels remains the principal uncertainty.
 
@@ -2854,17 +2854,17 @@ Annulus with one insertion is also useful.
 
 ### 23:57:21 CET · Assistant progress
 
-I’ve included the single-insertion annulus. Its first fit gives positive weights for all five light disk minima, including the one near $\Delta=0.116$, and $g$ around $0.445$. That fit used the disk dimensions as inputs. I’m checking what the annulus can recover on its own.
+I’ve included the single-insertion annulus. Its first fit gives positive weights for all five light disk minima, including the one near $\Delta=0.116$, and $g$ around 0.445. That fit used the disk dimensions as inputs. I’m checking what the annulus can recover on its own.
 
 ## December 22, 2026
 
 ### 00:00:02 CET · Assistant progress
 
-The two-insertion annulus now runs. Setting one insertion to the identity reproduces the separate single-insertion calculation to about $10^{-12}$ in one test window. The agreement deteriorates when higher boundary levels matter more, so I’ll vary that window and use the known example to measure the bias.
+The two-insertion annulus now runs. Setting one insertion to the identity reproduces the separate single-insertion calculation to about 10⁻¹² in one test window. The agreement deteriorates when higher boundary levels matter more, so I’ll vary that window and use the known example to measure the bias.
 
 ### 00:04:54 CET · Assistant progress
 
-The first fit with five external fields finished. With $c$ free, it reached $1.14810361$ and a normalized crossing RMS of $2.6\times10^{-8}$ on 2,800 equations. I’m testing how much of that result survives when I withhold the correlators containing three or four copies of the fifth field.
+The first fit with five external fields finished. With $c$ free, it reached 1.14810361 and a normalized crossing RMS of 2.6 × 10⁻⁸ on 2,800 equations. I’m testing how much of that result survives when I withhold the correlators containing three or four copies of the fifth field.
 
 ### 00:08:20 CET · User
 
@@ -2896,11 +2896,11 @@ The four-probe fit now reaches derivative order 49 with 169 explicit exchanges. 
 
 ### 00:27:10 CET · Assistant progress
 
-The first joint solve is running. It lets $c$, every boundary level and allowed coupling, five bulk dimensions, and their bulk-to-boundary coefficients move together. Starting at $c=1.148102$, it has moved back near $1.14810345$. A separate run rebuilding the high spectrum hit its numerical range limit, so I’ll check that run on a wider range.
+The first joint solve is running. It lets $c$, every boundary level and allowed coupling, five bulk dimensions, and their bulk-to-boundary coefficients move together. Starting at $c=1.148102$, it has moved back near 1.14810345. A separate run rebuilding the high spectrum hit its numerical range limit, so I’ll check that run on a wider range.
 
 ### 00:33:23 CET · Assistant progress
 
-The joint fit with seven bulk scalars now includes the ordinary annulus and four single-insertion traces. Its first two stages give $c=1.1481034480$ and $1.1481034495$. I’m testing the assumption behind that precision by restoring the weak boundary state near $h=18.14$ and comparing fits with different high spectra.
+The joint fit with seven bulk scalars now includes the ordinary annulus and four single-insertion traces. Its first two stages give $c=1.1481034480$ and 1.1481034495. I’m testing the assumption behind that precision by restoring the weak boundary state near $h=18.14$ and comparing fits with different high spectra.
 
 ### 00:34:49 CET · User
 
@@ -2936,7 +2936,7 @@ I extended the two-bulk disk test from five to eight scalars. Starting all eight
 
 ### 00:52:20 CET · Assistant progress
 
-The joint fit with a fifth external boundary field gives $c=1.148103494$ and $g=0.4450828$. The four-probe fits gave $c=1.148103447$–$1.148103448$. That shift is small, but large enough to keep me from quoting the last digits as settled. I’ve also started the sixth-probe test with the previous data fixed initially, so we can see how much the new equations predict before everything moves together.
+The joint fit with a fifth external boundary field gives $c=1.148103494$ and $g=0.4450828$. The four-probe fits gave $c=1.148103447$–1.148103448. That shift is small, but large enough to keep me from quoting the last digits as settled. I’ve also started the sixth-probe test with the previous data fixed initially, so we can see how much the new equations predict before everything moves together.
 
 ### 00:59:39 CET · Assistant progress
 
@@ -2944,7 +2944,7 @@ The larger five-probe fit moved $c$ back to 1.148103449 with 151 intermediate st
 
 ### 01:05:33 CET · Assistant progress
 
-An independent high-precision calculation reproduced the ten-scalar model’s boundary crossing residual, $1.35\times10^{-8}$ on the fitted orders. The next four orders give $3.41\times10^{-5}$, so extrapolation remains a real limitation. I’m now testing the bulk three-point coefficients against sphere crossing, which the disk fits have never used.
+An independent high-precision calculation reproduced the ten-scalar model’s boundary crossing residual, 1.35 × 10⁻⁸ on the fitted orders. The next four orders give 3.41 × 10⁻⁵, so extrapolation remains a real limitation. I’m now testing the bulk three-point coefficients against sphere crossing, which the disk fits have never used.
 
 ### 01:07:16 CET · Assistant progress
 
@@ -2988,7 +2988,7 @@ The seventh boundary probe passed its first extension test with the earlier data
 
 ### 01:29:50 CET · Assistant progress
 
-The OPE matrices point to four states in that interval, near $20.824,\ 21.401,\ 21.62,\ 21.80$. The second is parity odd. With those four replacing the original cluster, the first five-probe fit reaches a crossing RMS of $4.5\times10^{-9}$ through derivative order 23. The stricter annulus tests are still sensitive to small shifts, so I’m treating these as trial levels.
+The OPE matrices point to four states in that interval, near $20.824,\ 21.401,\ 21.62,\ 21.80$. The second is parity odd. With those four replacing the original cluster, the first five-probe fit reaches a crossing RMS of 4.5 × 10⁻⁹ through derivative order 23. The stricter annulus tests are still sensitive to small shifts, so I’m treating these as trial levels.
 
 ### 01:36:56 CET · Assistant progress
 
@@ -3008,19 +3008,19 @@ I found a clear limit on the bulk predictions. The annulus accommodates the firs
 
 ### 01:56:25 CET · Assistant progress
 
-The positive annulus fit gives a useful clue. With the dimensions fixed and all weights free, the 25- and 36-level runs put the last two weights near $0.055$ and $0.7$–$0.75$. One earlier fit put them near $0.015$ and $4.34$. I’m checking whether the insertion data independently support the revised values.
+The positive annulus fit gives a useful clue. With the dimensions fixed and all weights free, the 25- and 36-level runs put the last two weights near 0.055 and 0.7–0.75. One earlier fit put them near 0.015 and 4.34. I’m checking whether the insertion data independently support the revised values.
 
 ### 01:59:52 CET · Assistant progress
 
-The joint fit across all four annulus geometries now gives about $0.055$ and $0.72$ for those two weights. The last one can fall to zero if I omit the empty annulus, so it remains tentative. A separate four-probe run rebuilt the exchanges above $h=23.91$ from scratch and returned to $c=1.148103437$.
+The joint fit across all four annulus geometries now gives about 0.055 and 0.72 for those two weights. The last one can fall to zero if I omit the empty annulus, so it remains tentative. A separate four-probe run rebuilt the exchanges above $h=23.91$ from scratch and returned to $c=1.148103437$.
 
 ### 02:05:12 CET · Assistant progress
 
-Several fits now point to $c\approx1.148103430$ when I estimate how the remaining crossing errors would shift the light data. The same calculation gets the known $8/7$ control within a few parts in $10^{10}$. Some high couplings would have to move too far for that linear estimate to be reliable, so I’m testing the prediction with full nonlinear refits.
+Several fits now point to $c\approx1.148103430$ when I estimate how the remaining crossing errors would shift the light data. The same calculation gets the known 8/7 control within a few parts in 10¹⁰. Some high couplings would have to move too far for that linear estimate to be reliable, so I’m testing the prediction with full nonlinear refits.
 
 ### 02:16:05 CET · Assistant progress
 
-I tested $c=1.148103430117$ with a fresh positive high-spectrum fit. Four boundary probes reach an RMS crossing error of $1.7\times10^{-9}$ through derivative order 49. The next orders are still around $10^{-5}$, so I’m keeping the final digits provisional. I’m also adding a disk test with two bulk fields and one boundary field, which can check bulk OPEs through a new observable.
+I tested $c=1.148103430117$ with a fresh positive high-spectrum fit. Four boundary probes reach an RMS crossing error of 1.7 × 10⁻⁹ through derivative order 49. The next orders are still around 10⁻⁵, so I’m keeping the final digits provisional. I’m also adding a disk test with two bulk fields and one boundary field, which can check bulk OPEs through a new observable.
 
 ### 02:24:58 CET · Assistant progress
 
@@ -3040,7 +3040,7 @@ A second calculation of the descendant contributions agrees with the first throu
 
 ### 02:39:28 CET · Assistant progress
 
-The boundary insertion exposes a weakness in the earlier bulk OPE estimates. For example, the disk without an insertion gave a very unstable $\lambda_{222}$, including a fit near $+0.47$. With the first boundary probe, several fits give about $-0.19$. I’m checking that sign against higher truncations and fits that leave out individual probes.
+The boundary insertion exposes a weakness in the earlier bulk OPE estimates. For example, the disk without an insertion gave a very unstable $\lambda_{222}$, including a fit near +0.47. With the first boundary probe, several fits give about -0.19. I’m checking that sign against higher truncations and fits that leave out individual probes.
 
 ### 02:42:57 CET · Assistant progress
 
@@ -3048,15 +3048,15 @@ I’m adding a disk test with one bulk field and three boundary fields. It compa
 
 ### 02:47:24 CET · Assistant progress
 
-The three-boundary test agrees to about $2\times10^{-9}$ for the first two probes in one geometry. There’s an important caveat. Both decompositions approach the same boundary arc, so this mainly checks boundary associativity. I’m separating the intermediate states to see which additional OPE coefficients the test can actually constrain.
+The three-boundary test agrees to about 2 × 10⁻⁹ for the first two probes in one geometry. There’s an important caveat. Both decompositions approach the same boundary arc, so this mainly checks boundary associativity. I’m separating the intermediate states to see which additional OPE coefficients the test can actually constrain.
 
 ### 02:50:14 CET · Assistant progress
 
-The six-probe disk data predict $C_{177}=-2.23899$ and $C_{178}=-3.14681$. A separate seven-probe boundary crossing fit gives $-2.23858$ and $-3.14675$. The agreement weakens for heavier probes. I’m saving predictions involving the ninth and higher fields before fitting those fields directly.
+The six-probe disk data predict $C_{177}=-2.23899$ and $C_{178}=-3.14681$. A separate seven-probe boundary crossing fit gives -2.23858 and -3.14675. The agreement weakens for heavier probes. I’m saving predictions involving the ninth and higher fields before fitting those fields directly.
 
 ### 02:54:05 CET · Assistant progress
 
-The annulus now distinguishes the close pair near $\Delta=1.17968$ and $1.18818$. Assuming the 36 boundary intervals and restricting visible bulk support below 2.77 to the 15 disk bands, I obtained interval certificates requiring positive weight in every band. Keeping all 15 gives numerical fits through order 135 at roughly $10^{-15}$. These conclusions depend on the assumed intervals and gaps.
+The annulus now distinguishes the close pair near $\Delta=1.17968$ and 1.18818. Assuming the 36 boundary intervals and restricting visible bulk support below 2.77 to the 15 disk bands, I obtained interval certificates requiring positive weight in every band. Keeping all 15 gives numerical fits through order 135 at roughly 10⁻¹⁵. These conclusions depend on the assumed intervals and gaps.
 
 ### 02:58:57 CET · Assistant progress
 
@@ -3068,7 +3068,7 @@ I let the first five scalar disk amplitudes float, starting all five at one. The
 
 ### 03:16:51 CET · Assistant progress
 
-The six-probe boundary fit now reaches an RMS crossing residual of $2.4\times10^{-9}$ on fitted derivatives and $6.4\times10^{-7}$ just beyond them. I also replayed all 323 annulus inequality checks successfully. Their conclusions still depend on the assumed ranges and gaps in the spectra.
+The six-probe boundary fit now reaches an RMS crossing residual of 2.4 × 10⁻⁹ on fitted derivatives and 6.4 × 10⁻⁷ just beyond them. I also replayed all 323 annulus inequality checks successfully. Their conclusions still depend on the assumed ranges and gaps in the spectra.
 
 ### 03:25:29 CET · Assistant progress
 
@@ -3076,7 +3076,7 @@ Three disk calculations now share the same bulk three-point coefficients. I used
 
 ### 03:36:31 CET · Assistant progress
 
-The annulus with a bulk insertion gives a strong new check. At 31% of the strip width and $x=20$, the two calculations agree to within $10^{-8}$ in absolute units for seven scalars and four spinning fields. They share the boundary data and disk couplings, and use no fitted bulk three-point coefficients. I’m now testing whether the same calculation can distinguish the proposed scalars with vanishing disk one-point functions.
+The annulus with a bulk insertion gives a strong new check. At 31% of the strip width and $x=20$, the two calculations agree to within 10⁻⁸ in absolute units for seven scalars and four spinning fields. They share the boundary data and disk couplings, and use no fitted bulk three-point coefficients. I’m now testing whether the same calculation can distinguish the proposed scalars with vanishing disk one-point functions.
 
 ### 03:44:02 CET · Assistant progress
 
@@ -3084,7 +3084,7 @@ The two proposed scalars near 0.107 and 0.203 now look unlikely. The first five 
 
 ### 03:49:23 CET · Assistant progress
 
-With 43 explicit low boundary levels and 213 exchanges in total, the six-probe crossing fit gives $c=1.1481034315$. The four-probe fit gives $1.1481034303$. I’m now letting the boundary and bulk data move together again, and testing the two extra scalar proposals without assuming the visible scalar weights.
+With 43 explicit low boundary levels and 213 exchanges in total, the six-probe crossing fit gives $c=1.1481034315$. The four-probe fit gives 1.1481034303. I’m now letting the boundary and bulk data move together again, and testing the two extra scalar proposals without assuming the visible scalar weights.
 
 ### 03:55:56 CET · Assistant progress
 
@@ -3092,7 +3092,7 @@ The disk test now gives a separate reason to doubt those two extra scalars. With
 
 ### 04:00:55 CET · Assistant progress
 
-The $8/7$ control passed. All five known zero-overlap states tested gave disk residuals below $5\times10^{-13}$. The candidate’s proposed extra states gave $6\times10^{-7}$ and $1.3\times10^{-6}$. This was a local check around proposed dimensions, so it leaves open the possibility of other states.
+The 8/7 control passed. All five known zero-overlap states tested gave disk residuals below 5 × 10⁻¹³. The candidate’s proposed extra states gave 6 × 10⁻⁷ and 1.3 × 10⁻⁶. This was a local check around proposed dimensions, so it leaves open the possibility of other states.
 
 ### 04:10:38 CET · Assistant progress
 
@@ -3100,11 +3100,11 @@ I tested whether the spinning three-point coefficients transfer to new correlato
 
 ### 04:16:25 CET · Assistant progress
 
-The strongest new scalar signal is near $\Delta=2.83793$. Several annulus calculations give it a consistent weight. Two nearby signals at $2.95002$ and $2.98019$ are harder to separate, and the weaker one can disappear when I change the fit. I’ll keep those confidence levels separate in the saved spectrum.
+The strongest new scalar signal is near $\Delta=2.83793$. Several annulus calculations give it a consistent weight. Two nearby signals at 2.95002 and 2.98019 are harder to separate, and the weaker one can disappear when I change the fit. I’ll keep those confidence levels separate in the saved spectrum.
 
 ### 04:19:33 CET · Assistant progress
 
-The annulus now gives a conditional check on that sixteenth scalar. If the measured boundary levels lie in the stated intervals and the low bulk spectrum lies in the proposed bands, positivity rules out deleting the band near $2.83793$. The same test hasn’t established either of the next two bands. I’m also checking what follows when I remove the bulk-band assumption altogether.
+The annulus now gives a conditional check on that sixteenth scalar. If the measured boundary levels lie in the stated intervals and the low bulk spectrum lies in the proposed bands, positivity rules out deleting the band near 2.83793. The same test hasn’t established either of the next two bands. I’m also checking what follows when I remove the bulk-band assumption altogether.
 
 ### 04:24:56 CET · Assistant progress
 
@@ -3112,7 +3112,7 @@ Before adding the ninth boundary field as a probe, I saved disk predictions for 
 
 ### 04:27:11 CET · Assistant progress
 
-A stronger annulus result came through. Assuming the 39 boundary levels lie in the tested intervals, the empty annulus requires bulk weight in **11 disjoint dimension intervals**. I imposed no list of bulk levels and left $g$ free. One interval is $2.661<\Delta<2.936$, where the disk independently found the scalar near $2.83793$. This forces weight in the interval, but it can’t distinguish one isolated state from several states or a continuum.
+A stronger annulus result came through. Assuming the 39 boundary levels lie in the tested intervals, the empty annulus requires bulk weight in **11 disjoint dimension intervals**. I imposed no list of bulk levels and left $g$ free. One interval is $2.661<\Delta<2.936$, where the disk independently found the scalar near 2.83793. This forces weight in the interval, but it can’t distinguish one isolated state from several states or a continuum.
 
 ### 04:30:18 CET · Assistant progress
 
@@ -3120,27 +3120,27 @@ I’m adding a test of the parity assumption using the Möbius strip. The bounda
 
 ### 04:34:57 CET · Assistant progress
 
-The Möbius calculation passed its first control. For the known $8/7$ theory, the empty-strip formulas agree to about $7\times10^{-16}$, and fitting the inserted strips recovers the first few known signed coefficients to about $10^{-4}$. For the candidate, the vacuum crosscap coefficient comes out near $2.00$. I’m testing how much that depends on the omitted higher states before interpreting the number.
+The Möbius calculation passed its first control. For the known 8/7 theory, the empty-strip formulas agree to about 7 × 10⁻¹⁶, and fitting the inserted strips recovers the first few known signed coefficients to about 10⁻⁴. For the candidate, the vacuum crosscap coefficient comes out near 2.00. I’m testing how much that depends on the omitted higher states before interpreting the number.
 
 ### 04:38:48 CET · Assistant progress
 
-The ordinary annulus and Möbius strip share the same diagonal boundary coefficients. I fitted both while withholding $C_{i,10,10}$. With the longer list of higher states, the first two predictions came within about $0.3\%$ of the odd-probe fit. The inferred vacuum crosscap coefficient settled near $1.9984$, so I’m keeping it free.
+The ordinary annulus and Möbius strip share the same diagonal boundary coefficients. I fitted both while withholding $C_{i,10,10}$. With the longer list of higher states, the first two predictions came within about $0.3\%$ of the odd-probe fit. The inferred vacuum crosscap coefficient settled near 1.9984, so I’m keeping it free.
 
 ### 04:46:42 CET · Assistant progress
 
-The empty annulus now requires positive bulk weight in 13 disjoint intervals below $\Delta=4.648$, conditional on the 39-level boundary ranges. This test assumes no proposed bulk levels. One interval is $2.661<\Delta<2.936$, which contains the independent disk prediction $2.83793$. It establishes support there while leaving discreteness open.
+The empty annulus now requires positive bulk weight in 13 disjoint intervals below $\Delta=4.648$, conditional on the 39-level boundary ranges. This test assumes no proposed bulk levels. One interval is $2.661<\Delta<2.936$, which contains the independent disk prediction 2.83793. It establishes support there while leaving discreteness open.
 
 ### 04:48:55 CET · Assistant progress
 
-I found another test for the parity assumption. On a Möbius strip, two boundary insertions half a circumference apart can be computed from the opposite-edge annulus data on one side and the same-edge disk data on the other. The comparison needs no new fitted couplings. I’ll check the signs and normalization on the known $8/7$ example first.
+I found another test for the parity assumption. On a Möbius strip, two boundary insertions half a circumference apart can be computed from the opposite-edge annulus data on one side and the same-edge disk data on the other. The comparison needs no new fitted couplings. I’ll check the signs and normalization on the known 8/7 example first.
 
 ### 04:50:03 CET · Assistant progress
 
-The new Möbius check passed at low order. At $x=8$, the two calculations agreed to $0.055\%$ on the $8/7$ control and $0.021\%$ on the candidate for the first three probes together. Omitting the alternating descendant sign raised the candidate error to $34\%$. Higher derivatives are sensitive to the cutoff, so I’m extending the open trace.
+The new Möbius check passed at low order. At $x=8$, the two calculations agreed to $0.055\%$ on the 8/7 control and $0.021\%$ on the candidate for the first three probes together. Omitting the alternating descendant sign raised the candidate error to $34\%$. Higher derivatives are sensitive to the cutoff, so I’m extending the open trace.
 
 ### 04:53:36 CET · Assistant progress
 
-The four-probe calculation now reaches derivative 87. With 44 explicit low levels and signed higher contributions, several fits give $c=1.148103430115$ to $1.148103430116$. The separate positive fit is still running and is within $10^{-10}$ so far. I’m testing how much of that agreement survives changes in the number of boundary levels.
+The four-probe calculation now reaches derivative 87. With 44 explicit low levels and signed higher contributions, several fits give $c=1.148103430115$ to 1.148103430116. The separate positive fit is still running and is within 10⁻¹⁰ so far. I’m testing how much of that agreement survives changes in the number of boundary levels.
 
 ### 04:55:24 CET · Assistant progress
 
@@ -3152,7 +3152,7 @@ All 574 saved annulus inequalities passed a fresh rational-arithmetic check. I a
 
 ### 05:04:07 CET · Assistant progress
 
-With all 43 non-vacuum signs free, 49 of 52 Möbius fits recovered the boundary assignment through slot 17, including odd fields 10 and 12. Slot 18 often trades places with 19. On the $8/7$ control, one variant recovered the pattern obtained by composing parity with the known internal symmetry. This gives a concrete limit on what the test can distinguish.
+With all 43 non-vacuum signs free, 49 of 52 Möbius fits recovered the boundary assignment through slot 17, including odd fields 10 and 12. Slot 18 often trades places with 19. On the 8/7 control, one variant recovered the pattern obtained by composing parity with the known internal symmetry. This gives a concrete limit on what the test can distinguish.
 
 ### 05:10:34 CET · Assistant progress
 
@@ -3164,7 +3164,7 @@ Extending the boundary list has produced a new scalar candidate near $\Delta=4.4
 
 ### 05:18:17 CET · Assistant progress
 
-The four-, five- and six-probe fits with 52 boundary levels now agree on $c=1.148103430115$ and on the first eight dimensions to about $5\times10^{-12}$. They share starting data and allow signed contributions high in the spectrum. I’m checking how much of that agreement survives when every exchange has to come from physical OPE coefficients.
+The four-, five- and six-probe fits with 52 boundary levels now agree on $c=1.148103430115$ and on the first eight dimensions to about 5 × 10⁻¹². They share starting data and allow signed contributions high in the spectrum. I’m checking how much of that agreement survives when every exchange has to come from physical OPE coefficients.
 
 ### 05:20:33 CET · Assistant progress
 
@@ -3176,7 +3176,7 @@ With 49 boundary levels and no further level below $h=27.45$, the empty annulus 
 
 ### 05:25:40 CET · Assistant progress
 
-The positive five-probe fit reached $c=1.148103430114$, with a crossing RMS of $5.5\times10^{-11}$ through derivative 57. It and the positive four-probe fit both satisfy the ranges used for the 16-interval annulus test. The next four derivatives still have much larger errors, around $3\times10^{-6}$, so I’m keeping those scores separate.
+The positive five-probe fit reached $c=1.148103430114$, with a crossing RMS of 5.5 × 10⁻¹¹ through derivative 57. It and the positive four-probe fit both satisfy the ranges used for the 16-interval annulus test. The next four derivatives still have much larger errors, around 3 × 10⁻⁶, so I’m keeping those scores separate.
 
 ### 05:29:16 CET · Assistant progress
 
@@ -3184,7 +3184,7 @@ I found a sign mismatch when combining OPE tables from separate fits. It starts 
 
 ### 05:31:59 CET · Assistant progress
 
-After sign alignment, the largest change in any of the 35 low scalar three-point coefficients was $1.8\times10^{-9}$ across 180 fits. That’s far below their variation with truncation. The six-probe disk calculation also reproduces the scalar candidates near 4.442 and 4.777. The annulus supports both regions, though their individual weights still vary.
+After sign alignment, the largest change in any of the 35 low scalar three-point coefficients was 1.8 × 10⁻⁹ across 180 fits. That’s far below their variation with truncation. The six-probe disk calculation also reproduces the scalar candidates near 4.442 and 4.777. The annulus supports both regions, though their individual weights still vary.
 
 ### 05:35:02 CET · Assistant progress
 
@@ -3200,7 +3200,7 @@ The four-, five- and six-probe searches now agree on the parity pattern through 
 
 ### 05:49:12 CET · Assistant progress
 
-All 56 OPE coefficients among the first six boundary fields are nonzero in the current fits. Across the positive fits, the median spread is $5.3\times10^{-9}$ and the largest is $2.7\times10^{-7}$. These measure agreement between fits that share some assumptions. I’m now testing how well the bulk couplings predict observables on surfaces left out of the fit.
+All 56 OPE coefficients among the first six boundary fields are nonzero in the current fits. Across the positive fits, the median spread is 5.3 × 10⁻⁹ and the largest is 2.7 × 10⁻⁷. These measure agreement between fits that share some assumptions. I’m now testing how well the bulk couplings predict observables on surfaces left out of the fit.
 
 ### 05:51:12 CET · Assistant progress
 
@@ -3220,27 +3220,27 @@ The empty annulus gives a separate, conditional check on $c$. Given the first 49
 
 ### 06:21:41 CET · Assistant progress
 
-With 49 boundary levels in their tested ranges and no assumed bulk spectrum, positivity of the empty annulus gives $c>1.14794025$ over the interval I checked. That excludes $8/7$ for this boundary list. Restricting just the first bulk scalar below $0.10$ to its fitted band gives $1.14804378<c<1.14820566$. I’m now testing how many additional boundary levels the annulus could accommodate.
+With 49 boundary levels in their tested ranges and no assumed bulk spectrum, positivity of the empty annulus gives $c>1.14794025$ over the interval I checked. That excludes 8/7 for this boundary list. Restricting just the first bulk scalar below 0.10 to its fitted band gives $1.14804378<c<1.14820566$. I’m now testing how many additional boundary levels the annulus could accommodate.
 
 ### 06:25:45 CET · Assistant progress
 
-I found a conditional counting result. If the 49 proposed boundary modules are present, $c$ lies in its narrow test interval, $g\leq0.46$, and the five light scalar bands exhaust the visible bulk spectrum below $0.70$, the annulus excludes any additional boundary primary through $h=26.7$. That would make the first 47 entries complete. I’m also testing what the annulus predicts when I withhold the boundary levels themselves.
+I found a conditional counting result. If the 49 proposed boundary modules are present, $c$ lies in its narrow test interval, $g\leq0.46$, and the five light scalar bands exhaust the visible bulk spectrum below 0.70, the annulus excludes any additional boundary primary through $h=26.7$. That would make the first 47 entries complete. I’m also testing what the annulus predicts when I withhold the boundary levels themselves.
 
 ### 06:30:26 CET · Assistant progress
 
-The independent high-precision replay of all 55 four-probe correlators is complete. Across 3,344 fitted rows through derivative order 87, the normalized RMS residual was $2.08\times10^{-10}$. It rose to $2.94\times10^{-9}$ on the next two orders and $8.34\times10^{-6}$ over the next eight. That growth is a reason to keep the precision claims more conservative than the fitted residuals suggest.
+The independent high-precision replay of all 55 four-probe correlators is complete. Across 3,344 fitted rows through derivative order 87, the normalized RMS residual was 2.08 × 10⁻¹⁰. It rose to 2.94 × 10⁻⁹ on the next two orders and 8.34 × 10⁻⁶ over the next eight. That growth is a reason to keep the precision claims more conservative than the fitted residuals suggest.
 
 ### 06:35:18 CET · Assistant progress
 
-The reverse test now predicts the first boundary dimension in $1.81448454<h_1<1.81480498$, compared with $1.81451526$ from crossing. The empty-annulus calculation used no boundary levels for that prediction. It did use intervals for 15 scalar dimensions and weights estimated from annuli with insertions, so the two sides still share underlying data. The next two boundary levels also fall inside their predicted intervals.
+The reverse test now predicts the first boundary dimension in $1.81448454<h_1<1.81480498$, compared with 1.81451526 from crossing. The empty-annulus calculation used no boundary levels for that prediction. It did use intervals for 15 scalar dimensions and weights estimated from annuli with insertions, so the two sides still share underlying data. The next two boundary levels also fall inside their predicted intervals.
 
 ### 06:48:10 CET · Assistant progress
 
-I tried an annulus fit with no spin dimensions or spin couplings supplied. One two-probe fit recovered the first two spin-two dimensions at $2.04708$ and $2.10949$, close to the disk values $2.04726$ and $2.10962$. It also found the first spin-one state near $1.221$. Some choices of probes and higher-state treatment did much worse, so I’m measuring that variation before assigning precision.
+I tried an annulus fit with no spin dimensions or spin couplings supplied. One two-probe fit recovered the first two spin-two dimensions at 2.04708 and 2.10949, close to the disk values 2.04726 and 2.10962. It also found the first spin-one state near 1.221. Some choices of probes and higher-state treatment did much worse, so I’m measuring that variation before assigning precision.
 
 ### 06:57:06 CET · Assistant progress
 
-I withheld each of the ten distinct pairs of the first five bulk scalars in turn and tried to predict its disk correlator from the others. The median relative error fell from $2.65\times10^{-4}$ with five light scalars to $1.56\times10^{-5}$ with nine. This tests whether the different pairs give compatible three-point couplings. It still depends on how the heavier exchanges are fitted.
+I withheld each of the ten distinct pairs of the first five bulk scalars in turn and tried to predict its disk correlator from the others. The median relative error fell from 2.65 × 10⁻⁴ with five light scalars to 1.56 × 10⁻⁵ with nine. This tests whether the different pairs give compatible three-point couplings. It still depends on how the heavier exchanges are fitted.
 
 ### 06:59:38 CET · Assistant progress
 
@@ -3252,11 +3252,11 @@ The wider spin search found all 31 earlier spin pairs again and added 27 possibl
 
 ### 07:08:02 CET · Assistant progress
 
-The Klein-bottle comparison improved as I added independently fitted crosscap coefficients. The median relative discrepancy fell from 1.06% with five scalars to $4.6\times10^{-6}$ with twenty. It stayed near that level with 24. This assumes one parity-even scalar at each listed dimension. A separate two-point test on the projective plane is much weaker, with about 10% error.
+The Klein-bottle comparison improved as I added independently fitted crosscap coefficients. The median relative discrepancy fell from 1.06% with five scalars to 4.6 × 10⁻⁶ with twenty. It stayed near that level with 24. This assumes one parity-even scalar at each listed dimension. A separate two-point test on the projective plane is much weaker, with about 10% error.
 
 ### 07:16:11 CET · Assistant progress
 
-The independent replay now covers all 231 six-probe boundary words. It gives $1.16\times10^{-10}$ RMS through order 31, $6.18\times10^{-8}$ on the next two orders and $4.43\times10^{-7}$ on the next four. I’d previously described the two-order figure as covering four. I’m correcting the record and keeping both figures in the report.
+The independent replay now covers all 231 six-probe boundary words. It gives 1.16 × 10⁻¹⁰ RMS through order 31, 6.18 × 10⁻⁸ on the next two orders and 4.43 × 10⁻⁷ on the next four. I’d previously described the two-order figure as covering four. I’m correcting the record and keeping both figures in the report.
 
 ### 07:17:32 CET · Assistant progress
 
@@ -3264,7 +3264,7 @@ I’ve frozen the predictions and recorded their file hashes before the final sp
 
 ### 07:20:30 CET · Assistant progress
 
-The frozen spectrum passes a striking torus check. At $\tau=0.25+0.85i$, the two modular images differ by $2.1\times10^{-11}$ in the reduced partition function. Replacing the first spin-one pair by two scalars at the same dimension gives $2.1\times10^{-3}$. This test uses integer counts and no fitted torus weights. I’m checking how much room the dimension uncertainties leave for extra states.
+The frozen spectrum passes a striking torus check. At $\tau=0.25+0.85i$, the two modular images differ by 2.1 × 10⁻¹¹ in the reduced partition function. Replacing the first spin-one pair by two scalars at the same dimension gives 2.1 × 10⁻³. This test uses integer counts and no fitted torus weights. I’m checking how much room the dimension uncertainties leave for extra states.
 
 ### 07:29:16 CET · Assistant progress
 
@@ -3280,7 +3280,7 @@ The torus test now gives a conditional bound on missing states. If the proposed 
 
 ### 07:40:52 CET · Assistant progress
 
-The full five-probe audit is complete. Across all 5,075 fitted rows through derivative order 57, the RMS error is $5.5\times10^{-11}$. On the next four orders it grows to $2.8\times10^{-6}$, with the largest discrepancy in the alternating $1212$ correlator. I also found a combination of torus tests that weakens the assumption about unseen light states from 0.10 to 0.04. I’m verifying it over continuous intervals of dimension.
+The full five-probe audit is complete. Across all 5,075 fitted rows through derivative order 57, the RMS error is 5.5 × 10⁻¹¹. On the next four orders it grows to 2.8 × 10⁻⁶, with the largest discrepancy in the alternating 1212 correlator. I also found a combination of torus tests that weakens the assumption about unseen light states from 0.10 to 0.04. I’m verifying it over continuous intervals of dimension.
 
 ### 07:44:04 CET · Assistant progress
 
@@ -3332,8 +3332,8 @@ $$
 
 #### The most encouraging results
 
-- Boundary crossing with six external fields reaches an RMS discrepancy of $1.16\times10^{-10}$ through derivative order 31.
-- The boundary-derived bulk spectrum satisfies torus modular invariance to approximately $10^{-11}$ near the self-dual point, including at complex modulus.
+- Boundary crossing with six external fields reaches an RMS discrepancy of 1.16 × 10⁻¹⁰ through derivative order 31.
+- The boundary-derived bulk spectrum satisfies torus modular invariance to approximately 10⁻¹¹ near the self-dual point, including at complex modulus.
 - Independent modular constraints recover the first **13 spin assignments**, conditional on the predicted dimensions and multiplicities.
 - The catalogue now contains 58 proposed boundary dimensions, 27 bulk scalars, 31 spinning pairs and 28 additional exploratory bulk levels.
 
@@ -3367,7 +3367,7 @@ The six-probe fit used 5,317 adjustable quantities for 5,616 training rows. That
 
 ### 11:50:34 CET · Assistant progress
 
-The new check recovers the erased dimension in $1.22024$–$1.22109$. The disk calculation gave $1.22066226$. I also scrambled the first 13 spin assignments while keeping their counts fixed. Only the original assignment survives all 525 possibilities. I’m checking how much that result depends on the assumed spin counts and the higher levels.
+The new check recovers the erased dimension in 1.22024–1.22109. The disk calculation gave 1.22066226. I also scrambled the first 13 spin assignments while keeping their counts fixed. Only the original assignment survives all 525 possibilities. I’m checking how much that result depends on the assumed spin counts and the higher levels.
 
 ### 11:52:52 CET · Assistant progress
 
@@ -3384,7 +3384,7 @@ Let me explain why.
 
 #### 1. The small crossing residual by itself is unimpressive
 
-Our six-external-field boundary fit has 5,616 equations and 5,317 adjustable parameters. Its residual is $1.16\times10^{-10}$, but on the next eight derivative orders it deteriorates to $1.54\times10^{-5}$.
+Our six-external-field boundary fit has 5,616 equations and 5,317 adjustable parameters. Its residual is 1.16 × 10⁻¹⁰, but on the next eight derivative orders it deteriorates to 1.54 × 10⁻⁵.
 
 The treatment of heavy operators provides enormous flexibility. I would attach very little significance to the training residual alone.
 
@@ -3394,7 +3394,7 @@ We obtained bulk dimensions and spins by solving disk sewing equations using the
 
 There are **no adjustable OPE coefficients** in this partition function.
 
-At a complex modulus, the predicted spectrum satisfies modular invariance to approximately $10^{-11}$.
+At a complex modulus, the predicted spectrum satisfies modular invariance to approximately 10⁻¹¹.
 
 But even this number deserves scrutiny. So I have just performed a more demanding experiment.
 
@@ -3426,7 +3426,7 @@ I then removed even the assumption about how many operators of each spin there s
 | Spin counts unknown | 23,328 | 10 |
 | Also allowing levels to disappear from the spinning spectrum | 1,990,656 | 3,222 |
 
-Of the ten surviving assignments in the second test, only one also accommodates the independently predicted dimension $1.22066226$.
+Of the ten surviving assignments in the second test, only one also accommodates the independently predicted dimension 1.22066226.
 
 This is the result I find most difficult to explain as accidental overfitting.
 
@@ -3442,7 +3442,7 @@ In an earlier comparison, two nearby candidates gave essentially identical accur
 
 | Test | $c\simeq1.14810345$ | $c=1.15$ |
 |---|---:|---:|
-| Disk residual | $1.89\times10^{-10}$ | $1.91\times10^{-10}$ |
+| Disk residual | 1.89 × 10⁻¹⁰ | 1.91 × 10⁻¹⁰ |
 | Predicted first inserted annulus error | 0.00144 | 0.261 |
 | Predicted second inserted annulus error | 0.00100 | 0.0606 |
 
@@ -3584,15 +3584,15 @@ The higher exchanges show a warning sign. Above $\Delta=5$, the fitted matrices 
 
 ### 12:15:20 CET · Assistant progress
 
-I’ve checked the torus equations independently. At the starting spectrum, the modular mismatch is about $2.5\times10^{-11}$ at $\tau=0.25+0.85i$, but rises to $2.1\times10^{-6}$ at $\tau=0.5i$. That variation matters because the second point is much more sensitive to omitted states. I’ll track both as the spectrum moves.
+I’ve checked the torus equations independently. At the starting spectrum, the modular mismatch is about 2.5 × 10⁻¹¹ at $\tau=0.25+0.85i$, but rises to 2.1 × 10⁻⁶ at $\tau=0.5i$. That variation matters because the second point is much more sensitive to omitted states. I’ll track both as the spectrum moves.
 
 ### 12:17:03 CET · Assistant progress
 
-The mixed crossing equations passed an independent check using five cosine fields in a known two-free-boson theory. That example has nonzero odd-spin exchanges, so it tests the signs in mixed correlators. Across 2,625 equations through derivative order 9, the largest residual was $3.2\times10^{-14}$. This checks the implementation, separate from the candidate’s fit.
+The mixed crossing equations passed an independent check using five cosine fields in a known two-free-boson theory. That example has nonzero odd-spin exchanges, so it tests the signs in mixed correlators. Across 2,625 equations through derivative order 9, the largest residual was 3.2 × 10⁻¹⁴. This checks the implementation, separate from the candidate’s fit.
 
 ### 12:18:29 CET · Assistant progress
 
-In a first linearized test with all 53 dimensions and 675 couplings free, sphere crossing alone moves $c$ down by about $2.4\times10^{-6}$. Adding modular invariance brings the shift down to a few parts in $10^9$. The heavier dimensions move by as much as $0.01$, so I’ll check this with a nonlinear refit before treating those digits as meaningful.
+In a first linearized test with all 53 dimensions and 675 couplings free, sphere crossing alone moves $c$ down by about 2.4 × 10⁻⁶. Adding modular invariance brings the shift down to a few parts in 10⁹. The heavier dimensions move by as much as 0.01, so I’ll check this with a nonlinear refit before treating those digits as meaningful.
 
 ### 12:21:11 CET · Assistant progress
 
@@ -3604,15 +3604,15 @@ The block calculation passed a precision check. Increasing the descendant cutoff
 
 ### 12:25:04 CET · Assistant progress
 
-A known $c=8/7$ theory gives a useful comparison. Keeping primaries below dimension 5 gives a torus mismatch of about $2.0\times10^{-6}$ at $\tau=0.5i$, close to the candidate’s $2.1\times10^{-6}$. On the sphere, the provisional higher coefficients fit orders through 21 very well but predict order 22 poorly. That’s a reason to test higher orders independently.
+A known $c=8/7$ theory gives a useful comparison. Keeping primaries below dimension 5 gives a torus mismatch of about 2.0 × 10⁻⁶ at $\tau=0.5i$, close to the candidate’s 2.1 × 10⁻⁶. On the sphere, the provisional higher coefficients fit orders through 21 very well but predict order 22 poorly. That’s a reason to test higher orders independently.
 
 ### 12:26:44 CET · Assistant progress
 
-The first nonlinear joint fits land between $c=1.148103414$ and $1.148103424$, with all 53 dimensions and 675 couplings free. That range measures agreement among nearby fits with flexible signed higher contributions. I’m now testing deliberately displaced starts and imposing positivity on the higher contributions.
+The first nonlinear joint fits land between $c=1.148103414$ and 1.148103424, with all 53 dimensions and 675 couplings free. That range measures agreement among nearby fits with flexible signed higher contributions. I’m now testing deliberately displaced starts and imposing positivity on the higher contributions.
 
 ### 12:28:02 CET · Assistant progress
 
-One run started $0.00015$ lower in $c$, with all dimensions and couplings perturbed, and returned to $1.1481034185$. It exchanged the labels of two pairs of heavier scalars. A start above the candidate stalled, and the first positivity test exposed a serious mismatch on the coarse grid of high dimensions. I’m checking how much of that mismatch comes from the grid itself.
+One run started 0.00015 lower in $c$, with all dimensions and couplings perturbed, and returned to 1.1481034185. It exchanged the labels of two pairs of heavier scalars. A start above the candidate stalled, and the first positivity test exposed a serious mismatch on the coarse grid of high dimensions. I’m checking how much of that mismatch comes from the grid itself.
 
 ### 12:30:38 CET · Assistant progress
 
@@ -3620,23 +3620,23 @@ The coarse grid did account for much of the positivity mismatch. With finer spac
 
 ### 12:31:53 CET · Assistant progress
 
-With damping applied only to the optimization steps, the previously stalled start now converges. Three runs starting at shifts of $+0.0001$, $-0.00015$, and $-0.001$ in $c$ returned to $1.14810341846$ within $3\times10^{-11}$. Raising the derivative order changes that answer by more than the starting-point spread. That’s the more relevant uncertainty so far.
+With damping applied only to the optimization steps, the previously stalled start now converges. Three runs starting at shifts of +0.0001, -0.00015, and -0.001 in $c$ returned to 1.14810341846 within 3 × 10⁻¹¹. Raising the derivative order changes that answer by more than the starting-point spread. That’s the more relevant uncertainty so far.
 
 ### 12:33:41 CET · Assistant progress
 
-I now have an explicit positive set of higher sphere contributions for the first test. The lowest crossing residual is about $4\times10^{-8}$ after a linear update, and the higher derivatives are less accurate. I’ll refit the low data nonlinearly against these positive contributions and check the torus at the same time.
+I now have an explicit positive set of higher sphere contributions for the first test. The lowest crossing residual is about 4 × 10⁻⁸ after a linear update, and the higher derivatives are less accurate. I’ll refit the low data nonlinearly against these positive contributions and check the torus at the same time.
 
 ### 12:35:53 CET · Assistant progress
 
-The positive joint fit gives $c$ near $1.14810343$. Its torus discrepancies at eight test points range from about $6\times10^{-15}$ to $3\times10^{-10}$. The higher contributions still use fractional multiplicities. I’ve started six more tests whose grids omit all previously estimated dimensions above 5, to see whether the equations locate those states on their own.
+The positive joint fit gives $c$ near 1.14810343. Its torus discrepancies at eight test points range from about 6 × 10⁻¹⁵ to 3 × 10⁻¹⁰. The higher contributions still use fractional multiplicities. I’ve started six more tests whose grids omit all previously estimated dimensions above 5, to see whether the equations locate those states on their own.
 
 ### 12:38:04 CET · Assistant progress
 
-Without placing any earlier estimates above 5 on the grid, the sphere data give two spin-4 estimates near $5.067$ and $5.109$. The withheld values were $5.0666$ and $5.1098$. The scalar estimates are less clear. I’m repeating this from fresh random couplings with a stricter cutoff, so the earlier stages of the fit never see the withheld levels either.
+Without placing any earlier estimates above 5 on the grid, the sphere data give two spin-4 estimates near 5.067 and 5.109. The withheld values were 5.0666 and 5.1098. The scalar estimates are less clear. I’m repeating this from fresh random couplings with a stricter cutoff, so the earlier stages of the fit never see the withheld levels either.
 
 ### 12:39:19 CET · Assistant progress
 
-Two grids now suggest an extra spin-5 state. Both resolve five independent coupling directions below $5.55$, with two close together near $5.12$ and $5.13$. The earlier spectrum listed four spin-5 states there. I’ll compare fits with four and five states, counting each one in the torus as well as in crossing.
+Two grids now suggest an extra spin-5 state. Both resolve five independent coupling directions below 5.55, with two close together near 5.12 and 5.13. The earlier spectrum listed four spin-5 states there. I’ll compare fits with four and five states, counting each one in the torus as well as in crossing.
 
 ### 12:42:28 CET · Assistant progress
 
@@ -3644,7 +3644,7 @@ All four attempts with four spin-5 states converged to a similar fit. Allowing f
 
 ### 12:44:01 CET · Assistant progress
 
-Extending the explicit spectrum through dimension 6 puts the close spin-5 pair at about $5.1209$ and $5.1299$. The extra level appears to be the lower one. The scalar count around $5.6$ is still unsettled. I’ll test whether the same spectrum works with positive higher contributions and whether the light data survive that change.
+Extending the explicit spectrum through dimension 6 puts the close spin-5 pair at about 5.1209 and 5.1299. The extra level appears to be the lower one. The scalar count around 5.6 is still unsettled. I’ll test whether the same spectrum works with positive higher contributions and whether the light data survive that change.
 
 ### 12:46:24 CET · Assistant progress
 
@@ -3664,23 +3664,23 @@ The current spectrum has 13 non-vacuum scalars below $\Delta=2$. Five external f
 
 ### 12:50:33 CET · Assistant progress
 
-I saved the 13 scalar dimensions (`generator/intrinsic/reports/five_external_scalars.csv`) and 155 accessible OPE coefficients (`generator/intrinsic/reports/five_external_155.csv`). Both tables include variation across fits. The largest spread among those couplings is about $2\times10^{-5}$. I’ll use mixed correlators involving the other eight scalars to work out the remaining 300 coefficients.
+I saved the 13 scalar dimensions (`generator/intrinsic/reports/five_external_scalars.csv`) and 155 accessible OPE coefficients (`generator/intrinsic/reports/five_external_155.csv`). Both tables include variation across fits. The largest spread among those couplings is about 2 × 10⁻⁵. I’ll use mixed correlators involving the other eight scalars to work out the remaining 300 coefficients.
 
 ### 12:53:26 CET · Assistant progress
 
-The first new mixed-correlator check is encouraging. With scalar 6 external, crossing gives $C_{167}=-0.8353255711$. With scalar 7 external instead, a separate solve gives $-0.8353255700$. I compared those values before imposing permutation symmetry. They share the five-field input, so the agreement tests the extension of that fit.
+The first new mixed-correlator check is encouraging. With scalar 6 external, crossing gives $C_{167}=-0.8353255711$. With scalar 7 external instead, a separate solve gives -0.8353255700. I compared those values before imposing permutation symmetry. They share the five-field input, so the agreement tests the extension of that fit.
 
 ### 12:54:41 CET · Assistant progress
 
-The mixed solves have now added 180 coefficients (`generator/intrinsic/reports/mixed_180.csv`). Of those, 140 can be inferred in two ways by changing which scalar is external. Before tying the two answers together, the median difference was $5.4\times10^{-9}$ and the largest was $6.8\times10^{-8}$. The remaining 120 coefficients involve only scalars 6 through 13.
+The mixed solves have now added 180 coefficients (`generator/intrinsic/reports/mixed_180.csv`). Of those, 140 can be inferred in two ways by changing which scalar is external. Before tying the two answers together, the median difference was 5.4 × 10⁻⁹ and the largest was 6.8 × 10⁻⁸. The remaining 120 coefficients involve only scalars 6 through 13.
 
 ### 12:57:43 CET · Assistant progress
 
-I tested a joint refit using the first eight external scalars. Letting their couplings move together reduced the fit score from 775 to 62, and the largest change among their 120 scalar coefficients was about $10^{-7}$. I’ll now apply that check to the full 13-scalar table.
+I tested a joint refit using the first eight external scalars. Letting their couplings move together reduced the fit score from 775 to 62, and the largest change among their 120 scalar coefficients was about 10⁻⁷. I’ll now apply that check to the full 13-scalar table.
 
 ### 12:59:44 CET · Assistant progress
 
-The first complete table of 455 coefficients (`generator/intrinsic/reports/scalar_455_first.csv`) is ready. For the last 120, changing the derivative order and exchange cutoff gave a median spread of $9.1\times10^{-8}$ and a maximum of $2.1\times10^{-6}$. These runs share the same five-field input. I’m now checking the table against correlators that weren’t used to build it.
+The first complete table of 455 coefficients (`generator/intrinsic/reports/scalar_455_first.csv`) is ready. For the last 120, changing the derivative order and exchange cutoff gave a median spread of 9.1 × 10⁻⁸ and a maximum of 2.1 × 10⁻⁶. These runs share the same five-field input. I’m now checking the table against correlators that weren’t used to build it.
 
 ### 13:02:05 CET · Assistant progress
 
@@ -3688,7 +3688,7 @@ The stricter cutoff test is complete. Using only starting dimensions below 4, th
 
 ### 13:03:46 CET · Assistant progress
 
-A test with no refitting worked well. I held out correlators with three of the eight added scalars and one of the original five. For one joint fit, the relative crossing error at the symmetric point dropped from $7.3\%$ using states below 2 to $0.0022\%$ using states below 6. Perturbing the newly predicted couplings by $0.001$ made the final error about 38 times larger.
+A test with no refitting worked well. I held out correlators with three of the eight added scalars and one of the original five. For one joint fit, the relative crossing error at the symmetric point dropped from $7.3\%$ using states below 2 to $0.0022\%$ using states below 6. Perturbing the newly predicted couplings by 0.001 made the final error about 38 times larger.
 
 ### 13:04:25 CET · User
 
@@ -3700,7 +3700,7 @@ The torus check has a useful separation of scales. Below $\Delta=2$, the current
 
 ### 13:07:15 CET · Assistant progress
 
-The torus one-point blocks appear accurate enough. The recursion agreed with a direct descendant calculation through level 7 in five tests, including a spinning exchange. Increasing the series cutoff from 16 to 28 changed the finite-torus values by at most $1.4\times10^{-17}$ in the sample. The main uncertainty is now the missing diagonal couplings.
+The torus one-point blocks appear accurate enough. The recursion agreed with a direct descendant calculation through level 7 in five tests, including a spinning exchange. Increasing the series cutoff from 16 to 28 changed the finite-torus values by at most 1.4 × 10⁻¹⁷ in the sample. The main uncertainty is now the missing diagonal couplings.
 
 ### 13:11:29 CET · Assistant progress
 
@@ -3708,11 +3708,11 @@ I’m checking how much the torus test can predict when I hide several scalar co
 
 ### 13:12:53 CET · Assistant progress
 
-Hiding two couplings per insertion gives a median absolute error of $1.8\times10^{-6}$. Hiding five raises it to $0.0053$, with one error of $0.13$. The torus test is sensitive to small changes in the sphere data, but it can’t recover the entire diagonal spectrum by itself.
+Hiding two couplings per insertion gives a median absolute error of 1.8 × 10⁻⁶. Hiding five raises it to 0.0053, with one error of 0.13. The torus test is sensitive to small changes in the sphere data, but it can’t recover the entire diagonal spectrum by itself.
 
 ### 13:14:19 CET · Assistant progress
 
-A separate sphere check also worked. I estimated the 120 couplings among scalars 6 through 13 from two different sets of four-point functions. The median disagreement was $7.9\times10^{-8}$, and the largest was $2.7\times10^{-6}$. Both calculations use the same five-light-field fit, so this tests the extension of that fit.
+A separate sphere check also worked. I estimated the 120 couplings among scalars 6 through 13 from two different sets of four-point functions. The median disagreement was 7.9 × 10⁻⁸, and the largest was 2.7 × 10⁻⁶. Both calculations use the same five-light-field fit, so this tests the extension of that fit.
 
 ### 13:17:23 CET · Assistant progress
 
@@ -3720,11 +3720,11 @@ The new sphere calculation puts a spin-one field at infinity and three light sca
 
 ### 13:20:24 CET · Assistant progress
 
-I repeated the spin-one calculation using only the original five external scalars as input. It then predicted 80 couplings involving scalars 6 through 13 that were available from the larger scalar fit. All 80 agreed within $7.6\times10^{-9}$. For scalars 14 through 18, the largest discrepancy was $1.7\times10^{-7}$.
+I repeated the spin-one calculation using only the original five external scalars as input. It then predicted 80 couplings involving scalars 6 through 13 that were available from the larger scalar fit. All 80 agreed within 7.6 × 10⁻⁹. For scalars 14 through 18, the largest discrepancy was 1.7 × 10⁻⁷.
 
 ### 13:22:38 CET · Assistant progress
 
-The first spin-two field also passes the comparison. At derivative order 17, its five torus predictions agree with the sphere values within $2.1\times10^{-6}$. I’ll use these spinning results to test a torus two-point function, which also depends on transitions between different states.
+The first spin-two field also passes the comparison. At derivative order 17, its five torus predictions agree with the sphere values within 2.1 × 10⁻⁶. I’ll use these spinning results to test a torus two-point function, which also depends on transitions between different states.
 
 ### 13:23:55 CET · Assistant progress
 
@@ -3732,7 +3732,7 @@ The two-point calculation passes two checks on its normalization. Replacing one 
 
 ### 13:27:26 CET · Assistant progress
 
-I checked the same two-point procedure on an exactly soluble theory of two compact bosons. The exact trace agrees under the modular transformation to about $4\times10^{-15}$. Truncating its primary pairs at the same cutoff gives errors up to $3\times10^{-6}$. That puts the candidate’s small discrepancy in context, though the two theories have different spectra.
+I checked the same two-point procedure on an exactly soluble theory of two compact bosons. The exact trace agrees under the modular transformation to about 4 × 10⁻¹⁵. Truncating its primary pairs at the same cutoff gives errors up to 3 × 10⁻⁶. That puts the candidate’s small discrepancy in context, though the two theories have different spectra.
 
 ### 13:30:12 CET · Assistant progress
 
@@ -3744,7 +3744,7 @@ Enforcing nonnegative squared couplings still leaves the torus-only estimates se
 
 ### 13:40:17 CET · Assistant progress
 
-The one-point test also works with a spinning insertion. For each of the two lightest spin-two fields, I hid its coupling to two copies of scalar 1. The torus predicted the sphere values $0.0149810$ and $0.00760306$ within $6\times10^{-11}$ at order 13. This is conditional on the other scalar diagonals and the fitted spectrum.
+The one-point test also works with a spinning insertion. For each of the two lightest spin-two fields, I hid its coupling to two copies of scalar 1. The torus predicted the sphere values 0.0149810 and 0.00760306 within 6 × 10⁻¹¹ at order 13. This is conditional on the other scalar diagonals and the fitted spectrum.
 
 ### 13:42:19 CET · User
 
@@ -3764,7 +3764,7 @@ I’ll bring the boundary data back in now. I’ll keep the bulk fit frozen for 
 
 ### 13:48:14 CET · Assistant progress
 
-With the bulk values frozen, I used one disk calculation to select field signs. The mixed annulus then had a projected discrepancy of $9.5\times10^{-4}$, improving to $5.6\times10^{-4}$ when I included more of the bulk tensor. The two-boundary-insertion disk is still harder, at about $4.4\%$. I’ll check how much of that error comes from truncation and the boundary data.
+With the bulk values frozen, I used one disk calculation to select field signs. The mixed annulus then had a projected discrepancy of 9.5 × 10⁻⁴, improving to 5.6 × 10⁻⁴ when I included more of the bulk tensor. The two-boundary-insertion disk is still harder, at about $4.4\%$. I’ll check how much of that error comes from truncation and the boundary data.
 
 ### 13:51:43 CET · Assistant progress
 
@@ -3772,7 +3772,7 @@ The mixed sphere test now also passes with seven scalar couplings sets fixed at 
 
 ### 13:53:54 CET · Assistant progress
 
-The spinning fields give a useful cross-check. I froze 100 couplings from the sphere and used them on disks with two spinning fields. The projected discrepancy was $0.0011$, rising to $1.47$ when I swapped the relative spin orientations. A separate disk calculation recovered all four spin-to-boundary amplitudes within $0.008\%$ of their annulus values. Both tests still use the previously fitted boundary coupling ratios.
+The spinning fields give a useful cross-check. I froze 100 couplings from the sphere and used them on disks with two spinning fields. The projected discrepancy was 0.0011, rising to 1.47 when I swapped the relative spin orientations. A separate disk calculation recovered all four spin-to-boundary amplitudes within $0.008\%$ of their annulus values. Both tests still use the previously fitted boundary coupling ratios.
 
 ### 13:54:47 CET · User
 
@@ -3780,19 +3780,19 @@ Would you say we now have more evidence that the thing is real, or could all of 
 
 ### 13:55:57 CET · Assistant progress
 
-The disk inversion worked without supplying any one-point amplitudes or field signs. From the 15 pairs of the five lightest scalars, it recovered the first five amplitude magnitudes within $6\times10^{-9}$ of the annulus estimates. I also let the 15 products $A_iA_j$ float independently. They matched the products of the recovered amplitudes to $8\times10^{-9}$ in relative norm. I’ll repeat this using only identical-field pairs and predict all the mixed pairs.
+The disk inversion worked without supplying any one-point amplitudes or field signs. From the 15 pairs of the five lightest scalars, it recovered the first five amplitude magnitudes within 6 × 10⁻⁹ of the annulus estimates. I also let the 15 products $A_iA_j$ float independently. They matched the products of the recovered amplitudes to 8 × 10⁻⁹ in relative norm. I’ll repeat this using only identical-field pairs and predict all the mixed pairs.
 
 ### 13:57:57 CET · Assistant progress
 
-Using just five identical-field disks, the ten mixed disks came out to $2.8\times10^{-6}$ in relative norm. A 1% random change to the couplings absent from that fit raised it to $0.0077$. The same fit gives a poor prediction by scalar 18, where the heavier one-point amplitudes are poorly determined. I’m now removing the boundary coupling ratios from the input as well.
+Using just five identical-field disks, the ten mixed disks came out to 2.8 × 10⁻⁶ in relative norm. A 1% random change to the couplings absent from that fit raised it to 0.0077. The same fit gives a poor prediction by scalar 18, where the heavier one-point amplitudes are poorly determined. I’m now removing the boundary coupling ratios from the input as well.
 
 ### 14:00:21 CET · Assistant progress
 
-With the boundary dimensions supplied and **all** bulk-to-boundary coefficients removed, the best of 152 starts recovered the first five one-point magnitudes within $4\times10^{-7}$. The first three nonidentity columns of the bulk-to-boundary matrix agreed to about $0.00018\%$, $0.00093\%$, and $0.008\%$ in relative norm. Several other minima exist. I’ll test whether the same calculation recovers the dimensions themselves from rough starting values.
+With the boundary dimensions supplied and **all** bulk-to-boundary coefficients removed, the best of 152 starts recovered the first five one-point magnitudes within 4 × 10⁻⁷. The first three nonidentity columns of the bulk-to-boundary matrix agreed to about $0.00018\%$, $0.00093\%$, and $0.008\%$ in relative norm. Several other minima exist. I’ll test whether the same calculation recovers the dimensions themselves from rough starting values.
 
 ### 14:04:40 CET · Assistant progress
 
-I released the multiplicity in the mixed annulus fit. Over one temperature window it came out $0.999990$, with $h_{AB}=0.613349$. In another it was $1.000006$, with $h_{AB}=0.613358$. Two more disk minima also show signs of distinct boundaries. I’ll test whether the predicted boundary-changing field satisfies its own four-point crossing equation.
+I released the multiplicity in the mixed annulus fit. Over one temperature window it came out 0.999990, with $h_{AB}=0.613349$. In another it was 1.000006, with $h_{AB}=0.613358$. Two more disk minima also show signs of distinct boundaries. I’ll test whether the predicted boundary-changing field satisfies its own four-point crossing equation.
 
 ### 14:08:47 CET · Assistant progress
 
@@ -3800,7 +3800,7 @@ The small-$g$ branch survived fits with 5, 7, 9 and 13 external scalars. The dis
 
 ### 14:12:02 CET · Assistant progress
 
-All ten pairs of distinct candidate boundaries now give a leading multiplicity close to one. In one common four-level fit, the largest deviation was $1.8\times10^{-5}$, with higher multiplicities fixed to one. The four-point predictions are less uniform. Six pairs agree within $2\times10^{-4}$, while the hardest pair is around $1.5\%$. I’ll check which discrepancies shrink with more exchanges.
+All ten pairs of distinct candidate boundaries now give a leading multiplicity close to one. In one common four-level fit, the largest deviation was 1.8 × 10⁻⁵, with higher multiplicities fixed to one. The four-point predictions are less uniform. Six pairs agree within 2 × 10⁻⁴, while the hardest pair is around $1.5\%$. I’ll check which discrepancies shrink with more exchanges.
 
 ### 14:13:31 CET · User
 
@@ -3808,7 +3808,7 @@ What are the approximate g functions that you found?
 
 ### 14:14:49 CET · Assistant progress
 
-I extracted each three-boundary coupling three ways by changing which boundary appears twice in a four-point function. For A–B–C the three estimates were 1.723752, 1.723756 and 1.723774 in the same normalization. The worst spread among the ten triples was $0.34\%$ in this setup. One triple disagreed by $26\%$ with fewer exchanges, so I’m checking how sensitive these results are to truncation. Also, I recounted the earlier four-point tests. Seven of ten were below $2\times10^{-4}$.
+I extracted each three-boundary coupling three ways by changing which boundary appears twice in a four-point function. For A–B–C the three estimates were 1.723752, 1.723756 and 1.723774 in the same normalization. The worst spread among the ten triples was $0.34\%$ in this setup. One triple disagreed by $26\%$ with fewer exchanges, so I’m checking how sensitive these results are to truncation. Also, I recounted the earlier four-point tests. Seven of ten were below 2 × 10⁻⁴.
 
 ### 14:17:09 CET · Assistant progress
 
@@ -3836,15 +3836,15 @@ I’m checking how much the five $g$ estimates move when I vary the number of st
 
 ### 14:34:07 CET · Assistant progress
 
-Across ten versions of the joint annulus fit, every $g$ stayed within about $2.1\times10^{-5}$ of the estimates I gave. E moved the most, from 0.201222 to 0.201243. The distinction between A and C survives comfortably. I’d quote four decimal places for now.
+Across ten versions of the joint annulus fit, every $g$ stayed within about 2.1 × 10⁻⁵ of the estimates I gave. E moved the most, from 0.201222 to 0.201243. The distinction between A and C survives comfortably. I’d quote four decimal places for now.
 
 ### 14:36:12 CET · Assistant progress
 
-I’ve also recovered the leading crosscap coefficients from bulk two-point crossing on the real projective plane. With seven external scalars, the first five agree with the earlier Möbius estimates to about $3\times10^{-5}$ after aligning field signs and fixing one overall normalization. I’m testing whether the same coefficients predict all five Möbius strips.
+I’ve also recovered the leading crosscap coefficients from bulk two-point crossing on the real projective plane. With seven external scalars, the first five agree with the earlier Möbius estimates to about 3 × 10⁻⁵ after aligning field signs and fixing one overall normalization. I’m testing whether the same coefficients predict all five Möbius strips.
 
 ### 14:37:31 CET · Assistant progress
 
-The five Möbius predictions passed. In the seven-scalar test, the largest relative discrepancy across all five boundaries and the temperatures I checked was $1.8\times10^{-5}$. Flipping the first crosscap sign while keeping the disk data fixed raised it to 2–31% depending on the boundary. This checks relative signs as well as magnitudes.
+The five Möbius predictions passed. In the seven-scalar test, the largest relative discrepancy across all five boundaries and the temperatures I checked was 1.8 × 10⁻⁵. Flipping the first crosscap sign while keeping the disk data fixed raised it to 2–31% depending on the boundary. This checks relative signs as well as magnitudes.
 
 ### 14:38:46 CET · Assistant progress
 
@@ -3856,7 +3856,7 @@ I used the 13 recovered dimensions and relative amplitudes to estimate $g$ again
 
 ### 14:43:28 CET · Assistant progress
 
-With $c$ and all ten boundary-changing dimensions free, a run starting at $c=1.14822186$ returned to $1.14810343$ within 50 steps. The other three runs agree to a few parts in $10^9$. The blocks used a local expansion around the earlier solution, so I’ll recompute them at the new fit before trusting those digits.
+With $c$ and all ten boundary-changing dimensions free, a run starting at $c=1.14822186$ returned to 1.14810343 within 50 steps. The other three runs agree to a few parts in 10⁹. The blocks used a local expansion around the earlier solution, so I’ll recompute them at the new fit before trusting those digits.
 
 ### 14:45:11 CET · Assistant progress
 
@@ -3864,11 +3864,11 @@ Extending the same scan recovered all 18 scalar positions below $\Delta=3$ in th
 
 ### 14:46:19 CET · Assistant progress
 
-The disk reconstruction predicted all 35 three-point coefficients among the five lightest scalars. Choosing the fit by how well different permutations agreed gave a median difference of $6.6\times10^{-6}$ from the sphere calculation, with a worst case of $3.4\times10^{-5}$. Extending to seven scalars increased the worst difference to about 0.002. These are consistency checks on a shared branch, with some common input.
+The disk reconstruction predicted all 35 three-point coefficients among the five lightest scalars. Choosing the fit by how well different permutations agreed gave a median difference of 6.6 × 10⁻⁶ from the sphere calculation, with a worst case of 3.4 × 10⁻⁵. Extending to seven scalars increased the worst difference to about 0.002. These are consistency checks on a shared branch, with some common input.
 
 ### 14:49:21 CET · Assistant progress
 
-Recomputing the blocks at the moved weights preserved the fit. Changing how I represent the higher exchanges shifts the boundary estimate of $c$ by roughly $10^{-7}$ at a low cutoff. With more explicit levels it comes back to $1.14810343$. I’m checking whether the higher terms can obey positivity as well.
+Recomputing the blocks at the moved weights preserved the fit. Changing how I represent the higher exchanges shifts the boundary estimate of $c$ by roughly 10⁻⁷ at a low cutoff. With more explicit levels it comes back to 1.14810343. I’m checking whether the higher terms can obey positivity as well.
 
 ### 14:50:44 CET · Assistant progress
 
@@ -3880,15 +3880,15 @@ The first positivity tests exposed a numerical issue. A fit could score well on 
 
 ### 14:56:16 CET · Assistant progress
 
-The torus two-point check now covers all 171 pairs of the 18 lightest scalars at nine choices of shape and insertion positions. With no fit to these tests, the median discrepancy was $6.3\times10^{-8}$ relative to the summed magnitudes of the terms. The worst was $8.6\times10^{-5}$, for scalar 16. Removing transitions between different spinning states made the agreement substantially worse.
+The torus two-point check now covers all 171 pairs of the 18 lightest scalars at nine choices of shape and insertion positions. With no fit to these tests, the median discrepancy was 6.3 × 10⁻⁸ relative to the summed magnitudes of the terms. The worst was 8.6 × 10⁻⁵, for scalar 16. Removing transitions between different spinning states made the agreement substantially worse.
 
 ### 14:58:37 CET · Assistant progress
 
-Keeping the light dimensions and couplings fixed through $h=9.25$, I could restore the crossing-point equations by fitting only higher positive contributions. The largest relative discrepancy across 55 correlators was about $3.3\times10^{-10}$. I’m recomputing those correlators directly from the saved coefficients and checking higher derivatives separately.
+Keeping the light dimensions and couplings fixed through $h=9.25$, I could restore the crossing-point equations by fitting only higher positive contributions. The largest relative discrepancy across 55 correlators was about 3.3 × 10⁻¹⁰. I’m recomputing those correlators directly from the saved coefficients and checking higher derivatives separately.
 
 ### 15:01:25 CET · Assistant progress
 
-The direct calculation confirmed the crossing-point error. It also showed where the fit deteriorates. The worst discrepancy rises to $4.2\times10^{-6}$ at derivative order 9 and $1.2\times10^{-3}$ at order 13, with A–B–A–E the hardest case there. I’m increasing the weight on those derivatives to see whether the light solution holds.
+The direct calculation confirmed the crossing-point error. It also showed where the fit deteriorates. The worst discrepancy rises to 4.2 × 10⁻⁶ at derivative order 9 and 1.2 × 10⁻³ at order 13, with A–B–A–E the hardest case there. I’m increasing the weight on those derivatives to see whether the light solution holds.
 
 ### 15:04:08 CET · Assistant progress
 
@@ -3896,7 +3896,7 @@ I recovered the five $g$’s another way, using only $c$ and the open spectra fr
 
 ### 15:06:39 CET · Assistant progress
 
-Refining the annulus decomposition without supplying bulk dimensions recovered the first five scalar estimates to within $3\times10^{-9}$ in one run. The thirteenth differed by about $6\times10^{-5}$, and the higher ones are less reliable. I’m also checking whether the same bulk data admit more boundaries with small $g$.
+Refining the annulus decomposition without supplying bulk dimensions recovered the first five scalar estimates to within 3 × 10⁻⁹ in one run. The thirteenth differed by about 6 × 10⁻⁵, and the higher ones are less reliable. I’m also checking whether the same bulk data admit more boundaries with small $g$.
 
 ### 15:09:20 CET · Assistant progress
 
@@ -3932,7 +3932,7 @@ I checked the faster Virasoro block calculation against a higher-precision calcu
 
 ### 15:33:26 CET · Assistant progress
 
-The first extension gave 1,625 scalar couplings with one of the five lightest fields. For distinct heavier labels, I could estimate the same coefficient from two different sets of correlators before tying them together. The median differences are about $10^{-7}$ for labels 19–21, $5\times10^{-7}$ for 22–25 and $8\times10^{-6}$ for 26–30. Those measure internal agreement. The next check is how much the values move when I change the spectrum.
+The first extension gave 1,625 scalar couplings with one of the five lightest fields. For distinct heavier labels, I could estimate the same coefficient from two different sets of correlators before tying them together. The median differences are about 10⁻⁷ for labels 19–21, 5 × 10⁻⁷ for 22–25 and 8 × 10⁻⁶ for 26–30. Those measure internal agreement. The next check is how much the values move when I change the spectrum.
 
 ### 15:35:37 CET · User
 
@@ -3944,7 +3944,7 @@ I’ll make the $\Delta<2$ sector the main deliverable. The current count is 13 
 
 ### 15:43:50 CET · Assistant progress
 
-A scan using three light scalars and a fourth field of unknown dimension found eight minima between $\Delta=0.602$ and $2.16$. They match all eight relevant scalars above the first five, including the close pair at 1.17968 and 1.18818. The largest displacement was about $6\times10^{-7}$. The scan still uses the fitted internal spectrum, so this is a consistency check.
+A scan using three light scalars and a fourth field of unknown dimension found eight minima between $\Delta=0.602$ and 2.16. They match all eight relevant scalars above the first five, including the close pair at 1.17968 and 1.18818. The largest displacement was about 6 × 10⁻⁷. The scan still uses the fitted internal spectrum, so this is a consistency check.
 
 ### 15:46:26 CET · Assistant progress
 
@@ -3952,11 +3952,11 @@ I’m checking whether the 13-scalar count still holds if we drop every assumed 
 
 ### 15:50:21 CET · Assistant progress
 
-At higher derivative order, the scan recovers scalars 6 through 13 within $1.3\times10^{-7}$ in dimension. It also recovers the relative sizes and signs of their 15 couplings to the five lightest fields. I’m now removing each target from the supplied internal data to see how much of that agreement survives.
+At higher derivative order, the scan recovers scalars 6 through 13 within 1.3 × 10⁻⁷ in dimension. It also recovers the relative sizes and signs of their 15 couplings to the five lightest fields. I’m now removing each target from the supplied internal data to see how much of that agreement survives.
 
 ### 15:52:14 CET · Assistant progress
 
-The first 30-scalar calculation is complete. It gives 4,960 candidate coefficients. For the 455 involving only relevant scalars, the largest change from the earlier 18-scalar fit is $2.1\times10^{-7}$. The heavier coefficients need much more scrutiny. The scan clearly resolves states through scalar 21 and starts losing resolution above that.
+The first 30-scalar calculation is complete. It gives 4,960 candidate coefficients. For the 455 involving only relevant scalars, the largest change from the earlier 18-scalar fit is 2.1 × 10⁻⁷. The heavier coefficients need much more scrutiny. The scan clearly resolves states through scalar 21 and starts losing resolution above that.
 
 ### 15:56:58 CET · Assistant progress
 
@@ -3964,7 +3964,7 @@ I’m testing the five lightest scalars from the opposite direction, using field
 
 ### 16:00:09 CET · Assistant progress
 
-The first three deletion tests returned $0.06596985$, $0.11607516$, and $0.15694045$. All three are within $3.3\times10^{-7}$ of the original fit. I’ve also started a separate estimate of the 455 coefficients from disk two-point crossing, using only the annulus one-point data and the boundary dimensions as boundary inputs.
+The first three deletion tests returned 0.06596985, 0.11607516, and 0.15694045. All three are within 3.3 × 10⁻⁷ of the original fit. I’ve also started a separate estimate of the 455 coefficients from disk two-point crossing, using only the annulus one-point data and the boundary dimensions as boundary inputs.
 
 ### 16:00:45 CET · User
 
@@ -3972,27 +3972,27 @@ Are you using bulk mixed four-point correlators with external scalars?
 
 ### 16:03:33 CET · Assistant progress
 
-All five lightest scalars reappeared within $10^{-6}$ when removed one at a time. The close pair near 1.18 exposed a problem. The first scan missed scalar 9 and found a weak minimum between the two levels. Its grid spacing exceeded their separation, so I’m repeating that region on a finer grid.
+All five lightest scalars reappeared within 10⁻⁶ when removed one at a time. The close pair near 1.18 exposed a problem. The first scan missed scalar 9 and found a weak minimum between the two levels. Its grid spacing exceeded their separation, so I’m repeating that region on a finer grid.
 
 ### 16:05:46 CET · Assistant progress
 
-The finer scan found scalar 9 at $1.1796829544$, within $3\times10^{-9}$ of the reference. The earlier minimum is still there, but its residual is over 3,000 times larger. I’m also setting aside correlators with four distinct fields to test how well the repeated-field equations predict them.
+The finer scan found scalar 9 at 1.1796829544, within 3 × 10⁻⁹ of the reference. The earlier minimum is still there, but its residual is over 3,000 times larger. I’m also setting aside correlators with four distinct fields to test how well the repeated-field equations predict them.
 
 ### 16:08:18 CET · Assistant progress
 
-The finer scan also recovered scalar 10 within $1.7\times10^{-7}$. In the four-distinct test, the first reconstruction produced unstable odd-spin exchanges and failed badly. Solving for those exchanges together with their even-spin counterparts fixed most of the error. I’m comparing what remains with the error from cutting off the full fit at the same dimension.
+The finer scan also recovered scalar 10 within 1.7 × 10⁻⁷. In the four-distinct test, the first reconstruction produced unstable odd-spin exchanges and failed badly. Solving for those exchanges together with their even-spin counterparts fixed most of the error. I’m comparing what remains with the error from cutting off the full fit at the same dimension.
 
 ### 16:10:36 CET · Assistant progress
 
-The disk calculation using only boundary dimensions and annulus one-point data gets roughly 400 of 455 signs right, but its typical coefficient error is about $0.03$. That’s too large for a precision check. I’m now testing whether mixed sphere correlators can recover the absolute magnitudes and self-couplings of an omitted field, in addition to its dimension and relative couplings.
+The disk calculation using only boundary dimensions and annulus one-point data gets roughly 400 of 455 signs right, but its typical coefficient error is about 0.03. That’s too large for a precision check. I’m now testing whether mixed sphere correlators can recover the absolute magnitudes and self-couplings of an omitted field, in addition to its dimension and relative couplings.
 
 ### 16:14:04 CET · Assistant progress
 
-With dimensions fixed, I removed every supplied coefficient involving one scalar at a time. Mixed correlators with five other probes recovered all 13 self-couplings $C_{iii}$, with the largest difference $3.3\times10^{-7}$ after aligning field signs. The other fields’ couplings still come from the joint fit. I’m expanding this test to cover every triple.
+With dimensions fixed, I removed every supplied coefficient involving one scalar at a time. Mixed correlators with five other probes recovered all 13 self-couplings $C_{iii}$, with the largest difference 3.3 × 10⁻⁷ after aligning field signs. The other fields’ couplings still come from the joint fit. I’m expanding this test to cover every triple.
 
 ### 16:15:37 CET · Assistant progress
 
-Including boundary-changing disk data improves the boundary reconstruction considerably. It agrees with the sphere on 452 of 455 signs, with a median absolute difference of $1.1\times10^{-4}$. All three sign disagreements involve scalar 13. I’m adding the boundary estimates alongside the sphere values so those cases are easy to inspect.
+Including boundary-changing disk data improves the boundary reconstruction considerably. It agrees with the sphere on 452 of 455 signs, with a median absolute difference of 1.1 × 10⁻⁴. All three sign disagreements involve scalar 13. I’m adding the boundary estimates alongside the sphere values so those cases are easy to inspect.
 
 ### 16:18:33 CET · Assistant progress
 
@@ -4000,7 +4000,7 @@ The updated viewer (`generator/intrinsic/reports/relevant_scalars.html`) now com
 
 ### 16:20:46 CET · Assistant progress
 
-I saved a one-row-per-scalar summary (`generator/intrinsic/reports/scalar_overview.csv`) with the dimensions, self-couplings, sign conventions, deletion tests and disk predictions. Increasing the number of resolved exchanges from 77 to 100 and changing the derivative order moved every relevant scalar coefficient by less than $7.2\times10^{-8}$ relative to the reference fit.
+I saved a one-row-per-scalar summary (`generator/intrinsic/reports/scalar_overview.csv`) with the dimensions, self-couplings, sign conventions, deletion tests and disk predictions. Increasing the number of resolved exchanges from 77 to 100 and changing the derivative order moved every relevant scalar coefficient by less than 7.2 × 10⁻⁸ relative to the reference fit.
 
 ### 16:22:23 CET · Assistant progress
 
@@ -4008,7 +4008,7 @@ The positivity test is running across all 1,820 groups of relevant external fiel
 
 ### 16:27:45 CET · Assistant progress
 
-With all 77 resolved exchanges frozen, the first positive completion has a median relative error of $10^{-6}$ at the center, but $0.003$ at derivative order five. Some heavy-field correlators do much worse. I’m now keeping the 13 relevant scalars and the two spin-one pairs fixed while letting heavier couplings adjust.
+With all 77 resolved exchanges frozen, the first positive completion has a median relative error of 10⁻⁶ at the center, but 0.003 at derivative order five. Some heavy-field correlators do much worse. I’m now keeping the 13 relevant scalars and the two spin-one pairs fixed while letting heavier couplings adjust.
 
 ### 16:31:42 CET · Assistant progress
 
@@ -4016,15 +4016,15 @@ I’ve started extending the mixed four-point calculation to use all 13 relevant
 
 ### 16:32:59 CET · Assistant progress
 
-The 30-scalar comparison (`generator/intrinsic/reports/extended_comparison.csv`) is saved. For triples reaching scalars 14–21 and containing one of the first five, the two fits agree on all 620 signs. The largest absolute difference is $1.24\times10^{-5}$. Without a light probe, three signs change and the largest difference rises to 0.016.
+The 30-scalar comparison (`generator/intrinsic/reports/extended_comparison.csv`) is saved. For triples reaching scalars 14–21 and containing one of the first five, the two fits agree on all 620 signs. The largest absolute difference is 1.24 × 10⁻⁵. Without a light probe, three signs change and the largest difference rises to 0.016.
 
 ### 16:35:28 CET · Assistant progress
 
-Refitting the heavier couplings while holding all 455 relevant coefficients fixed cut the median error at the center to $4.3\times10^{-7}$. At fifth order the worst group still misses by about 15%. I’m checking how much of that error comes from treating individual exchanges above dimension two as settled.
+Refitting the heavier couplings while holding all 455 relevant coefficients fixed cut the median error at the center to 4.3 × 10⁻⁷. At fifth order the worst group still misses by about 15%. I’m checking how much of that error comes from treating individual exchanges above dimension two as settled.
 
 ### 16:37:45 CET · Assistant progress
 
-The first test with all 13 relevant fields as probes recovered the 91 couplings $C_{ij,14}$ within $1.5\times10^{-7}$ of the 18-field fit. Both calculations used the same dimensions. I’m also testing how many mixed coefficients the torus two-point equations can recover when I remove them from the input.
+The first test with all 13 relevant fields as probes recovered the 91 couplings $C_{ij,14}$ within 1.5 × 10⁻⁷ of the 18-field fit. Both calculations used the same dimensions. I’m also testing how many mixed coefficients the torus two-point equations can recover when I remove them from the input.
 
 ### 16:44:36 CET · Assistant progress
 
@@ -4040,7 +4040,7 @@ The five-boundary calculation found candidate sum rules for separate intervals a
 
 ### 16:56:51 CET · Assistant progress
 
-With eight fields retained as probes, both torus settings recovered all 455 signs even after I removed every transition that didn’t involve a probe. The median absolute errors were $3.1$ and $3.5\times10^{-6}$. The largest individual misses reached 0.039. I’m now testing whether the annuli can also constrain the central charge when I leave the bulk spectrum unspecified.
+With eight fields retained as probes, both torus settings recovered all 455 signs even after I removed every transition that didn’t involve a probe. The median absolute errors were 3.1 and 3.5 × 10⁻⁶. The largest individual misses reached 0.039. I’m now testing whether the annuli can also constrain the central charge when I leave the bulk spectrum unspecified.
 
 ### 17:01:46 CET · Assistant progress
 
@@ -4052,7 +4052,7 @@ Yes. The main fit uses mixed bulk four-point functions for all 5,985 choices of 
 
 ### 17:09:39 CET · Assistant progress
 
-The 77-exchange fit finished. With all 455 relevant OPEs fixed, adjusting heavier couplings reduced the combined error at the crossing point from $4.0\times10^{-4}$ to $5.3\times10^{-5}$. The withheld fifth derivatives still miss by 4.4% overall, and by 18% for four copies of the heaviest relevant scalar. I’ll check how much of that survives with 100 exchanges.
+The 77-exchange fit finished. With all 455 relevant OPEs fixed, adjusting heavier couplings reduced the combined error at the crossing point from 4.0 × 10⁻⁴ to 5.3 × 10⁻⁵. The withheld fifth derivatives still miss by 4.4% overall, and by 18% for four copies of the heaviest relevant scalar. I’ll check how much of that survives with 100 exchanges.
 
 ### 17:11:12 CET · Assistant progress
 
@@ -4060,7 +4060,7 @@ The new block calculation at the fitted central charge and dimensions is complet
 
 ### 17:14:19 CET · Assistant progress
 
-With 100 individual exchanges, the combined error fell to $1.45\times10^{-5}$ at the center and 2.9% at the withheld fifth derivatives. The worst fifth-order case is still $\langle\phi_{13}^4\rangle$, at 14.6%. The improvement with more states is encouraging, but the heavier external fields still expose a substantial truncation error.
+With 100 individual exchanges, the combined error fell to 1.45 × 10⁻⁵ at the center and 2.9% at the withheld fifth derivatives. The worst fifth-order case is still $\langle\phi_{13}^4\rangle$, at 14.6%. The improvement with more states is encouraging, but the heavier external fields still expose a substantial truncation error.
 
 ### 17:15:50 CET · Assistant progress
 
@@ -4068,15 +4068,15 @@ The annulus bounds (`generator/rejoin/reports/annular_charge.csv`) now work on b
 
 ### 17:18:25 CET · Assistant progress
 
-The fresh calculation matches the interpolated crossing objective to about one part in $10^8$. The derivative check (`generator/intrinsic/reports/direct23_summary.csv`) also shows where the fit struggles. At order 25, the median error is 0.46%, while $\langle\phi_1\phi_1\phi_1\phi_2\rangle$ misses by 21%. I’ve started a fit through order 27 to test whether that discrepancy moves to higher orders or persists.
+The fresh calculation matches the interpolated crossing objective to about one part in 10⁸. The derivative check (`generator/intrinsic/reports/direct23_summary.csv`) also shows where the fit struggles. At order 25, the median error is 0.46%, while $\langle\phi_1\phi_1\phi_1\phi_2\rangle$ misses by 21%. I’ve started a fit through order 27 to test whether that discrepancy moves to higher orders or persists.
 
 ### 17:20:31 CET · Assistant progress
 
-Using all 15 annuli together as a matrix improved the conditional lower bound to $c>1.1481028$, within $6.3\times10^{-7}$ of the bulk fit. I checked the inequalities over the full allowed spectra, including arbitrarily heavy states. The same 58 open levels are still assumed, so this is a consistency check on those levels and the bulk charge.
+Using all 15 annuli together as a matrix improved the conditional lower bound to $c>1.1481028$, within 6.3 × 10⁻⁷ of the bulk fit. I checked the inequalities over the full allowed spectra, including arbitrarily heavy states. The same 58 open levels are still assumed, so this is a consistency check on those levels and the bulk charge.
 
 ### 17:23:05 CET · Assistant progress
 
-I’m testing the heavy exchanges a second way. I separated the mixed correlators by spin and checked the calculation on a known two-boson example, where it reproduced the correlators to $1.1\times10^{-14}$ in absolute terms. Some of the 77-state fits show a problem in spin five that largely disappears with the 100-state fit. I’ll check whether the missing heavier states can account for it.
+I’m testing the heavy exchanges a second way. I separated the mixed correlators by spin and checked the calculation on a known two-boson example, where it reproduced the correlators to 1.1 × 10⁻¹⁴ in absolute terms. Some of the 77-state fits show a problem in spin five that largely disappears with the 100-state fit. I’ll check whether the missing heavier states can account for it.
 
 ### 17:27:11 CET · Assistant progress
 
@@ -4096,7 +4096,7 @@ I’ve started two new spectrum fits above $\Delta=6$. Both allow another spin-s
 
 ### 17:48:42 CET · Assistant progress
 
-The joint fit with 100 exchange slots has converged with $c=1.148103430047$. Compared with the earlier reference, the largest shift in a relevant dimension was $2.9\times10^{-9}$, and the largest shift among the 455 couplings was $4.7\times10^{-7}$. These are differences between fits. I’m checking how much they change when positivity is enforced more strongly.
+The joint fit with 100 exchange slots has converged with $c=1.148103430047$. Compared with the earlier reference, the largest shift in a relevant dimension was 2.9 × 10⁻⁹, and the largest shift among the 455 couplings was 4.7 × 10⁻⁷. These are differences between fits. I’m checking how much they change when positivity is enforced more strongly.
 
 ### 17:52:27 CET · User
 
@@ -4148,7 +4148,7 @@ We have estimates for **all 455 independent three-point coefficients** among the
 - [Complete OPE tensor, CSV](../../data/C148/relevant_opes.csv)
 - Dimensions and self-couplings, CSV (`generator/intrinsic/reports/scalar_overview.csv`)
 
-Across 13 related fits, the median variation of the OPE coefficients is $9.9\times10^{-8}$, with maximum variation $4.4\times10^{-6}$. These are measures of numerical stability. Shared systematic errors could be larger.
+Across 13 related fits, the median variation of the OPE coefficients is 9.9 × 10⁻⁸, with maximum variation 4.4 × 10⁻⁶. These are measures of numerical stability. Shared systematic errors could be larger.
 
 #### 2. Why I take this seriously
 
@@ -4160,9 +4160,9 @@ We have now performed several substantial consistency checks.
 |---|---|
 | Mixed sphere crossing | All 5,985 external multisets among 18 scalars |
 | Higher-order mixed crossing | All 1,820 multisets among the 13 relevant scalars |
-| Remove each scalar and rediscover its dimension | All 13 recovered within $9.5\times10^{-7}$ |
-| Remove individual fields' OPE data | 1,183 recoveries, maximum discrepancy $1.35\times10^{-7}$ |
-| Withhold 710 four-distinct correlators | Median relative crossing residual $2.7\times10^{-6}$ at the center |
+| Remove each scalar and rediscover its dimension | All 13 recovered within 9.5 × 10⁻⁷ |
+| Remove individual fields' OPE data | 1,183 recoveries, maximum discrepancy 1.35 × 10⁻⁷ |
+| Withhold 710 four-distinct correlators | Median relative crossing residual 2.7 × 10⁻⁶ at the center |
 | Torus two-point modular covariance | All 2,520 recovered signs correct |
 | Separate disk reconstruction | 452 of 455 signs correct |
 
@@ -4261,7 +4261,7 @@ It was subsequently allowed to vary in the intrinsic bulk bootstrap, using simul
 - Torus partition function modular invariance through derivative order 23.
 - Positivity of the higher exchange matrices and spectral multiplicities, with relaxed multiplicities for unresolved states.
 
-Here $X$ appeared exclusively as an **internal exchange**. Its dimension was free, together with $c$, the other dimensions and the OPEs. This gave $1.81967083035$.
+Here $X$ appeared exclusively as an **internal exchange**. Its dimension was free, together with $c$, the other dimensions and the OPEs. This gave 1.81967083035.
 
 #### 2. Self-coupling
 
@@ -4325,23 +4325,23 @@ I’ll resume from the saved fits, check what’s available for the exact $c=8/7
 
 ### 22:14:51 CET · Assistant progress
 
-I found exact $8/7$ character and boundary data, plus a separate calculation of the relevant scalar OPE magnitudes. That lets me test how well the method recovers both zeros and nonzero couplings. I’ve also resumed the higher-order mixed crossing work and the 30-scalar extension.
+I found exact 8/7 character and boundary data, plus a separate calculation of the relevant scalar OPE magnitudes. That lets me test how well the method recovers both zeros and nonzero couplings. I’ve also resumed the higher-order mixed crossing work and the 30-scalar extension.
 
 ### 22:17:59 CET · Assistant progress
 
-The first eight-boundary check estimates each of 56 three-boundary couplings in three ways. All 210 four-distinct boundary orderings favor a consistent set of relative signs. The magnitudes are less settled. For triples involving G, H or J, the median spread is about $4\times10^{-4}$, and the worst is 0.37. I’ll investigate those outliers as the dimensions move.
+The first eight-boundary check estimates each of 56 three-boundary couplings in three ways. All 210 four-distinct boundary orderings favor a consistent set of relative signs. The magnitudes are less settled. For triples involving G, H or J, the median spread is about 4 × 10⁻⁴, and the worst is 0.37. I’ll investigate those outliers as the dimensions move.
 
 ### 22:20:31 CET · Assistant progress
 
-The corrected order-27 sphere fit changes the 455 relevant couplings by at most $7.4\times10^{-8}$ from the reference. The next two unused derivative orders still have some large errors. I’m now testing whether disk equations can recover the couplings from dimensions and vacuum overlaps alone, starting with the $8/7$ control.
+The corrected order-27 sphere fit changes the 455 relevant couplings by at most 7.4 × 10⁻⁸ from the reference. The next two unused derivative orders still have some large errors. I’m now testing whether disk equations can recover the couplings from dimensions and vacuum overlaps alone, starting with the 8/7 control.
 
 ### 22:22:34 CET · Assistant progress
 
-On the $8/7$ benchmark, the disk calculation recovered all 83 nonzero relevant OPE magnitudes with a median error of about $7\times10^{-9}$ in one setting. The worst error among the 281 exact zeros was about $10^{-3}$. For the candidate, the repaired heavy table still fails mixed positivity tests, so I’m adding those tests directly to the fit.
+On the 8/7 benchmark, the disk calculation recovered all 83 nonzero relevant OPE magnitudes with a median error of about 7 × 10⁻⁹ in one setting. The worst error among the 281 exact zeros was about 10⁻³. For the candidate, the repaired heavy table still fails mixed positivity tests, so I’m adding those tests directly to the fit.
 
 ### 22:25:49 CET · Assistant progress
 
-Using eight candidate boundaries instead of five improved the median agreement between disk and sphere OPE magnitudes from $2.2\times10^{-4}$ to $4.3\times10^{-5}$ in matched settings. Among the first five scalars, the largest discrepancy was $4.1\times10^{-5}$. Some heavier triples still differ by more than 0.1.
+Using eight candidate boundaries instead of five improved the median agreement between disk and sphere OPE magnitudes from 2.2 × 10⁻⁴ to 4.3 × 10⁻⁵ in matched settings. Among the first five scalars, the largest discrepancy was 4.1 × 10⁻⁵. Some heavier triples still differ by more than 0.1.
 
 ### 22:29:51 CET · User
 
@@ -4353,7 +4353,7 @@ I’ll check the lowest boundary-preserving dimension on each brane and distingu
 
 ### 22:31:40 CET · Assistant progress
 
-The lowest dimensions in all 18 changing sectors involving G, H or J moved by less than $10^{-9}$ between two successive fits. Some excited levels moved by more than 0.1. The fits share their starting data, so I’ll check those levels against the annulus and fresh crossing equations before assigning precision.
+The lowest dimensions in all 18 changing sectors involving G, H or J moved by less than 10⁻⁹ between two successive fits. Some excited levels moved by more than 0.1. The fits share their starting data, so I’ll check those levels against the annulus and fresh crossing equations before assigning precision.
 
 ### 22:34:17 CET · Assistant progress
 
@@ -4373,35 +4373,35 @@ The exact $c=8/7$ benchmark also has five stable branes among its 18 standard Ca
 
 ### 22:42:52 CET · Assistant progress
 
-With all 25 bulk dimensions free, the joint fit returned $c=1.148103430116$. The first five bulk dimensions moved by at most $5.2\times10^{-9}$, and field 13 moved by about $2\times10^{-6}$. Field 25 hit its allowed displacement of 0.2. That makes this run useful for testing the light data, but it can’t establish the high spectrum.
+With all 25 bulk dimensions free, the joint fit returned $c=1.148103430116$. The first five bulk dimensions moved by at most 5.2 × 10⁻⁹, and field 13 moved by about 2 × 10⁻⁶. Field 25 hit its allowed displacement of 0.2. That makes this run useful for testing the light data, but it can’t establish the high spectrum.
 
 ### 22:46:25 CET · Assistant progress
 
-The annulus inversion suggests two changing levels missing from the earlier list, near $h=3.76$ in CH and $3.70$ in HJ. On the exact benchmark, the same inversion can resolve isolated levels near 4 quite well, but it sometimes merges crowded levels. I’ve added the proposed levels to the crossing fit so the other correlators can test them.
+The annulus inversion suggests two changing levels missing from the earlier list, near $h=3.76$ in CH and 3.70 in HJ. On the exact benchmark, the same inversion can resolve isolated levels near 4 quite well, but it sometimes merges crowded levels. I’ve added the proposed levels to the crossing fit so the other correlators can test them.
 
 ### 22:47:57 CET · Assistant progress
 
-The joint fit retained both proposed levels, at $h=3.7632$ in CH and $3.6930$ in HJ. I also found a caution in the exact benchmark. Solving each bulk four-point function separately can give poor OPE estimates even when crossing at the center looks excellent. I’m now requiring the same OPE coefficients to work across correlators.
+The joint fit retained both proposed levels, at $h=3.7632$ in CH and 3.6930 in HJ. I also found a caution in the exact benchmark. Solving each bulk four-point function separately can give poor OPE estimates even when crossing at the center looks excellent. I’m now requiring the same OPE coefficients to work across correlators.
 
 ### 22:50:46 CET · Assistant progress
 
-On the exact $8/7$ theory, the shared fit recovered all 22 nonzero scalar OPE magnitudes among the first seven fields to within $1.5\times10^{-11}$. I supplied the exact spectrum and fusion rules, which already fix many zeros. I supplied no OPE values. I’ll extend this check to all 12 relevant fields.
+On the exact 8/7 theory, the shared fit recovered all 22 nonzero scalar OPE magnitudes among the first seven fields to within 1.5 × 10⁻¹¹. I supplied the exact spectrum and fusion rules, which already fix many zeros. I supplied no OPE values. I’ll extend this check to all 12 relevant fields.
 
 ### 22:53:16 CET · Assistant progress
 
-A new check worked on all eight branes. I used each brane’s lightest nonidentity field as an external probe, removed one previously fitted coupling at a time, and predicted it from the other six and the changing-sector data. All 56 signs agreed. At derivative order 39, the median absolute difference was $4.9\times10^{-10}$, the largest $9.4\times10^{-7}$. The new equations share the earlier spectrum and other vertices, so this is a conditional prediction.
+A new check worked on all eight branes. I used each brane’s lightest nonidentity field as an external probe, removed one previously fitted coupling at a time, and predicted it from the other six and the changing-sector data. All 56 signs agreed. At derivative order 39, the median absolute difference was 4.9 × 10⁻¹⁰, the largest 9.4 × 10⁻⁷. The new equations share the earlier spectrum and other vertices, so this is a conditional prediction.
 
 ### 22:54:23 CET · Assistant progress
 
-The full 12-field benchmark recovered all 83 nonzero OPE magnitudes with a worst error of $4.2\times10^{-10}$. The fusion rules left 86 potentially nonzero triples. The fit drove the three additional ones below $4\times10^{-11}$. I’m repeating the benchmark without those fusion rules to see how much they helped.
+The full 12-field benchmark recovered all 83 nonzero OPE magnitudes with a worst error of 4.2 × 10⁻¹⁰. The fusion rules left 86 potentially nonzero triples. The fit drove the three additional ones below 4 × 10⁻¹¹. I’m repeating the benchmark without those fusion rules to see how much they helped.
 
 ### 22:57:00 CET · Assistant progress
 
-I’m now using disks with a bulk insertion and two changing fields to look for bulk dimensions independently of the sphere fit. I checked the faster block calculation against a higher-precision evaluation on four examples. They agreed through derivative order 23 to about $10^{-14}$, with accuracy falling off at higher orders.
+I’m now using disks with a bulk insertion and two changing fields to look for bulk dimensions independently of the sphere fit. I checked the faster block calculation against a higher-precision evaluation on four examples. They agreed through derivative order 23 to about 10⁻¹⁴, with accuracy falling off at higher orders.
 
 ### 22:58:54 CET · Assistant progress
 
-There’s a stronger check now. For nine new couplings involving two excited fields of weight below 1.6, I estimated the same number twice by switching which excited field was external. All nine signs agreed, and the largest difference was $7.4\times10^{-9}$. For example, the coupling between the first excited GH and GJ fields and the HJ ground field came out near $0.04359471$ both ways.
+There’s a stronger check now. For nine new couplings involving two excited fields of weight below 1.6, I estimated the same number twice by switching which excited field was external. All nine signs agreed, and the largest difference was 7.4 × 10⁻⁹. For example, the coupling between the first excited GH and GJ fields and the HJ ground field came out near 0.04359471 both ways.
 
 ### 23:00:36 CET · Assistant progress
 
@@ -4409,7 +4409,7 @@ I found a way to constrain a possible sixth stable brane analytically. Assuming 
 
 ### 23:02:47 CET · Assistant progress
 
-The eight-brane disk scan found 21 minima below $\Delta=3.85$, one near each of the first 21 fitted scalars. All 13 relevant dimensions reappeared within $2.6\times10^{-6}$, including the close pair near 1.18. The scan had no bulk dimensions as targets. Its boundary inputs had already been refined with the annulus, so I’ll repeat it with boundary-only inputs to separate those effects.
+The eight-brane disk scan found 21 minima below $\Delta=3.85$, one near each of the first 21 fitted scalars. All 13 relevant dimensions reappeared within 2.6 × 10⁻⁶, including the close pair near 1.18. The scan had no bulk dimensions as targets. Its boundary inputs had already been refined with the annulus, so I’ll repeat it with boundary-only inputs to separate those effects.
 
 ### 23:08:28 CET · Assistant progress
 
@@ -4417,15 +4417,15 @@ I’ve started testing whether a sixth stable brane could fit the same spectra. 
 
 ### 23:10:44 CET · Assistant progress
 
-The larger changing-field test now uses 70 excited external operators. Two separate crossing calculations agreed on the signs of all 213 shared couplings with both excited weights at most 3. The median absolute difference was $3.7\times10^{-8}$, with a worst case of $4.4\times10^{-4}$. Some heavier couplings disagree badly, so I’ll keep those separate in the tables.
+The larger changing-field test now uses 70 excited external operators. Two separate crossing calculations agreed on the signs of all 213 shared couplings with both excited weights at most 3. The median absolute difference was 3.7 × 10⁻⁸, with a worst case of 4.4 × 10⁻⁴. Some heavier couplings disagree badly, so I’ll keep those separate in the tables.
 
 ### 23:16:05 CET · Assistant progress
 
-I perturbed the boundary fit, including $c$, and refitted it using changing-field crossing alone. The eight-brane disk scan then recovered all 13 relevant bulk dimensions within $1.35\times10^{-6}$ of the sphere fit. It also produced a weak extra minimum near 1.526 that moved or disappeared as I changed the calculation. I’m treating it as unresolved. This tests local recovery from the same starting branch.
+I perturbed the boundary fit, including $c$, and refitted it using changing-field crossing alone. The eight-brane disk scan then recovered all 13 relevant bulk dimensions within 1.35 × 10⁻⁶ of the sphere fit. It also produced a weak extra minimum near 1.526 that moved or disappeared as I changed the calculation. I’m treating it as unresolved. This tests local recovery from the same starting branch.
 
 ### 23:25:58 CET · Assistant progress
 
-The new four-point calculation with two excited boundary fields gave 223 couplings that could each be extracted in more than one way. All 223 signs agreed in the first two settings. It also predicted A’s first self-coupling as $0.30659973$, close to $0.30659974$ from the earlier preserving-field fit. The higher couplings are more sensitive to which exchanged levels I keep.
+The new four-point calculation with two excited boundary fields gave 223 couplings that could each be extracted in more than one way. All 223 signs agreed in the first two settings. It also predicted A’s first self-coupling as 0.30659973, close to 0.30659974 from the earlier preserving-field fit. The higher couplings are more sensitive to which exchanged levels I keep.
 
 ### 23:29:59 CET · Assistant progress
 
@@ -4433,7 +4433,7 @@ I’ve removed the assumption that the 13 fitted bulk intervals are complete. Th
 
 ### 23:32:02 CET · Assistant progress
 
-The annulus with one boundary insertion gave a separate check on 127 diagonal couplings, including changing sectors. Without entering those couplings as inputs, it reproduced all 127 signs across 12 choices of temperature window and regularization. The median absolute difference ranged from $2.6\times10^{-6}$ to $2.3\times10^{-5}$. The two calculations share the spectrum and ground vertices, so this tests the additional sewing equations.
+The annulus with one boundary insertion gave a separate check on 127 diagonal couplings, including changing sectors. Without entering those couplings as inputs, it reproduced all 127 signs across 12 choices of temperature window and regularization. The median absolute difference ranged from 2.6 × 10⁻⁶ to 2.3 × 10⁻⁵. The two calculations share the spectrum and ground vertices, so this tests the additional sewing equations.
 
 ### 23:34:00 CET · Assistant progress
 
@@ -4453,7 +4453,7 @@ I’ll check the three unstable branes against the saved fit and compare both ra
 
 ### 23:43:44 CET · Assistant progress
 
-The five-stable-brane result now passes both verification methods using only lower bounds on the 15 open-sector gaps. It no longer needs individual excited levels or their multiplicities. It still assumes the fitted $c$, the five $g$’s, and a bulk scalar gap of at least $0.0658$. I’ll check how much of the boundary-changing input can also be removed.
+The five-stable-brane result now passes both verification methods using only lower bounds on the 15 open-sector gaps. It no longer needs individual excited levels or their multiplicities. It still assumes the fitted $c$, the five $g$’s, and a bulk scalar gap of at least 0.0658. I’ll check how much of the boundary-changing input can also be removed.
 
 ### 23:46:06 CET · Assistant progress
 
@@ -4469,7 +4469,7 @@ I’ll make G, H and J a priority. I’ll extract their boundary-preserving spec
 
 ### 23:49:41 CET · Assistant progress
 
-The changing-field disks give preliminary lightest self-couplings $C_{111}$ of $+0.07705$ on G, $-0.09764$ on H, and $-0.0032443$ on J, in the current field-sign convention. J’s small magnitude is especially worth testing. I’ll check whether its own crossing equations can distinguish that value from zero.
+The changing-field disks give preliminary lightest self-couplings $C_{111}$ of +0.07705 on G, -0.09764 on H, and -0.0032443 on J, in the current field-sign convention. J’s small magnitude is especially worth testing. I’ll check whether its own crossing equations can distinguish that value from zero.
 
 ### 23:53:07 CET · Assistant progress
 
@@ -4481,7 +4481,7 @@ The annulus also points to an A–J level near 5.78. Using the earlier closed-ch
 
 ### 23:58:20 CET · Assistant progress
 
-The annulus with one insertion reproduces all 27 signs it can test among the first three primaries on G, H and J, across 60 settings. For J it gives a median $C_{111}=-0.0032442515$, compared with $-0.0032442499$ from changing-field disks. The annulus didn’t use that coupling as input. The two calculations do share the lower spectrum and changing-field data.
+The annulus with one insertion reproduces all 27 signs it can test among the first three primaries on G, H and J, across 60 settings. For J it gives a median $C_{111}=-0.0032442515$, compared with -0.0032442499 from changing-field disks. The annulus didn’t use that coupling as input. The two calculations do share the lower spectrum and changing-field data.
 
 ## December 23, 2026
 
@@ -4503,23 +4503,23 @@ I’m checking G, H and J with a disk correlator that contains one bulk scalar a
 
 ### 00:14:33 CET · Assistant progress
 
-The disk test recovers J’s unusually small $C_{111}$. Across four settings it gives $-0.00320$ to $-0.00314$, compared with $-0.00324425$ from changing fields. It uses no boundary-preserving structure constants as inputs. It does use the fitted dimensions and bulk-to-boundary coefficients from the annulus.
+The disk test recovers J’s unusually small $C_{111}$. Across four settings it gives -0.00320 to -0.00314, compared with -0.00324425 from changing fields. It uses no boundary-preserving structure constants as inputs. It does use the fitted dimensions and bulk-to-boundary coefficients from the annulus.
 
 ### 00:15:53 CET · Assistant progress
 
-The exact $c=8/7$ benchmark shows how much the cutoff matters. With five external fields and a cutoff of $6.25$, deleting a known zero produced a spurious coupling as large as $3.87$. Including nine internal primaries reduced the largest false signal to $1.1\times10^{-5}$. I’ll show the cutoff dependence alongside the G, H and J estimates.
+The exact $c=8/7$ benchmark shows how much the cutoff matters. With five external fields and a cutoff of 6.25, deleting a known zero produced a spurious coupling as large as 3.87. Including nine internal primaries reduced the largest false signal to 1.1 × 10⁻⁵. I’ll show the cutoff dependence alongside the G, H and J estimates.
 
 ### 00:17:29 CET · Assistant progress
 
-Extending the fit to $h\simeq7.2$ moved the first four dimensions on each brane by less than $10^{-7}$ from the $6.25$ fit. Higher up, G has two nearly coincident levels near $6.52$ with almost proportional couplings. I’ll test whether the data really require two states there.
+Extending the fit to $h\simeq7.2$ moved the first four dimensions on each brane by less than 10⁻⁷ from the 6.25 fit. Higher up, G has two nearly coincident levels near 6.52 with almost proportional couplings. I’ll test whether the data really require two states there.
 
 ### 00:21:13 CET · Assistant progress
 
-Merging G’s two levels near $6.52$ raised the joint residual from 134 to 404. Keeping both levels but setting one state’s couplings to every ground changing pair exactly to zero gave 134 again. The annulus favors two states in this fit. Their parity is still open, so I’m testing mixed four-point functions that could see an odd state directly.
+Merging G’s two levels near 6.52 raised the joint residual from 134 to 404. Keeping both levels but setting one state’s couplings to every ground changing pair exactly to zero gave 134 again. The annulus favors two states in this fit. Their parity is still open, so I’m testing mixed four-point functions that could see an odd state directly.
 
 ### 00:25:22 CET · Assistant progress
 
-Using just the first five even primaries from an earlier fit, I scanned for the odd dimension without giving the search its location. The medians were G $6.52148$, H $7.14289$ and J $6.12446$. The annulus and changing-field fits give $6.52122$, $7.14800$ and $6.12452$. H has the largest spread. The same scan on the benchmark found $10.19998$ for the exact $10.2$.
+Using just the first five even primaries from an earlier fit, I scanned for the odd dimension without giving the search its location. The medians were G 6.52148, H 7.14289 and J 6.12446. The annulus and changing-field fits give 6.52122, 7.14800 and 6.12452. H has the largest spread. The same scan on the benchmark found 10.19998 for the exact 10.2.
 
 ### 00:27:02 CET · Assistant progress
 
@@ -4531,31 +4531,31 @@ I’ve saved the G, H and J report (`generator/rejoin/notes/unstable.md`) with t
 
 ### 00:30:39 CET · Assistant progress
 
-With the odd states separated, the estimates of $C_{111}$ and $C_{123}$ stay stable on all three branes. The fifth self-couplings now cluster near $-4.355$ on G, $1.292$ on H and $2.98$ on J. I’m checking those against equations that require every exchanged state to use the same couplings in every correlator.
+With the odd states separated, the estimates of $C_{111}$ and $C_{123}$ stay stable on all three branes. The fifth self-couplings now cluster near -4.355 on G, 1.292 on H and 2.98 on J. I’m checking those against equations that require every exchanged state to use the same couplings in every correlator.
 
 ### 00:34:23 CET · Assistant progress
 
-In a separate test I replaced the freely signed high contributions with explicit states whose couplings must factorize. With three external fields, the fits stayed near the earlier light data when I released the couplings. The weighted residuals on unused higher derivatives were about $0.2\%$ for each candidate and $0.016\%$ for the $8/7$ control. That gap still needs explaining.
+In a separate test I replaced the freely signed high contributions with explicit states whose couplings must factorize. With three external fields, the fits stayed near the earlier light data when I released the couplings. The weighted residuals on unused higher derivatives were about $0.2\%$ for each candidate and $0.016\%$ for the 8/7 control. That gap still needs explaining.
 
 ### 00:37:02 CET · Assistant progress
 
-I’ve now used an odd primary as an external field. Giving the calculation only $a_{12}$ to set the scale, it recovers J’s $a_{13}$ and $a_{23}$ near $0.6213$ and $-0.9626$. It also estimates the new coupling $C_{1oo}$ near $0.2185$. The annulus gives about $0.222$ when the fitted even diagonals are supplied. H’s higher couplings still disagree across methods.
+I’ve now used an odd primary as an external field. Giving the calculation only $a_{12}$ to set the scale, it recovers J’s $a_{13}$ and $a_{23}$ near 0.6213 and -0.9626. It also estimates the new coupling $C_{1oo}$ near 0.2185. The annulus gives about 0.222 when the fitted even diagonals are supplied. H’s higher couplings still disagree across methods.
 
 ### 00:39:34 CET · Assistant progress
 
-An independent calculation on the $8/7$ control exposed a problem with the two-odd couplings. It gives $C_{2oo}=-2.7563$, while the shorter crossing fit gave a positive value. I checked the negative sign against direct crossing as more states were included. I’ll treat the candidate’s $C_{ioo}$ as provisional and keep these separate from the better-tested $C_{ijo}$.
+An independent calculation on the 8/7 control exposed a problem with the two-odd couplings. It gives $C_{2oo}=-2.7563$, while the shorter crossing fit gave a positive value. I checked the negative sign against direct crossing as more states were included. I’ll treat the candidate’s $C_{ioo}$ as provisional and keep these separate from the better-tested $C_{ijo}$.
 
 ### 00:41:01 CET · Assistant progress
 
-The new scan puts G’s odd dimension at $6.521136$, very close to the even level at $6.521131$. Several fits agree to about five decimal places. I’ll test exact degeneracy and check how much the splitting changes when the next few states are included.
+The new scan puts G’s odd dimension at 6.521136, very close to the even level at 6.521131. Several fits agree to about five decimal places. I’ll test exact degeneracy and check how much the splitting changes when the next few states are included.
 
 ### 00:42:43 CET · Assistant progress
 
-G’s even–odd splitting fell from $4.9\times10^{-5}$ to $9.3\times10^{-7}$ when I included more states. Imposing exact equality then changed the residual from $125.689795$ to $125.689810$. A doublet at $h\simeq6.521133$ fits very well. The data still allow a small splitting.
+G’s even–odd splitting fell from 4.9 × 10⁻⁵ to 9.3 × 10⁻⁷ when I included more states. Imposing exact equality then changed the residual from 125.689795 to 125.689810. A doublet at $h\simeq6.521133$ fits very well. The data still allow a small splitting.
 
 ### 00:44:38 CET · Assistant progress
 
-I saved [167 boundary-changing levels](../../data/C148/changing_levels.csv) and [2,587 three-point estimates](../../data/C148/changing_vertices.csv). For weights through 3, 371 coefficients could be extracted in multiple ways. All signs agreed, and the median absolute difference was $1.9\times10^{-7}$. Above 4 there are sign failures and some very large discrepancies.
+I saved [167 boundary-changing levels](../../data/C148/changing_levels.csv) and [2,587 three-point estimates](../../data/C148/changing_vertices.csv). For weights through 3, 371 coefficients could be extracted in multiple ways. All signs agreed, and the median absolute difference was 1.9 × 10⁻⁷. Above 4 there are sign failures and some very large discrepancies.
 
 ### 00:49:23 CET · User
 
@@ -4571,11 +4571,11 @@ I’ll keep the weights separate. The useful test is whether the odd weight stil
 
 ### 00:56:05 CET · Assistant progress
 
-With the even partner’s position omitted from the scan, 80 fits put G’s odd state at a median $h=6.521134$, ranging from $6.521078$ to $6.521194$. The apparent splitting is much smaller than that spread. I’ll inject known splittings to check what the method can resolve.
+With the even partner’s position omitted from the scan, 80 fits put G’s odd state at a median $h=6.521134$, ranging from 6.521078 to 6.521194. The apparent splitting is much smaller than that spread. I’ll inject known splittings to check what the method can resolve.
 
 ### 00:58:07 CET · Assistant progress
 
-The method tracks an injected shift of $10^{-6}$ when I hold everything else fixed. The $c=8/7$ benchmark shows why that’s insufficient. Its known odd weight is $10.2$, and changing the treatment of higher states moves the estimate from $10.19993$ to $10.20023$. I’m now testing whether crossing alone forces an odd state into this region.
+The method tracks an injected shift of 10⁻⁶ when I hold everything else fixed. The $c=8/7$ benchmark shows why that’s insufficient. Its known odd weight is 10.2, and changing the treatment of higher states moves the estimate from 10.19993 to 10.20023. I’m now testing whether crossing alone forces an odd state into this region.
 
 ### 00:59:34 CET · Assistant progress
 
@@ -4595,7 +4595,7 @@ I’ll work on the bulk spectrum and OPEs in parallel with the brane checks. For
 
 ### 01:07:15 CET · Assistant progress
 
-I’ve separated the torus partition function by spin. On the exact $8/7$ benchmark, the reconstructed spin-seven sum agrees with the known value to about $10^{-10}$ at inverse temperature 2. A sum can be accurate even when its lowest level is poorly resolved, so I’m testing the gap extraction separately.
+I’ve separated the torus partition function by spin. On the exact 8/7 benchmark, the reconstructed spin-seven sum agrees with the known value to about 10⁻¹⁰ at inverse temperature 2. A sum can be accurate even when its lowest level is poorly resolved, so I’m testing the gap extraction separately.
 
 ### 01:09:00 CET · Assistant progress
 
@@ -4603,7 +4603,7 @@ The first spin-resolved four-point test recovered the direction of the spin-five
 
 ### 01:12:26 CET · Assistant progress
 
-The first spin-seven result is encouraging. The external-field search gives $\tau\approx0.0527$. The earlier five-scalar fit has a concentration near $0.053$, and the two estimates of the relative OPEs have an overlap above 0.99. They share lower-spectrum inputs. On the exact control, the same search missed the spin-five twist by about 0.02, so I’m keeping the precision provisional.
+The first spin-seven result is encouraging. The external-field search gives $\tau\approx0.0527$. The earlier five-scalar fit has a concentration near 0.053, and the two estimates of the relative OPEs have an overlap above 0.99. They share lower-spectrum inputs. On the exact control, the same search missed the spin-five twist by about 0.02, so I’m keeping the precision provisional.
 
 ### 01:15:55 CET · Assistant progress
 
@@ -4631,11 +4631,11 @@ I’m comparing fits from the same perturbed starting data with and without the 
 
 ### 01:30:22 CET · Assistant progress
 
-The first spin prediction using only scalar inputs passed the interval check. Assuming the 13 boundary-derived scalar bands, $c$ within $10^{-6}$ of 1.14810343, a scalar gap of 0.0658, parity and no chiral currents, modular invariance forces $0.08<\tau_1<0.29$ and $\tau_2<0.20$. Neither bound uses a fitted spinning level. I’ll try to narrow both intervals.
+The first spin prediction using only scalar inputs passed the interval check. Assuming the 13 boundary-derived scalar bands, $c$ within 10⁻⁶ of 1.14810343, a scalar gap of 0.0658, parity and no chiral currents, modular invariance forces $0.08<\tau_1<0.29$ and $\tau_2<0.20$. Neither bound uses a fitted spinning level. I’ll try to narrow both intervals.
 
 ### 01:31:32 CET · Assistant progress
 
-With 77 explicit exchanges, the perturbed sphere-only fit returned $c=1.148103425$. The joint fit returned $1.148103430$. The five external dimensions changed by at most $1.7\times10^{-8}$ between them. That’s evidence that sphere crossing fixes the light data locally. Both fits inherited the same choice of states, so this doesn’t establish uniqueness or precision to nine digits.
+With 77 explicit exchanges, the perturbed sphere-only fit returned $c=1.148103425$. The joint fit returned 1.148103430. The five external dimensions changed by at most 1.7 × 10⁻⁸ between them. That’s evidence that sphere crossing fixes the light data locally. Both fits inherited the same choice of states, so this doesn’t establish uniqueness or precision to nine digits.
 
 ### 01:33:39 CET · Assistant progress
 
@@ -4643,7 +4643,7 @@ The torus test catches a real discrepancy. If I freeze the sphere-only fit throu
 
 ### 01:36:02 CET · Assistant progress
 
-With 103 exchanges, removing the torus term shifts $c$ by $2\times10^{-10}$ and the 13 relevant scalar dimensions by at most $8\times10^{-9}$. The frozen sphere-only result still fails a torus sign test. I’m now testing whether requiring positive higher contributions improves that prediction. At spin 8, increasing the number of resolved states moved the tentative gap from about 0.045 to 0.030, so I’m testing both possibilities.
+With 103 exchanges, removing the torus term shifts $c$ by 2 × 10⁻¹⁰ and the 13 relevant scalar dimensions by at most 8 × 10⁻⁹. The frozen sphere-only result still fails a torus sign test. I’m now testing whether requiring positive higher contributions improves that prediction. At spin 8, increasing the number of resolved states moved the tentative gap from about 0.045 to 0.030, so I’m testing both possibilities.
 
 ### 01:38:14 CET · Assistant progress
 
@@ -4651,7 +4651,7 @@ I’ve removed the assumption that there are no chiral currents. With the same s
 
 ### 01:41:01 CET · Assistant progress
 
-Enforcing positivity in the sphere-only fit brings the first five dimensions within $10^{-10}$ of the joint fit. Its first and third torus derivatives still imply incompatible amounts of missing heavy spectrum. I’ve also checked the boundary calculation with the two nearby G weights started far apart. They return within roughly $2$ to $8\times10^{-6}$ of one another. That supports the close spacing, while the exact splitting remains unresolved.
+Enforcing positivity in the sphere-only fit brings the first five dimensions within 10⁻¹⁰ of the joint fit. Its first and third torus derivatives still imply incompatible amounts of missing heavy spectrum. I’ve also checked the boundary calculation with the two nearby G weights started far apart. They return within roughly 2 to 8 × 10⁻⁶ of one another. That supports the close spacing, while the exact splitting remains unresolved.
 
 ### 01:45:46 CET · Assistant progress
 
@@ -4659,7 +4659,7 @@ The scalar-only modular check now predicts three spin-1 pairs, two spin-2 pairs 
 
 ### 01:50:12 CET · Assistant progress
 
-The [verified modular predictions](../../data/C148/spin_prediction.csv) now reach spin 8 and put the fourteenth scalar between 2.33 and 2.40. On the exact $c=8/7$ benchmark, the same method gives $0.068<\tau_1<0.080$, containing $1/14$. It also allows the known spin-4 current. I’m now testing how much of the bulk OPE tensor can be recovered using boundary disks alone.
+The [verified modular predictions](../../data/C148/spin_prediction.csv) now reach spin 8 and put the fourteenth scalar between 2.33 and 2.40. On the exact $c=8/7$ benchmark, the same method gives $0.068<\tau_1<0.080$, containing 1/14. It also allows the known spin-4 current. I’m now testing how much of the bulk OPE tensor can be recovered using boundary disks alone.
 
 ### 01:51:03 CET · User
 
@@ -4671,7 +4671,7 @@ I’ll save the current results, mark which fits are still provisional, and summ
 
 ### 01:52:24 CET · Assistant progress
 
-The disk reconstruction recovered all 455 scalar OPE signs in the first eight-brane calculation, with a median absolute difference of $6.4\times10^{-5}$ from the sphere fit. Across six eight-brane settings, 454 or 455 signs agreed. The largest miss in the first calculation was $C_{13,13,13}$, about 1.55 from disks versus 1.46 from sphere crossing. All runs are stopped or complete.
+The disk reconstruction recovered all 455 scalar OPE signs in the first eight-brane calculation, with a median absolute difference of 6.4 × 10⁻⁵ from the sphere fit. Across six eight-brane settings, 454 or 455 signs agreed. The largest miss in the first calculation was $C_{13,13,13}$, about 1.55 from disks versus 1.46 from sphere crossing. All runs are stopped or complete.
 
 ### 01:56:04 CET · Assistant
 
@@ -4721,7 +4721,7 @@ Interactive scalar and OPE explorer (`generator/intrinsic/reports/relevant_scala
 
 I reconstructed the bulk scalar OPEs using boundary-changing correlators and disks with two bulk insertions, without supplying the sphere OPE coefficients.
 
-The first eight-brane reconstruction recovered **455 out of 455 signs**, with a median absolute discrepancy of $6.4\times10^{-5}$.
+The first eight-brane reconstruction recovered **455 out of 455 signs**, with a median absolute discrepancy of 6.4 × 10⁻⁵.
 
 Across six different settings, 454 or 455 signs agreed. The worst discrepancy in the first reconstruction was the least relevant scalar's self-coupling, approximately 1.55 from disks versus 1.46 from sphere crossing.
 
@@ -4752,7 +4752,7 @@ $$
 2.33<\Delta_{14}<2.40,
 $$
 
-in agreement with the numerical estimate $2.34582$.
+in agreement with the numerical estimate 2.34582.
 
 The twists fluctuate considerably with spin. We cannot yet determine their asymptotic behavior. The exploratory spin-8 through spin-10 fits remain particularly sensitive to the number of retained states.
 
