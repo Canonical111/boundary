@@ -5,3 +5,6 @@ __pycache__/
 /runs/
 /lattice-work/
 /lattice-demo/
+/v2/figures/*.pdf
+/v2/figures/diagrams.aux
+/v2/figures/diagrams.log

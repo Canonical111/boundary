@@ -1,0 +1,19 @@
+% Compile in this folder with pdflatex diagrams.tex.
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,fix-cm}
+\usetikzlibrary{arrows.meta,plotmarks}
+\definecolor{plotsea}{HTML}{006C73}
+\definecolor{rust}{HTML}{B7441B}
+\definecolor{ink}{HTML}{182B40}
+\definecolor{rulegray}{HTML}{C8D1D8}
+\tikzset{plot/.style={x=1pt,y=1pt,font=\fontsize{8.6}{9.5}\selectfont,
+ every node/.style={text=ink,inner sep=1.2pt},line cap=round,line join=round}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\PF}{\mathrm{PF}_5}
+\begin{document}
+\input{flows-v2}
+\input{gauging-v2}
+\input{graphs-v2}
+\end{document}

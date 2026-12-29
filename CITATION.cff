@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying manuscript when using these data or the numerical example."
+message: "Please cite the accompanying manuscript when using the numerical data, figures or code."
 type: dataset
-title: "Numerical companion to New irrational 2d CFTs from boundary bootstrap"
+title: "Numerical companion to 1d bootstrap is all you need"
 authors:
   - family-names: Mazáč
     given-names: Dalimil
@@ -16,6 +16,6 @@ preferred-citation:
       given-names: Dalimil
     - family-names: Zheng
       given-names: Zechuan
-  title: "New irrational 2d CFTs from boundary bootstrap"
+  title: "1d bootstrap is all you need"
   year: 2026
-  notes: "Manuscript in preparation."
+  notes: "Version 2, manuscript in preparation."

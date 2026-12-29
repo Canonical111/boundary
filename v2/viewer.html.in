@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Light spectra · 1d bootstrap is all you need</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f3;color:#192f40;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;--teal:#006c73;--rust:#ad4320;--blue:#485797;--rule:#d7e0e3;--grid:64px 125px minmax(100px,1fr) 50px}
+main{max-width:1140px;margin:auto;padding:40px 24px}header{display:flex;gap:25px;align-items:flex-end;justify-content:space-between;padding-bottom:18px}
+h1,h2,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.16}h1{font-size:clamp(35px,5vw,60px);margin:7px 0 14px}h2{font-size:32px;margin:8px 0}
+.kicker{letter-spacing:.12em;color:var(--teal);font-weight:700;font-size:12px;text-transform:uppercase}
+header p{max-width:66ch}section{background:white;box-shadow:0 0 0 1px var(--rule);border-radius:8px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 0 20px}.legend label{cursor:pointer;font-size:14px;padding:6px 11px;border-radius:6px;border:1px solid var(--rule);background:white}
+input{margin:0 6px 0 0;accent-color:currentColor;vertical-align:middle}
+.zero{color:var(--teal)}.plus{color:var(--rust)}.minus{color:var(--blue)}
+body:has(#scalar:not(:checked)) .rail .zero,body:has(#positive:not(:checked)) .rail .plus,body:has(#negative:not(:checked)) .rail .minus{display:none}
+.summary,summary{display:grid;grid-template-columns:var(--grid);align-items:center;padding:0 20px;cursor:pointer;list-style:none;min-height:39px;font-size:14px}
+summary::-webkit-details-marker{display:none}
+.summary{cursor:default;font-size:12px;color:#526878;padding-top:10px;padding-bottom:10px;position:sticky;top:0;background:#edf3f4;z-index:5;border-radius:8px 8px 0 0}
+summary:hover,summary:focus-visible,details[open]>summary{background:#e3f2f0}
+.rail{position:relative;height:37px;display:block;background:linear-gradient(90deg,#ccd8dc 1px,transparent 1px) 0 0/25% 100%;border-right:1px solid var(--rule)}
+.rail i{position:absolute;height:9px;top:14px;background:currentColor;width:3px;transform:translateX(-50%);border-radius:1px}
+.rail .plus{top:4px}.rail .minus{top:24px}.axis{position:relative;display:flex;justify-content:space-between}
+.axis span{width:0;display:flex;justify-content:center}.n{text-align:right}.id{font-weight:700}
+.id:before{content:'+';display:inline-block;width:16px;color:var(--teal)}details[open] .id:before{content:'−'}
+details{border-top:1px solid #edf1f1}details.new{border-top:1px solid #b6c9ce}
+.inside{display:grid;grid-template-columns:1fr 1.4fr;gap:35px;padding:24px 36px 35px;background:#fbfdfd;align-items:start}
+.inside p{margin:0 0 14px}table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}
+th,td{padding:4px 10px;border-bottom:1px solid #e2e7e9}td:first-child{color:#637687}
+.subtle,footer{font-size:13px;color:#526878}footer{padding:20px 0;max-width:92ch}
+@media(max-width:720px){body{--grid:50px 86px minmax(90px,1fr) 26px}main{padding:22px 10px}header{display:block}.inside{grid-template-columns:1fr;padding:16px 10px;gap:10px}table{font-size:12px}td,th{padding:4px 3px}.legend{gap:6px}.legend label{font-size:12px;padding:6px}.summary,summary{padding-left:7px;padding-right:7px;font-size:12px}.id:before{width:12px}.charge{font-size:11px}.rail i{width:2px}}
+</style>
+<main>
+<header><div><div class="kicker">1d bootstrap is all you need &nbsp; / &nbsp; Version 2</div>
+<h1>Light spectra</h1><p>321 nonidentity primaries below Δ = 2 in 17 candidate CFTs. Expand any row to inspect dimensions and signed spins. Stronger dividers separate the ten proposed central charges.</p></div></header>
+<div class="legend" role="group" aria-label="Show spin tracks">
+<label class="plus"><input type="checkbox" checked id="positive">Upper · J = +1</label>
+<label class="zero"><input type="checkbox" checked id="scalar">Middle · J = 0</label>
+<label class="minus"><input type="checkbox" checked id="negative">Lower · J = −1</label>
+</div>
+<section aria-label="Spectra by theory">
+<div class="summary"><b>CFT</b><b>Fitted c</b><div class="axis"><span>0</span><span>0.5</span><span>Δ=1</span><span>1.5</span><span>2</span></div><b class="n">n</b></div>
+<!--SPECTRA-->
+</section>
+<footer>Each mark is placed at the central value of a fitted dimension. Marks can overlap. The spin controls change only the plot. The count n and tables always include both signs of spin and count multiplicities. For T6 and T9 an interval straddles Δ = 2. The assumed intervals and complete numerical precision are in the accompanying tables.</footer>
+</main>
+</html>

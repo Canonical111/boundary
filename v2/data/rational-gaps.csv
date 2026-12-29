@@ -1,0 +1,8 @@
+label,theory,c_exact,gap_exact,zoo_id,parameter,variant,spectrum
+PF5/C,PF5/C,8/7,1/14,pf5-c,,,data/spectra/pf5-c.json
+PF5,PF5,8/7,4/35,zk-parafermions,5,,data/spectra/zk-parafermions/5.json
+SM(5),SM(5),81/70,3/35,n1-minimal-aa-odd,5,,data/spectra/n1-minimal-aa-odd/5.json
+Ising x TIM and W3/C,Ising x TIM,6/5,3/40,ising-x-minimal-a,4,,data/spectra/ising-x-minimal-a/4.json
+Ising x TIM and W3/C,"W3(5,6)/C",6/5,3/40,w3-5-6-c,,,data/spectra/w3-5-6-c.json
+"W3(5,6)","W3(5,6)",6/5,4/45,w3-minimal-models,5,,data/spectra/w3-minimal-models/5.json
+SU(3)2 / U(1)^2,(Ising x TIM)/Z2,6/5,1/5,ising-x-minimal-z2,4,,data/spectra/ising-x-minimal-z2/4.json

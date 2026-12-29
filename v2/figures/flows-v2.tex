@@ -1,0 +1,40 @@
+\begin{tikzpicture}[plot,rg/.style={ink,line width=1.1pt,-{Stealth[length=6pt,width=5pt]}},
+gauging/.style={plotsea,line width=.95pt,dash pattern=on 3pt off 2pt},
+directed/.style={-{Stealth[length=5pt,width=4.5pt]}}]
+\node at (0,110) {(a)};
+\node at (246,110) {(b)};
+\coordinate (L) at (33,89);
+\coordinate (R) at (174,89);
+\coordinate (I) at (103.5,23);
+\draw[gauging,{Stealth[length=5pt]}-{Stealth[length=5pt]},shorten >=5pt,shorten <=5pt] (L)--(R);
+\node[text=plotsea,above=2pt] at (103.5,89) {$\mathbb{Z}_2$ gauging};
+\draw[rg,shorten >=6pt,shorten <=5pt] (L)--(I) node[midway,below left=2pt] {RG};
+\draw[rg,shorten >=6pt,shorten <=5pt] (R)--(I) node[midway,below right=2pt] {RG};
+\draw[gauging,directed,shorten <=5pt,shorten >=5pt] (I) .. controls +(49,19) and +(49,-25) .. (I);
+\node[anchor=west,text=plotsea] at (144,20) {$\mathbb{Z}_2$ gauging};
+\fill[ink] (L) circle (3.3pt) (R) circle (3.3pt);
+\fill[plotsea] (I) circle (3.5pt);
+\node[above=5pt] at (L) {\large$\PF$};
+\node[above=5pt] at (R) {\large$\PF/C$};
+\node at (103.5,76) {$c=8/7$};
+\node[below=4pt,align=center] at (I) {\large$\T_1$\\[1pt]$c\simeq 1.1175253$};
+\begin{scope}[shift={(282,6)}]
+\foreach \y/\tick in {0/0.07,20/0.08,40/0.09,60/0.10,80/0.11,100/0.12}{
+ \draw[rulegray,line width=.35pt](0,\y)--(197,\y);
+ \node[anchor=east] at (-2,\y) {$\tick$};}
+\foreach \x/\tick in {0/3,34.2/7,68.4/11,102.6/15,136.8/19,171/23,196.65/26}{
+ \draw[ink](\x,0)--++(0,-2.5);
+ \node[anchor=north] at (\x,-3) {$\tick$};}
+\draw[ink,line width=.5pt] (0,102)--(0,0)--(198,0);
+\node[rotate=90] at (-30,50) {Effective $\Delta$};
+\node at (99,-18) {$\log_2 L$};
+\draw[ink,dash pattern=on 3pt off 2.4pt,line width=.65pt](0,38.9413)--(197,38.9413);
+\draw[plotsea,line width=1.05pt] plot[mark=*,mark size=1.35pt,mark options={line width=.28pt,draw=white}] coordinates {(0.0000,95.1344) (8.5500,88.0110) (17.1000,77.3681) (25.6500,73.0507) (34.2000,69.9023) (42.7500,67.4057) (51.3000,63.2229) (59.8500,58.6991) (68.4000,54.4464) (76.9500,50.7231) (85.5000,47.7752) (94.0500,45.5204) (102.6000,43.7626) (111.1500,42.4534) (119.7000,41.5785) (128.2500,40.8999) (136.8000,40.4023) (145.3500,40.1325) (153.9000,39.9349) (162.4500,39.7076) (171.0000,39.4309) (179.5500,39.2884) (188.1000,39.3040) (196.6500,39.2916)};
+\draw[rust,line width=1.05pt] plot[mark=square*,mark size=1.35pt,mark options={line width=.28pt,draw=white}] coordinates {(0.0000,14.6594) (8.5500,11.4148) (17.1000,13.3703) (25.6500,15.3406) (34.2000,17.6910) (42.7500,20.3394) (51.3000,23.1161) (59.8500,25.5302) (68.4000,27.8348) (76.9500,29.8732) (85.5000,31.6997) (94.0500,33.2795) (102.6000,34.5823) (111.1500,35.6420) (119.7000,36.4802) (128.2500,37.0608) (136.8000,37.5046) (145.3500,37.8369) (153.9000,38.1192) (162.4500,38.3429) (171.0000,38.4948) (179.5500,38.6002) (188.1000,38.6838) (196.6500,38.7178)};
+\node[anchor=west,text=plotsea] at (45,83) {Periodic, odd};
+\node[anchor=west,text=rust] at (42,9) {Twisted, even};
+\node[anchor=east] at (197,67) {$\Delta_{\rm gap}(\T_1)$};
+\draw[ink,thin,directed] (175,61)--(159,42);
+\end{scope}
+\path ([xshift=-1pt,yshift=-1pt]current bounding box.south west) rectangle ([xshift=1pt,yshift=1pt]current bounding box.north east);
+\end{tikzpicture}%

@@ -1,0 +1,14 @@
+% Full-group orbifolds are directed. The cyclic edges show both dual gaugings.
+\begin{tikzpicture}[plot]
+  \foreach \k/\x in {10/0,13/71,12/142,11/213}
+    \node[font=\normalsize] (t\k) at (\x,0) {$\T_{\k}$};
+  \tikzset{cyclic/.style={{Stealth[length=3.7pt]}-{Stealth[length=3.7pt]},plotsea,line width=.78pt},
+           full/.style={-{Stealth[length=4pt]},rust,line width=.8pt}}
+  \draw[cyclic] (t10) -- node[above] {$\Z_2$} (t13);
+  \draw[cyclic] (t13) -- node[above] {$\Z_3$} (t12);
+  \draw[cyclic] (t12) -- node[above] {$\Z_2$} (t11);
+  \draw[full] (t13.north) .. controls +(21,23) and +(-21,23) ..
+    node[above] {$S_3$} (t11.north);
+  \draw[full] (t12.south) .. controls +(-21,-20) and +(21,-20) ..
+    node[below] {$S_3$} (t10.south);
+\end{tikzpicture}
