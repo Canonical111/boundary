@@ -2,9 +2,9 @@
 
 **Dalimil Mazáč and Zechuan Zheng** · Numerical companion to the second version of the Letter
 
-## [Open the interactive data explorer ↗](https://canonical111.github.io/boundary/)
+## [Interactive Figure 1 ↗](https://canonical111.github.io/boundary/figure1/) · [Data explorer ↗](https://canonical111.github.io/boundary/)
 
-Browse all 17 theories and 384 candidate boundary conditions in your browser. No download required.
+Select a point in Figure 1 to inspect a theory or compare two spectra side by side. The figure includes 17 numerical candidates and 7 known rational theories. The data explorer also covers 384 candidate boundary conditions.
 
 [Table guide](data/README.md) · [Figures and checks](v2/) · [Offline spectrum viewer](v2/spectra.html) · [Search code](examples/search/README.md) · [Checks](#reproduce-the-results) · [Citation](#citation)
 
@@ -12,7 +12,7 @@ Can crossing symmetry on a line predict a two-dimensional conformal field theory
 
 The paper reports **17 candidate compact unitary 2d CFTs at 10 proposed central charges**. The [theory index](data/theories.csv) connects all 17 to their original calculation IDs. The [boundary index](data/boundaries.csv) covers **384 candidate elementary boundaries** in T1–T5. The evidence is numerical. Existence, symmetry assignments and orbifold relations remain open.
 
-![Scalar gap versus central charge for all 17 candidates and known rational theories, with a detail near c = 1.2.](v2/figures/gaps.png)
+[![Scalar gap versus central charge for all 17 candidates and known rational theories, with a detail near c = 1.2.](v2/figures/gaps.png)](https://canonical111.github.io/boundary/figure1/)
 
 ## The seventeen spectra
 
