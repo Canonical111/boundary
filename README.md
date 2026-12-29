@@ -2,7 +2,7 @@
 
 **Dalimil Mazáč and Zechuan Zheng** · Numerical companion to the second version of the Letter
 
-[Data explorer](explorer.html) · [Table guide](data/README.md) · [Figures and checks](v2/) · [Spectrum viewer](v2/spectra.html) · [Search code](examples/search/README.md) · [Checks](#reproduce-the-results) · [Citation](#citation)
+[Data explorer](explorer.html) · [GitHub Pages](https://canonical111.github.io/boundary/) · [Table guide](data/README.md) · [Figures and checks](v2/) · [Spectrum viewer](v2/spectra.html) · [Search code](examples/search/README.md) · [Checks](#reproduce-the-results) · [Citation](#citation)
 
 Can crossing symmetry on a line predict a two-dimensional conformal field theory? We search for boundary operator algebras, reconstruct the bulk using disk and annulus equations, and compare predictions with torus, sphere and lattice data.
 
@@ -56,7 +56,11 @@ In T1, the first triple `A01+`, `A01-`, `A01_0` corresponds to $A_1^+$, $A_1^-$,
 
 ## Explore the results
 
-Download [explorer.html](explorer.html) using GitHub’s **Download raw file** button and open it in a browser. It works offline. Browse all 17 theories. For T1–T5, choose a boundary by current or original label, follow the proposed symmetry action or select **Explore strips** to compare its [annuli](data/annuli.csv). The CSV button exports the filtered rows at stored precision.
+**[Open the explorer in your browser](https://canonical111.github.io/boundary/)** · [Offline version](explorer.html)
+
+The browser version requires GitHub Pages to be enabled on the `gh-pages` branch at `/(root)`. If the site is unavailable or you prefer to work offline, save [explorer.html](explorer.html) with GitHub’s **Download raw file** button and open it locally.
+
+Browse all 17 theories. For T1–T5, choose a boundary by current or original label, follow the proposed symmetry action or select **Explore strips** to compare its [annuli](data/annuli.csv). The CSV button exports the filtered rows at stored precision.
 
 Try the [proposed gauging](data/T/README.md) from T5 to T4. In the [scalar OPE table](data/scalar_OPE.csv), compare `T5` at ranks (1, 1, 1) with `T4` at (2, 2, 2). Both values are close to 1.55804. A lighter twist field enters after gauging, so the same invariant field changes rank.
 
