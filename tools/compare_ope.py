@@ -44,7 +44,7 @@ def compare(name, records, reference, discrepancy, count):
 
 def variants(records):
     """Compare the stored columns as supplied, with no rephasing or outlier removal."""
-    print("\nC148 raw disk variants versus sphere")
+    print("\nT2 (C148) raw disk variants versus sphere")
     print("variant     opposite signs   median |ΔC|   max |ΔC|   ranks at maximum")
     for column in [f"option{i}" for i in range(8)]:
         entries = [(float(r[column]), float(r["sphere"]), tuple(int(r[k]) for k in "ijk"))
@@ -63,10 +63,10 @@ def main():
     arc = rows("C148/arc455.csv")
     if any(r["disk"] != r["option0"] for r in arc):
         raise ValueError("The reference disk fit differs from option0")
-    compare("C148", arc, "sphere", "absolute_error", 455)
+    compare("T2 (C148)", arc, "sphere", "absolute_error", 455)
     variants(arc)
     joint = rows("T/working_cubics.csv")
-    for side, key, n in [("parent", "T", 455), ("orb", "T_gauged", 680)]:
+    for side, key, n in [("orb", "T4 (T_gauged)", 680), ("parent", "T5 (T)", 455)]:
         compare(key, [r for r in joint if r["side"] == side], "C", "abs_disk_difference", n)
 
 

@@ -1,6 +1,6 @@
 # Lattice tensor-network calculations
 
-These scripts replay the tensor network renormalization (TNR) trajectories used for the scalar comparison, the fan's order–disorder crossover, and the graph-6 sector test. They start with saved microscopic bond weights and tangent directions. The original graph searches and strip optimization precede these replay inputs.
+These scripts replay the tensor network renormalization (TNR) trajectories used for the T1–T5 scalar comparison, the fan's order–disorder crossover, and the graph-6 sector test. They start with saved microscopic bond weights and tangent directions. The original graph searches and strip optimization precede these replay inputs.
 
 Use Python 3.11 or later with NumPy and SciPy. Run the following commands from the repository root. Full trajectories and passive measurements can take significant time, memory and disk space. Changes in linear algebra near adaptive rank or convergence thresholds can change late trajectories. The early-step checks use an absolute tolerance of $2\times10^{-6}$.
 
@@ -17,7 +17,7 @@ The two `check` commands compare eigenvalues and transfer operators with explici
 
 ## Microscopic inputs and tuning
 
-The same real symmetric weight $W$ is used for horizontal and vertical nearest neighbors on the square lattice. Normalize $W_{00}=1$. An absent edge has zero weight. For the fan, label the hub 0 and the path 3–1–2–4. The sixth site attaches to 3, 1 or 0 for C148, X or T respectively. The reflection of the fan and the last graph exchanges 1 with 2 and 3 with 4. See [the common-label weight matrices](../../data/lattice/seeds.csv).
+The same real symmetric weight $W$ is used for horizontal and vertical nearest neighbors on the square lattice. Normalize $W_{00}=1$. An absent edge has zero weight. For the fan, label the hub 0 and the path 3–1–2–4. The sixth site attaches to 3, 1 or 0 for T2 (C148), T3 (X) or T5 (T), respectively. The reflection of the fan and the last graph exchanges 1 with 2 and 3 with 4. See [the common-label weight matrices](../../data/lattice/seeds.csv).
 
 The five-state engine represents weight orbits of spin reversal in the Fateev–Zamolodchikov labeling. The six-state engine stores the five diagonal ratios followed by the fifteen off-diagonal ratios in lexicographic order. The graph-2 runs vary the eight reflection-even weight orbits and factor the bond matrix in parity sectors. The `near28` crossover starts with all bonds present.
 
@@ -27,17 +27,17 @@ The [frozen inputs](inputs.json) retain the original bond ratios, starting tange
 
 | Candidate | Trajectory | Main readout |
 |---|---|---|
-| C117 | `proj40`, `proj48` | Average of two delayed intercepts. Fit gaps independently over half-steps 12–32 with powers 0.41, 0.82 and an alternating correction. The central value is the median across four cylinder estimators on the two runs. |
-| C117 crossover | `near28` | Compare the lowest periodic odd and projected twisted levels at even half-steps 4–50. |
-| C148 | `h9`, `b9` | Average the late tilted medians at bond caps 24 and 28. The bootstrap charge selected the branch before the scalar comparison. |
-| X | `xhard28`, `h6` | Use step 20 and rank 156 of `xhard28` for dimensions. Use late `h6` responses for the held-out fusion test. |
-| T and T gauged | `g2l24`, `g2l28` | Joint torus measurement in four sectors. Use periodic even plus periodic odd for T and periodic even plus projected twist for T gauged. Form medians at the four late steps of each trajectory. |
+| T1 (C117) | `proj40`, `proj48` | Average of two delayed intercepts. Fit gaps independently over half-steps 12–32 with powers 0.41, 0.82 and an alternating correction. The central value is the median across four cylinder estimators on the two runs. |
+| T1 crossover | `near28` | Compare the lowest periodic odd and projected twisted levels at even half-steps 4–50. |
+| T2 (C148) | `h9`, `b9` | Average the late tilted medians at bond caps 24 and 28. The bootstrap charge selected the branch before the scalar comparison. |
+| T3 (X) | `xhard28`, `h6` | Use step 20 and rank 156 of `xhard28` for dimensions. Use late `h6` responses for the held-out fusion test. |
+| T4 and T5 | `g2l24`, `g2l28` | Joint torus measurement in four sectors. Use periodic even plus periodic odd for T5 (`T`) and periodic even plus projected twist for T4 (`T_gauged`). Form medians at the four late steps of each trajectory. |
 
 The phase of a tilted transfer eigenvalue gives spin modulo five. The central charge comes from finite-size differences of vacuum log eigenvalue densities. The three-shape estimator compares squared circumferences 4, 8 and 10 on the same tensor and cancels the leading fourfold anisotropy term. The response analyses compare finite-cylinder matrix elements in frames normalized by vacuum-state transitions.
 
 ## Reproduce the scalar comparison
 
-The commands below write scalar tables under `lattice-work/results/`. Compare them rank by rank to [the archived lattice comparison](../../data/lattice_comparison.csv).
+The commands below write scalar tables under `lattice-work/results/`. The commands retain the original run keys. Use `companion_key` and rank `i` in [the lattice comparison](../../data/lattice_comparison.csv) to match their outputs to the manuscript numbers.
 
 ### Five-state fan
 

@@ -36,7 +36,7 @@ def modular_checks():
     mismatch = max(abs(1 - reduced_partition(c, levels, -1 / tau) /
                        reduced_partition(c, levels, tau)) for tau in moduli)
     require(8e-12 < mismatch < 8.05e-12, "C117 frozen modular residual")
-    print(f"C117 frozen torus, maximum relative S mismatch: {mismatch:.4g}")
+    print(f"T1 (C117) frozen torus, maximum relative S mismatch: {mismatch:.4g}")
 
     forecast = read_json("C148/torus_forecast.json")
     c = float(forecast["c"])
@@ -51,7 +51,7 @@ def modular_checks():
                           for spectrum in (levels, control))
     require(-2.2e-11 < original < -2e-11 and .00211 < replaced < .00212,
             "C148 spin replacement")
-    print(f"C148 frozen torus, original and spin-replaced S differences: "
+    print(f"T2 (C148) frozen torus, original and spin-replaced S differences: "
           f"{original:.4g}, {replaced:.6g}")
 
 
@@ -63,7 +63,7 @@ def c117_checks():
         difference = max(abs(float(r["ordinary_odd"]) - float(r["invariant_twist"]))
                          for r in comparisons)
         require(math.isclose(difference, expected, rel_tol=1e-5), "C117 order and disorder")
-        print(f"C117 order and disorder, {probes} probes: {difference:.5g}")
+        print(f"T1 (C117) order and disorder, {probes} probes: {difference:.5g}")
 
     signs = [r for r in rows("lattice/C117/relative_signs") if r["tag"] == "final"]
     require(sum(len(r["TNR_signs"]) for r in signs) == 42 and
@@ -74,7 +74,7 @@ def c117_checks():
               abs(float(a["D"]) - float(b["D"])) < .1]
     require(len(nearby) == 20 and all(a["charge"] != b["charge"] for a, b in nearby),
             "C117 same-spin spacing")
-    print("C117 lattice signs: 42 of 42. Nearby same-spin pairs in different sectors: 20 of 20.")
+    print("T1 (C117) lattice signs: 42 of 42. Nearby same-spin pairs in different sectors: 20 of 20.")
 
     scalars = rows("C117/neutral_before_duality")
     duality_signs = dict(zip(("2", "3", "6", "7", "9", "10"), (1, -1) * 3))
@@ -85,13 +85,13 @@ def c117_checks():
     require(len(allowed) == len(forbidden) == 28 and
             max(forbidden) < 7.9e-9 and round(min(allowed), 4) == .0126,
             "C117 duality signs")
-    print(f"C117 pre-duality fit, largest forbidden and smallest allowed: "
+    print(f"T1 (C117) pre-duality fit, largest forbidden and smallest allowed: "
           f"{max(forbidden):.5g}, {min(allowed):.5g}")
 
     overlaps = {r["boundary"]: float(r["g"]) for r in rows("C117/g_factors_ordinary")}
     ratios = [overlaps[a] / overlaps[b] for a, b in ("AB", "DC")]
     require([round(r, 8) for r in ratios] == [1.41421353, 1.41421360], "C117 free ratios")
-    print(f"C117 pre-duality boundary overlap ratios: {ratios[0]:.8f}, {ratios[1]:.8f}")
+    print(f"T1 (C117) pre-duality ratios for A01 and A02: {ratios[0]:.8f}, {ratios[1]:.8f}")
 
     hypothesis = read_json("C117/spectral_hypothesis.json")
     bands = rows("C117/bt105")
@@ -105,7 +105,7 @@ def c117_checks():
     twists = [f"{float(min(a for a, _ in by_spin[j])):.6f}" for j in range(1, 10)]
     require(twists == "0.268210 0.045235 0.023218 0.099542 0.036062 0.045553 0.077736 "
                      "0.019470 0.035541".split(), "C117 reported lowest twists")
-    print("C117 conditional twist table, spins 1–9: " + ", ".join(twists))
+    print("T1 (C117) conditional twist table, spins 1–9: " + ", ".join(twists))
 
 
 def symmetry_checks():
@@ -114,14 +114,14 @@ def symmetry_checks():
             "C148 disk and sphere signs")
     typical = median(abs(float(r["disk"]) - float(r["sphere"])) for r in disk)
     require(math.isclose(typical, 6.37e-5, rel_tol=.01), "C148 disk and sphere median")
-    print(f"C148 disk and sphere: 455 agreeing signs, median absolute difference {typical:.4g}")
+    print(f"T2 (C148) disk and sphere: 455 agreeing signs, median absolute difference {typical:.4g}")
 
     tensor = rows("X/unrestricted_scalar_ope")
     forbidden, allowed = ([abs(float(r["value"])) for r in tensor if r["allowed"] == label]
                           for label in ("0", "1"))
     require(len(forbidden) == 129 and len(allowed) == 326 and
             max(forbidden) < 6.9e-5 and min(allowed) > 7.7e-4, "X unrestricted couplings")
-    print(f"X unrestricted fit, largest forbidden and smallest allowed: "
+    print(f"T3 (X) unrestricted fit, largest forbidden and smallest allowed: "
           f"{max(forbidden):.5g}, {min(allowed):.5g}")
 
     ratios = {r["edge"]: r["g"] for r in read_json("X/boundary_ratios.json")["selected"]}
@@ -134,7 +134,7 @@ def symmetry_checks():
     auc = sum((a > b) + .5 * (a == b) for a in allowed for b in forbidden) / (
         len(allowed) * len(forbidden))
     require(len(held) == 300 and round(100 * auc) == 85, "X held-out lattice responses")
-    print(f"X lattice held-out triples: {len(held)}, pairwise ranking score {auc:.2%}")
+    print(f"T3 (X) lattice held-out triples: {len(held)}, pairwise ranking score {auc:.2%}")
 
     parent = [r for r in rows("T/working_cubics") if r["side"] == "parent"]
     require(len(parent) == 455, "T unrestricted fit")
@@ -153,7 +153,7 @@ def symmetry_checks():
     require(odd == (2, 4, 7, 10, 13) and count == 215 and
             math.isclose(best, 1.5364e-7, rel_tol=.0001) and round(runner_up, 2) == .28,
             "T unrestricted sign scan")
-    print(f"T unrestricted fit, {count} forbidden: {best:.5g} relative norm "
+    print(f"T5 (T) unrestricted fit, {count} forbidden: {best:.5g} relative norm "
           f"(next assignment {runner_up:.5g})")
 
     common = [r for r in rows("T/invariant_OPE_comparison") if int(r["parent_j"]) > 3]
@@ -161,7 +161,7 @@ def symmetry_checks():
                              for r in common) / sum(float(r["C_parent"]) ** 2 for r in common))
     require(len(common) == 98 and math.isclose(relative, 6.905e-5, rel_tol=.002),
             "T common couplings outside sign alignment")
-    print(f"T and T_gauged, {len(common)} triples outside sign alignment: {relative:.5g}")
+    print(f"T5 (T) and T4 (T_gauged), {len(common)} triples outside sign alignment: {relative:.5g}")
 
 
 def table_checks():

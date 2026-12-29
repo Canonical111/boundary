@@ -1,0 +1,35 @@
+theory,boundary,g,h_first,assessment,proposed_action,fit,source
+C117,A,0.5153960286548362,1.7352067198999999,stable candidate,fixed,"tylink3, core",C117/g_factors.csv + C117/strips.csv
+C117,B,0.3644400268584509,2.6460215774,stable candidate,exchanged pair represented once,"tylink3, core",C117/g_factors.csv + C117/strips.csv
+C117,C,0.45769502847113286,1.9584400779,stable candidate,exchanged pair represented once,"tylink3, core",C117/g_factors.csv + C117/strips.csv
+C117,D,0.6472785166946159,0.5026212229999998,unstable,fixed,"tylink3, core",C117/g_factors.csv + C117/strips.csv
+C117,E,0.6537211005177892,0.48738806200502766,unstable,exchanged pair represented once,"tylink3, tentative",C117/g_factors.csv + C117/strips.csv
+C117,F,0.6306978434126719,0.43902382037440246,unstable,exchanged pair represented once,"tylink3, tentative",C117/g_factors.csv + C117/strips.csv
+C117,G,0.9245012463617228,0.1078618370183108,unstable,fixed,"tylink3, tentative",C117/g_factors.csv + C117/strips.csv
+C117,H,0.8919414439136631,0.43902382037440246,unstable,fixed,"tylink3, tentative",C117/g_factors.csv + C117/strips.csv
+C148,E,0.20124311433445827,6.521133059546377,stable candidate,unresolved,"g from gx232, h from np14",C148/boundary_summary.csv
+C148,B,0.32265401201220045,2.856442799774292,stable candidate,unresolved,"g from gx232, h from np14",C148/boundary_summary.csv
+C148,C,0.4441918857026943,1.823908634132295,stable candidate,unresolved,"g from gx232, h from np14",C148/boundary_summary.csv
+C148,A,0.4450843266278688,1.8145152559847217,stable candidate,unresolved,"g from gx232, h from np14",C148/boundary_summary.csv
+C148,D,0.5038662583788657,1.6239512954241788,stable candidate,unresolved,"g from gx232, h from np14",C148/boundary_summary.csv
+C148,J,0.600166545785505,0.5501649193085166,unstable,unresolved,"g from wd2, h from wd2",C148/boundary_summary.csv
+C148,H,0.6352496570454742,0.5462621921903937,unstable,unresolved,"g from wd2, h from wd2",C148/boundary_summary.csv
+C148,G,0.6521383069232133,0.5899033248366506,unstable,unresolved,"g from wd2, h from wd2",C148/boundary_summary.csv
+X,A,0.4676296169410319,1.7852567141583262,stable candidate,base,"exfit, proposed line action",X/exact_onepoints.csv + X/exact_open.csv
+X,B,0.35425799109930034,2.3025656203029676,stable candidate,base,"exfit, proposed line action",X/exact_onepoints.csv + X/exact_open.csv
+X,C,0.34024750329045844,2.9327833807044335,stable candidate,base,"exfit, proposed line action",X/exact_onepoints.csv + X/exact_open.csv
+X,D,0.23218132162310032,5.813648253071365,stable candidate,base,"exfit, proposed line action",X/exact_onepoints.csv + X/exact_open.csv
+X,E,0.6657872401809053,0.5679494625076464,unstable,L(B),"exfit, proposed line action",X/exact_onepoints.csv + X/exact_open.csv
+X,P,0.43635814922709415,1.893567402566202,stable candidate,L(D),"exfit, proposed line action",X/exact_onepoints.csv + X/exact_open.csv
+T,A,0.4027049883386546,2.2349896,stable candidate,exchanged with E,"e2 mixed, input h",T/working_boundaries.csv
+T,B,0.6136091853191239,0.4308859,unstable,fixed,"e2 mixed, input h",T/working_boundaries.csv
+T,E,0.4027048827345042,2.2349894,stable candidate,exchanged with A,"e2 mixed, input h",T/working_boundaries.csv
+T,M,0.3520871176620502,2.7491371,stable candidate,exchanged with N,"e2 mixed, input h",T/working_boundaries.csv
+T,N,0.35208691036138534,2.749137,stable candidate,exchanged with M,"e2 mixed, input h",T/working_boundaries.csv
+T,P,0.24495194657098884,5.6019855,stable candidate,fixed,"e2 mixed, input h",T/working_boundaries.csv
+T_gauged,Q,0.5695108029136393,0.58059147,unstable,fixed,"e2 mixed, input h",T/working_boundaries.csv
+T_gauged,B,0.4338872444736097,1.7387446,stable candidate,exchanged with F,"e2 mixed, input h",T/working_boundaries.csv
+T_gauged,F,0.43388725967568137,1.7387446,stable candidate,exchanged with B,"e2 mixed, input h",T/working_boundaries.csv
+T_gauged,M,0.4979262844881857,1.5443265,stable candidate,fixed,"e2 mixed, input h",T/working_boundaries.csv
+T_gauged,P,0.17320709168718573,7.0830125,stable candidate,exchanged with R,"e2 mixed, input h",T/working_boundaries.csv
+T_gauged,R,0.1732071078792328,7.0830125,stable candidate,exchanged with P,"e2 mixed, input h",T/working_boundaries.csv

@@ -36,7 +36,7 @@ def check_search():
 def check_spectra():
     keys = {r['theory']: r for r in rows('data/catalogue')}
     scalars = rows('data/scalars')
-    old = {(r['theory'], r['i']): r for r in rows('../data/relevant_scalars')}
+    old = {(r['theory'], r['i']): r for r in rows('../data/legacy/relevant_scalars')}
     assert len(scalars) == len(old) == 65
     for r in scalars:
         index = keys[r['theory']]['companion_key'], r['rank']

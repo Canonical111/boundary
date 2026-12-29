@@ -2,11 +2,11 @@
 
 **Dalimil Mazáč and Zechuan Zheng** · Numerical companion to the second version of the Letter
 
-[Data guide](v2/) · [Spectrum viewer](v2/spectra.html) · [Search code](examples/search/README.md) · [Checks](#reproduce-the-results) · [Citation](#citation)
+[Data explorer](explorer.html) · [Table guide](data/README.md) · [Figures and checks](v2/) · [Spectrum viewer](v2/spectra.html) · [Search code](examples/search/README.md) · [Checks](#reproduce-the-results) · [Citation](#citation)
 
 Can crossing symmetry on a line predict a two-dimensional conformal field theory? We search for boundary operator algebras, reconstruct the bulk using disk and annulus equations, and compare predictions with torus, sphere and lattice data.
 
-The paper reports **17 candidate compact unitary 2d CFTs at 10 proposed central charges**. The evidence is numerical. Existence, symmetry assignments and orbifold relations remain open.
+The paper reports **17 candidate compact unitary 2d CFTs at 10 proposed central charges**. The [theory index](data/theories.csv) connects all 17 to their original calculation IDs. The [boundary index](data/boundaries.csv) covers **384 candidate elementary boundaries** in T1–T5. The evidence is numerical. Existence, symmetry assignments and orbifold relations remain open.
 
 ![Scalar gap versus central charge for all 17 candidates and known rational theories, with a detail near c = 1.2.](v2/figures/gaps.png)
 
@@ -38,6 +38,30 @@ Download [spectra.html](v2/spectra.html) with GitHub’s **Download raw file** b
 
 **Numbering change.** In v2 the gauged theory is T4 (`T_gauged`), and its parent is T5 (`T`). Earlier five-theory files call the parent T4 and the gauged theory T4-hat. Use the [label crosswalk](v2/data/catalogue.csv) to join files across versions. The source ID `T4` refers to the parent.
 
+## Boundary conditions and couplings
+
+Use `theory` with `boundary` for a boundary condition or with `i` for a scalar rank. The [numbering guide](data/README.md) explains how to translate earlier IDs. The original calculation folders keep their names.
+
+| Theory | Original key | Smallest scalar Δ | Relevant scalars | Boundaries |
+|---|---|---:|---:|---:|
+| T1 | [C117](data/C117/) | 0.089471 | 11 | 45 |
+| T2 | [C148](data/C148/) | 0.065970 | 13 | 49 |
+| T3 | [X](data/X/) | 0.078077 | 13 | 140 |
+| T4 | [T_gauged](data/T/) | 0.054912 | 15 | 77 |
+| T5 | [T](data/T/) | 0.089325 | 13 | 73 |
+
+In T1, the first triple `A01+`, `A01-`, `A01_0` corresponds to $A_1^+$, $A_1^-$, $A_1^0$ in the paper and B+, B−, A in the original fits. The [earlier summary](data/legacy/boundaries.csv) has 34 rows, some representing an exchanged pair. Use the current catalogue to count individual boundaries.
+
+![The 65 relevant scalar primaries of T1–T5 on a common scale.](docs/scalars.svg)
+
+## Explore the results
+
+Download [explorer.html](explorer.html) using GitHub’s **Download raw file** button and open it in a browser. It works offline. Browse all 17 theories. For T1–T5, choose a boundary by current or original label, follow the proposed symmetry action or select **Explore strips** to compare its [annuli](data/annuli.csv). The CSV button exports the filtered rows at stored precision.
+
+Try the [proposed gauging](data/T/README.md) from T5 to T4. In the [scalar OPE table](data/scalar_OPE.csv), compare `T5` at ranks (1, 1, 1) with `T4` at (2, 2, 2). Both values are close to 1.55804. A lighter twist field enters after gauging, so the same invariant field changes rank.
+
+[Method and equations](docs/method.md) · [Results and limitations](docs/results.md) · [Numerical evidence](docs/evidence.md) · [Disk comparisons](docs/disk-comparisons.md) · [Perturbative flows](data/flows/overview.csv)
+
 ## Find the evidence
 
 | Question | Starting point |
@@ -47,7 +71,9 @@ Download [spectra.html](v2/spectra.html) with GitHub’s **Download raw file** b
 | Which gaugings are compatible with the data? | [27 involution tests](v2/data/involutions.csv), [twisted sectors](v2/data/twisted-levels.csv) and [T4/T5 coupling comparison](data/T/README.md) |
 | What checks come from the lattice? | [Supplementary measurements](v2/data/lattice-comparisons.csv), [17-spectrum comparison and fixed-weight tests](v2/checks/) |
 | What happens at higher dimension? | [Twist bounds](v2/data/first-twists.csv), [bulk spectra](v2/data/bulk-levels.csv), [spacings](v2/data/spacings.csv) and [boundary matrix elements](v2/data/boundary-ope.csv) |
-| Which boundary conditions were found? | [384 candidates](v2/data/branes.csv), [counting ranges](v2/data/counts.csv) and [two T1 annulus solutions for 1,035 strips](v2/t1/) |
+| Which boundary conditions were found? | [384 candidates](v2/data/branes.csv), [17,834 annuli](data/annuli.csv), [counting ranges](v2/data/counts.csv) and [two T1 annulus solutions for 1,035 strips](v2/t1/) |
+| What are the detailed light data for T1–T5? | [65 scalar comparisons](data/lattice_comparison.csv), [58 spin records below Δ = 3](data/spinning_below_3.csv), [2,331 scalar OPE triples](data/scalar_OPE.csv) and [boundary-changing fields](data/strips.md) |
+| How sensitive is the proposed gauging to the fit? | [All six comparisons](data/T/README.md) and [30 source rows](data/T/transfer_tests.csv) |
 
 ### Additional candidates beyond the paper
 
@@ -63,28 +89,11 @@ python3 tools/check.py
 python3 tools/reproduce.py
 ```
 
-The first command checks the v2 tables and their links to the original calculations. Add `--strips` with NumPy installed to check both T1 annulus solutions. The other commands verify the original release and recompute comparisons from saved inputs. See the [v2 figure and table guide](v2/) and [five-theory reproduction guide](docs/reproduce.md) for dependencies and individual calculations.
+The first command checks the v2 tables and their links to the original calculations. Add `--strips` with NumPy installed to check both T1 annulus solutions. The other commands verify the companion tables and explorer and recompute comparisons from saved inputs. Rebuild the explorer with `python3 tools/build_explorer.py`. See the [v2 figure and table guide](v2/) and [reproduction guide](docs/reproduce.md).
 
-## Original five-theory release
+## Earlier five-theory release
 
-The original [method](docs/method.md), [results](docs/results.md) and [data dictionary](data/README.md) preserve the first release’s conventions. In v2 order the five keys are C117, C148, X, T_gauged and T.
-
-Download [explorer.html](explorer.html) using GitHub’s **Download raw file** button and open the file in a browser. It works offline. Choose a theory, inspect a scalar and look up its couplings to any pair of relevant scalars. The spinning spectrum, boundary overlaps and lattice comparisons have separate views.
-
-For a first comparison, look up the parent coefficient `T,1,1,1` and the gauged coefficient `T_gauged,2,2,2`. Both are close to 1.55804. The same invariant field has a different rank because a lighter twist field enters after gauging.
-
-| Question | Starting table |
-|---|---|
-| What are the light bulk operators? | [65 relevant scalars](data/relevant_scalars.csv) and [58 spin records below Δ = 3](data/spinning_below_3.csv) |
-| Which reported numbers can I verify? | [Evidence and missing tables](docs/evidence.md) |
-| How well do the disk couplings agree? | [Largest discrepancies and all eight C148 extractions](docs/disk-comparisons.md) |
-| How do they interact? | [2,331 unordered scalar OPE triples](data/scalar_OPE.csv), including constrained zeros |
-| Which boundaries were fitted? | [34 representatives and individual ends](data/boundaries.csv) and [strip spectra and boundary-changing fields](data/strips.md) |
-| How sensitive is the proposed gauging to the fit? | [All six comparisons](data/T/README.md) and [30 source rows](data/T/transfer_tests.csv) |
-| How do the dimensions compare with lattice estimates? | [Rank by rank](data/lattice_comparison.csv) and [summary](data/lattice_summary.csv) |
-| Which models could flow to the candidates? | [Perturbative estimates](data/flows/overview.csv) for the flows involving the five-state parafermion and its orbifold |
-
-Use `theory` and the one-based rank `i` together. Bulk dimensions Δ and boundary weights h have different meanings. The [table guide](data/README.md) records sign choices, multiplicities and differences between fit versions. Decimal places identify the inputs used in a calculation and carry no guarantee of accuracy.
+The [seven original summary tables](data/legacy/) retain their original keys and fitted values. The [table guide](data/README.md) explains how to map them to current records. The [33 manuscript tables](data/prl-v2/) are checked for byte-for-byte agreement with [v2/data](v2/data/).
 
 ## Research history
 

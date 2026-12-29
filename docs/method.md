@@ -48,11 +48,13 @@ Fits entered the count if the RMS was below $10^{-6}$, the final charge shift wa
 | 1.162078 | 29 |
 | 1.171355 | 15 |
 
+Of the [678 accepted fits](../data/prl-v2/line-fits.csv), 571 lie in the range of Figure 2, which uses bins of width 0.0001. The [ranked windows](../data/prl-v2/line-windows.csv) count distinct batches within 0.00002. The peak near 1.171355 is compatible with both T4 and T5.
+
 The [search replay](../examples/search/README.md) includes the original optimizer and a fast reconstruction of the published windows from the saved promoted fits. The comparison charges were known when the repeat was designed. The optimizer did not target them. One batch can contribute to several windows. These frequencies describe recurrence under that search procedure.
 
 ### Reading a finite fit
 
-The [C148 audit](../examples/c148/audit_engine.py) illustrates the residual convention. For moment order $m$, call the two channel sums $s_m,t_m$. The channel swap contributes $(-1)^m$. Let $v_m$ be the vacuum moment with all four external weights replaced by their mean. The reported RMS averages the squares of the independent rows
+The [T2 (C148) audit](../examples/c148/audit_engine.py) illustrates the residual convention. For moment order $m$, call the two channel sums $s_m,t_m$. The channel swap contributes $(-1)^m$. Let $v_m$ be the vacuum moment with all four external weights replaced by their mean. The reported RMS averages the squares of the independent rows
 
 $$
 r_m=\frac{s_m-(-1)^m t_m}{\sqrt{1+v_m^2}}.
@@ -113,7 +115,7 @@ $$
 \sum_\Phi C_{23\Phi}C_{\Phi41}\,\mathcal G_\Phi^{2341}(1-z,1-\bar z).
 $$
 
-For complex fields, contract exchanged indices with the inverse two-point metric. Compare both typical and worst residuals as the exchange cutoff changes. The [C148 checks](../data/C148/closed_surfaces.csv) distinguish predictions from fitted equations. A small residual at a finite set of points leaves open whether a common discrete positive spectrum completes all channels.
+For complex fields, contract exchanged indices with the inverse two-point metric. Compare both typical and worst residuals as the exchange cutoff changes. The [T2 (C148) checks](../data/C148/closed_surfaces.csv) distinguish predictions from fitted equations. A small residual at a finite set of points leaves open whether a common discrete positive spectrum completes all channels.
 
 ## Further reading
 

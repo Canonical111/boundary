@@ -1,0 +1,2332 @@
+theory,i,j,k,C,selection,source
+C117,1,1,1,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,1,2,0.4395573111021684,free,C117/Oy19_scalar.csv
+C117,1,1,3,0.9749358386545418,free,C117/Oy19_scalar.csv
+C117,1,1,4,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,1,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,1,6,0.13490289802506078,free,C117/Oy19_scalar.csv
+C117,1,1,7,0.12249459927655455,free,C117/Oy19_scalar.csv
+C117,1,1,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,1,9,0.10240445240221027,free,C117/Oy19_scalar.csv
+C117,1,1,10,0.030742790780108224,free,C117/Oy19_scalar.csv
+C117,1,1,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,2,2,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,2,3,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,2,4,0.843404132708007,free,C117/Oy19_scalar.csv
+C117,1,2,5,0.023197517044805268,free,C117/Oy19_scalar.csv
+C117,1,2,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,2,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,2,8,-0.10213776662153502,free,C117/Oy19_scalar.csv
+C117,1,2,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,2,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,2,11,0.07283320689731104,free,C117/Oy19_scalar.csv
+C117,1,3,3,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,3,4,0.5544673558681359,free,C117/Oy19_scalar.csv
+C117,1,3,5,0.51563292981008,free,C117/Oy19_scalar.csv
+C117,1,3,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,3,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,3,8,0.13774907119992538,free,C117/Oy19_scalar.csv
+C117,1,3,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,3,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,3,11,0.04720744643205274,free,C117/Oy19_scalar.csv
+C117,1,4,4,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,4,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,4,6,0.1686865944527911,free,C117/Oy19_scalar.csv
+C117,1,4,7,-0.3698783173255623,free,C117/Oy19_scalar.csv
+C117,1,4,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,4,9,0.05382826095346785,free,C117/Oy19_scalar.csv
+C117,1,4,10,0.01600311882024108,free,C117/Oy19_scalar.csv
+C117,1,4,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,5,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,5,6,0.8033038186132622,free,C117/Oy19_scalar.csv
+C117,1,5,7,-0.12832966347553998,free,C117/Oy19_scalar.csv
+C117,1,5,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,5,9,0.44043678752154725,free,C117/Oy19_scalar.csv
+C117,1,5,10,0.38254297351093086,free,C117/Oy19_scalar.csv
+C117,1,5,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,6,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,6,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,6,8,-0.4984188529622061,free,C117/Oy19_scalar.csv
+C117,1,6,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,6,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,6,11,0.20679531812197893,free,C117/Oy19_scalar.csv
+C117,1,7,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,7,8,0.2409185144182347,free,C117/Oy19_scalar.csv
+C117,1,7,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,7,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,7,11,-0.3211003125173415,free,C117/Oy19_scalar.csv
+C117,1,8,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,8,9,0.656702947192313,free,C117/Oy19_scalar.csv
+C117,1,8,10,-0.5395864049070966,free,C117/Oy19_scalar.csv
+C117,1,8,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,9,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,9,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,9,11,0.4333597834409188,free,C117/Oy19_scalar.csv
+C117,1,10,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,1,10,11,0.5084726598020517,free,C117/Oy19_scalar.csv
+C117,1,11,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,2,2,-0.3017765462297163,free,C117/Oy19_scalar.csv
+C117,2,2,3,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,2,4,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,2,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,2,6,0.5000784662170784,free,C117/Oy19_scalar.csv
+C117,2,2,7,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,2,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,2,9,-0.1692863005695056,free,C117/Oy19_scalar.csv
+C117,2,2,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,2,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,3,3,0.9367847835797123,free,C117/Oy19_scalar.csv
+C117,2,3,4,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,3,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,3,6,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,3,7,-0.17774324650967527,free,C117/Oy19_scalar.csv
+C117,2,3,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,3,9,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,3,10,0.20871123969963934,free,C117/Oy19_scalar.csv
+C117,2,3,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,4,4,-0.6990457022737965,free,C117/Oy19_scalar.csv
+C117,2,4,5,0.38821186187992257,free,C117/Oy19_scalar.csv
+C117,2,4,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,4,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,4,8,-0.33542849897885046,free,C117/Oy19_scalar.csv
+C117,2,4,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,4,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,4,11,-0.047409937759560185,free,C117/Oy19_scalar.csv
+C117,2,5,5,0.5159676668135049,free,C117/Oy19_scalar.csv
+C117,2,5,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,5,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,5,8,0.4794926206628732,free,C117/Oy19_scalar.csv
+C117,2,5,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,5,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,5,11,0.3381203842755753,free,C117/Oy19_scalar.csv
+C117,2,6,6,0.08493431897053626,free,C117/Oy19_scalar.csv
+C117,2,6,7,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,6,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,6,9,0.5397737168178067,free,C117/Oy19_scalar.csv
+C117,2,6,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,6,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,7,7,-0.9458929451185911,free,C117/Oy19_scalar.csv
+C117,2,7,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,7,9,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,7,10,-0.5652277367655361,free,C117/Oy19_scalar.csv
+C117,2,7,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,8,8,0.11724797115098644,free,C117/Oy19_scalar.csv
+C117,2,8,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,8,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,8,11,-0.06378932976862631,free,C117/Oy19_scalar.csv
+C117,2,9,9,0.5933228911708096,free,C117/Oy19_scalar.csv
+C117,2,9,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,2,9,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,10,10,-0.16729173144585988,free,C117/Oy19_scalar.csv
+C117,2,10,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,2,11,11,0.058585412566550296,free,C117/Oy19_scalar.csv
+C117,3,3,3,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,3,4,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,3,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,3,6,0.629575728515447,free,C117/Oy19_scalar.csv
+C117,3,3,7,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,3,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,3,9,0.5104187530710216,free,C117/Oy19_scalar.csv
+C117,3,3,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,3,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,4,4,0.37708152032947295,free,C117/Oy19_scalar.csv
+C117,3,4,5,0.3351616265758973,free,C117/Oy19_scalar.csv
+C117,3,4,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,4,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,4,8,-0.06322538352999085,free,C117/Oy19_scalar.csv
+C117,3,4,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,4,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,4,11,0.2180749222252714,free,C117/Oy19_scalar.csv
+C117,3,5,5,0.18271799517498388,free,C117/Oy19_scalar.csv
+C117,3,5,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,5,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,5,8,-0.36902669754186,free,C117/Oy19_scalar.csv
+C117,3,5,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,5,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,5,11,0.5588520742503776,free,C117/Oy19_scalar.csv
+C117,3,6,6,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,6,7,-0.33400011738465535,free,C117/Oy19_scalar.csv
+C117,3,6,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,6,9,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,6,10,0.7010473400607135,free,C117/Oy19_scalar.csv
+C117,3,6,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,7,7,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,7,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,7,9,0.012554114357511283,free,C117/Oy19_scalar.csv
+C117,3,7,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,7,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,8,8,0.18768828660460127,free,C117/Oy19_scalar.csv
+C117,3,8,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,8,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,8,11,-0.17246353698020234,free,C117/Oy19_scalar.csv
+C117,3,9,9,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,9,10,0.04009869556203187,free,C117/Oy19_scalar.csv
+C117,3,9,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,10,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,3,10,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,3,11,11,0.010563404795040723,free,C117/Oy19_scalar.csv
+C117,4,4,4,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,4,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,4,6,0.48066120898492215,free,C117/Oy19_scalar.csv
+C117,4,4,7,0.4816966705142818,free,C117/Oy19_scalar.csv
+C117,4,4,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,4,9,-0.08039214864011561,free,C117/Oy19_scalar.csv
+C117,4,4,10,0.40350972924361617,free,C117/Oy19_scalar.csv
+C117,4,4,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,5,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,5,6,-0.03610428436044604,free,C117/Oy19_scalar.csv
+C117,4,5,7,-0.22472820316585454,free,C117/Oy19_scalar.csv
+C117,4,5,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,5,9,0.5338476511959733,free,C117/Oy19_scalar.csv
+C117,4,5,10,0.10218305650425333,free,C117/Oy19_scalar.csv
+C117,4,5,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,6,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,6,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,6,8,0.3453296465869115,free,C117/Oy19_scalar.csv
+C117,4,6,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,6,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,6,11,0.5343305542799991,free,C117/Oy19_scalar.csv
+C117,4,7,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,7,8,0.03403132924033644,free,C117/Oy19_scalar.csv
+C117,4,7,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,7,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,7,11,0.28473561570454914,free,C117/Oy19_scalar.csv
+C117,4,8,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,8,9,-0.06413678398765538,free,C117/Oy19_scalar.csv
+C117,4,8,10,0.1453050121820063,free,C117/Oy19_scalar.csv
+C117,4,8,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,9,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,9,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,9,11,0.04552746557092404,free,C117/Oy19_scalar.csv
+C117,4,10,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,4,10,11,0.03409786144759255,free,C117/Oy19_scalar.csv
+C117,4,11,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,5,5,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,5,6,0.04888309606112479,free,C117/Oy19_scalar.csv
+C117,5,5,7,0.02106123363894685,free,C117/Oy19_scalar.csv
+C117,5,5,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,5,9,-0.0660148500890028,free,C117/Oy19_scalar.csv
+C117,5,5,10,0.35923628294988014,free,C117/Oy19_scalar.csv
+C117,5,5,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,6,6,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,6,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,6,8,0.017134819411619127,free,C117/Oy19_scalar.csv
+C117,5,6,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,6,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,6,11,0.4032667154258725,free,C117/Oy19_scalar.csv
+C117,5,7,7,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,7,8,-0.07847785433722047,free,C117/Oy19_scalar.csv
+C117,5,7,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,7,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,7,11,-0.2528555883660928,free,C117/Oy19_scalar.csv
+C117,5,8,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,8,9,-0.28551011208839694,free,C117/Oy19_scalar.csv
+C117,5,8,10,-0.16347632138611162,free,C117/Oy19_scalar.csv
+C117,5,8,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,9,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,9,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,9,11,0.07411095363824131,free,C117/Oy19_scalar.csv
+C117,5,10,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,5,10,11,0.03284816043410268,free,C117/Oy19_scalar.csv
+C117,5,11,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,6,6,0.14904588617438846,free,C117/Oy19_scalar.csv
+C117,6,6,7,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,6,6,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,6,9,0.25943830161484244,free,C117/Oy19_scalar.csv
+C117,6,6,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,6,6,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,7,7,0.13363736812507235,free,C117/Oy19_scalar.csv
+C117,6,7,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,7,9,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,6,7,10,0.38769709713878464,free,C117/Oy19_scalar.csv
+C117,6,7,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,8,8,0.015141159300133582,free,C117/Oy19_scalar.csv
+C117,6,8,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,8,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,8,11,0.13325891223202527,free,C117/Oy19_scalar.csv
+C117,6,9,9,0.3923056877860271,free,C117/Oy19_scalar.csv
+C117,6,9,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,6,9,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,10,10,0.2880248943696343,free,C117/Oy19_scalar.csv
+C117,6,10,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,6,11,11,0.020464684956255832,free,C117/Oy19_scalar.csv
+C117,7,7,7,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,7,7,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,7,7,9,0.1342507743956001,free,C117/Oy19_scalar.csv
+C117,7,7,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,7,7,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,7,8,8,0.5275458602946538,free,C117/Oy19_scalar.csv
+C117,7,8,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,7,8,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,7,8,11,-0.04577859317755221,free,C117/Oy19_scalar.csv
+C117,7,9,9,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,7,9,10,-0.5349010983786208,free,C117/Oy19_scalar.csv
+C117,7,9,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,7,10,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,7,10,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,7,11,11,0.09460191156507906,free,C117/Oy19_scalar.csv
+C117,8,8,8,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,8,8,9,-0.3396277344112469,free,C117/Oy19_scalar.csv
+C117,8,8,10,-0.5084149492745184,free,C117/Oy19_scalar.csv
+C117,8,8,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,8,9,9,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,8,9,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,8,9,11,-0.6437939416126667,free,C117/Oy19_scalar.csv
+C117,8,10,10,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,8,10,11,0.320480392102732,free,C117/Oy19_scalar.csv
+C117,8,11,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,9,9,9,-0.2946941913962137,free,C117/Oy19_scalar.csv
+C117,9,9,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,9,9,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,9,10,10,0.5481920423318593,free,C117/Oy19_scalar.csv
+C117,9,10,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,9,11,11,0.6615647125722457,free,C117/Oy19_scalar.csv
+C117,10,10,10,0.0,imposed duality zero,C117/Oy19_scalar.csv
+C117,10,10,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C117,10,11,11,1.1336053656774758,free,C117/Oy19_scalar.csv
+C117,11,11,11,0.0,imposed Z2 zero,C117/Oy19_scalar.csv
+C148,1,1,1,1.1438367948157973,free,C148/relevant_opes.csv
+C148,1,1,2,1.0133103659990264,free,C148/relevant_opes.csv
+C148,1,1,3,1.0054431749351742,free,C148/relevant_opes.csv
+C148,1,1,4,0.0009810752570426782,free,C148/relevant_opes.csv
+C148,1,1,5,0.22615657893792376,free,C148/relevant_opes.csv
+C148,1,1,6,0.03284080528347624,free,C148/relevant_opes.csv
+C148,1,1,7,-0.006168346866620744,free,C148/relevant_opes.csv
+C148,1,1,8,0.05807749359305548,free,C148/relevant_opes.csv
+C148,1,1,9,0.04846980916457763,free,C148/relevant_opes.csv
+C148,1,1,10,0.027970874202689174,free,C148/relevant_opes.csv
+C148,1,1,11,0.058885752148707185,free,C148/relevant_opes.csv
+C148,1,1,12,0.003311214799231932,free,C148/relevant_opes.csv
+C148,1,1,13,0.031001863224064622,free,C148/relevant_opes.csv
+C148,1,2,2,-0.01284935114727131,free,C148/relevant_opes.csv
+C148,1,2,3,0.5475070016067456,free,C148/relevant_opes.csv
+C148,1,2,4,-0.6673863592244343,free,C148/relevant_opes.csv
+C148,1,2,5,0.36020288343477186,free,C148/relevant_opes.csv
+C148,1,2,6,0.0561487712933584,free,C148/relevant_opes.csv
+C148,1,2,7,-0.02991336225936526,free,C148/relevant_opes.csv
+C148,1,2,8,-0.06830954609781076,free,C148/relevant_opes.csv
+C148,1,2,9,0.017658053643736335,free,C148/relevant_opes.csv
+C148,1,2,10,0.10100376167058253,free,C148/relevant_opes.csv
+C148,1,2,11,-0.012782109108955527,free,C148/relevant_opes.csv
+C148,1,2,12,-0.002030927860610675,free,C148/relevant_opes.csv
+C148,1,2,13,0.04058250174366922,free,C148/relevant_opes.csv
+C148,1,3,3,0.4811429613381761,free,C148/relevant_opes.csv
+C148,1,3,4,-0.20381590403785285,free,C148/relevant_opes.csv
+C148,1,3,5,0.9454462879225812,free,C148/relevant_opes.csv
+C148,1,3,6,0.06508893065667326,free,C148/relevant_opes.csv
+C148,1,3,7,-0.1511670716366887,free,C148/relevant_opes.csv
+C148,1,3,8,-0.08002246802547444,free,C148/relevant_opes.csv
+C148,1,3,9,0.14706712009635528,free,C148/relevant_opes.csv
+C148,1,3,10,0.0062143065059406645,free,C148/relevant_opes.csv
+C148,1,3,11,0.03216081908900945,free,C148/relevant_opes.csv
+C148,1,3,12,0.021861901898510765,free,C148/relevant_opes.csv
+C148,1,3,13,0.019578640677998665,free,C148/relevant_opes.csv
+C148,1,4,4,-0.5715671629907342,free,C148/relevant_opes.csv
+C148,1,4,5,-0.3075549226148138,free,C148/relevant_opes.csv
+C148,1,4,6,-0.2561713988889726,free,C148/relevant_opes.csv
+C148,1,4,7,-0.15804882637475118,free,C148/relevant_opes.csv
+C148,1,4,8,0.13833600747384048,free,C148/relevant_opes.csv
+C148,1,4,9,0.03241664203737606,free,C148/relevant_opes.csv
+C148,1,4,10,-0.051680964449867764,free,C148/relevant_opes.csv
+C148,1,4,11,-0.05362603894444539,free,C148/relevant_opes.csv
+C148,1,4,12,-0.02160688247225838,free,C148/relevant_opes.csv
+C148,1,4,13,0.00887826278709738,free,C148/relevant_opes.csv
+C148,1,5,5,0.9542361798261428,free,C148/relevant_opes.csv
+C148,1,5,6,0.6251034211530083,free,C148/relevant_opes.csv
+C148,1,5,7,-0.268799692531801,free,C148/relevant_opes.csv
+C148,1,5,8,0.10960379436002238,free,C148/relevant_opes.csv
+C148,1,5,9,0.06122902058127336,free,C148/relevant_opes.csv
+C148,1,5,10,0.11749418258968367,free,C148/relevant_opes.csv
+C148,1,5,11,0.030740309924109515,free,C148/relevant_opes.csv
+C148,1,5,12,0.005423297010227577,free,C148/relevant_opes.csv
+C148,1,5,13,0.002979033678639749,free,C148/relevant_opes.csv
+C148,1,6,6,0.6173827532922161,free,C148/relevant_opes.csv
+C148,1,6,7,-0.835325417400949,free,C148/relevant_opes.csv
+C148,1,6,8,-0.14504641354700415,free,C148/relevant_opes.csv
+C148,1,6,9,0.530453286217124,free,C148/relevant_opes.csv
+C148,1,6,10,0.5571207243347358,free,C148/relevant_opes.csv
+C148,1,6,11,0.0748170421859992,free,C148/relevant_opes.csv
+C148,1,6,12,-0.040545627111862444,free,C148/relevant_opes.csv
+C148,1,6,13,0.009499383073523911,free,C148/relevant_opes.csv
+C148,1,7,7,-0.17899123240351222,free,C148/relevant_opes.csv
+C148,1,7,8,-0.038631225182973565,free,C148/relevant_opes.csv
+C148,1,7,9,-0.5876863402424516,free,C148/relevant_opes.csv
+C148,1,7,10,0.013039287623002776,free,C148/relevant_opes.csv
+C148,1,7,11,-0.2591242219699246,free,C148/relevant_opes.csv
+C148,1,7,12,-0.14344490705849544,free,C148/relevant_opes.csv
+C148,1,7,13,0.011165358061441068,free,C148/relevant_opes.csv
+C148,1,8,8,-0.32759734711244726,free,C148/relevant_opes.csv
+C148,1,8,9,0.04035869358389513,free,C148/relevant_opes.csv
+C148,1,8,10,-0.0821296303572021,free,C148/relevant_opes.csv
+C148,1,8,11,-0.011508189969689341,free,C148/relevant_opes.csv
+C148,1,8,12,-0.039529620050596355,free,C148/relevant_opes.csv
+C148,1,8,13,-0.11832227955023084,free,C148/relevant_opes.csv
+C148,1,9,9,0.46678968087733513,free,C148/relevant_opes.csv
+C148,1,9,10,0.532334366739106,free,C148/relevant_opes.csv
+C148,1,9,11,0.8165349570543532,free,C148/relevant_opes.csv
+C148,1,9,12,-0.1308700922081767,free,C148/relevant_opes.csv
+C148,1,9,13,0.3466704306270869,free,C148/relevant_opes.csv
+C148,1,10,10,0.5666954665156464,free,C148/relevant_opes.csv
+C148,1,10,11,0.400173817805287,free,C148/relevant_opes.csv
+C148,1,10,12,0.4837622173542676,free,C148/relevant_opes.csv
+C148,1,10,13,0.2694601538544612,free,C148/relevant_opes.csv
+C148,1,11,11,-0.1593521094588174,free,C148/relevant_opes.csv
+C148,1,11,12,0.05162200426476763,free,C148/relevant_opes.csv
+C148,1,11,13,0.6056789434006923,free,C148/relevant_opes.csv
+C148,1,12,12,-0.5008489455039927,free,C148/relevant_opes.csv
+C148,1,12,13,0.2726077411879926,free,C148/relevant_opes.csv
+C148,1,13,13,0.44654958295654495,free,C148/relevant_opes.csv
+C148,2,2,2,0.18856786428793984,free,C148/relevant_opes.csv
+C148,2,2,3,0.5903148271515244,free,C148/relevant_opes.csv
+C148,2,2,4,0.7998774880740969,free,C148/relevant_opes.csv
+C148,2,2,5,0.5959917376523919,free,C148/relevant_opes.csv
+C148,2,2,6,0.1017802951850392,free,C148/relevant_opes.csv
+C148,2,2,7,0.22236176307150804,free,C148/relevant_opes.csv
+C148,2,2,8,0.094115414149977,free,C148/relevant_opes.csv
+C148,2,2,9,0.12373796602419154,free,C148/relevant_opes.csv
+C148,2,2,10,0.0883288456363949,free,C148/relevant_opes.csv
+C148,2,2,11,0.01655833128774764,free,C148/relevant_opes.csv
+C148,2,2,12,0.10198822778815674,free,C148/relevant_opes.csv
+C148,2,2,13,-0.021522349041892704,free,C148/relevant_opes.csv
+C148,2,3,3,0.46614926224681463,free,C148/relevant_opes.csv
+C148,2,3,4,0.23494745990956828,free,C148/relevant_opes.csv
+C148,2,3,5,0.25745879759324736,free,C148/relevant_opes.csv
+C148,2,3,6,0.28315230166753896,free,C148/relevant_opes.csv
+C148,2,3,7,-0.2695155553337333,free,C148/relevant_opes.csv
+C148,2,3,8,-0.0006325056890520139,free,C148/relevant_opes.csv
+C148,2,3,9,-0.03690430401548045,free,C148/relevant_opes.csv
+C148,2,3,10,-0.004703762955525328,free,C148/relevant_opes.csv
+C148,2,3,11,0.1435146599880693,free,C148/relevant_opes.csv
+C148,2,3,12,0.0236390635000892,free,C148/relevant_opes.csv
+C148,2,3,13,0.03907025777530145,free,C148/relevant_opes.csv
+C148,2,4,4,0.25018367356350363,free,C148/relevant_opes.csv
+C148,2,4,5,-0.5805285660789249,free,C148/relevant_opes.csv
+C148,2,4,6,0.30362456964565276,free,C148/relevant_opes.csv
+C148,2,4,7,0.3702518416091401,free,C148/relevant_opes.csv
+C148,2,4,8,-0.16278612474642765,free,C148/relevant_opes.csv
+C148,2,4,9,0.014902809329934404,free,C148/relevant_opes.csv
+C148,2,4,10,-0.21739109646796775,free,C148/relevant_opes.csv
+C148,2,4,11,0.008669809257036353,free,C148/relevant_opes.csv
+C148,2,4,12,0.08234367064477402,free,C148/relevant_opes.csv
+C148,2,4,13,-0.009134422824427718,free,C148/relevant_opes.csv
+C148,2,5,5,0.16569750599310498,free,C148/relevant_opes.csv
+C148,2,5,6,0.3709392676428118,free,C148/relevant_opes.csv
+C148,2,5,7,-0.21496604134743255,free,C148/relevant_opes.csv
+C148,2,5,8,-0.05713309767112361,free,C148/relevant_opes.csv
+C148,2,5,9,0.3791440471606039,free,C148/relevant_opes.csv
+C148,2,5,10,-0.051077748140899534,free,C148/relevant_opes.csv
+C148,2,5,11,0.019133898134096456,free,C148/relevant_opes.csv
+C148,2,5,12,-0.08246057308311569,free,C148/relevant_opes.csv
+C148,2,5,13,0.0285880565611662,free,C148/relevant_opes.csv
+C148,2,6,6,0.4871321927976478,free,C148/relevant_opes.csv
+C148,2,6,7,0.19371972019429926,free,C148/relevant_opes.csv
+C148,2,6,8,0.08885834326161945,free,C148/relevant_opes.csv
+C148,2,6,9,0.1030611311546852,free,C148/relevant_opes.csv
+C148,2,6,10,0.38684165274879234,free,C148/relevant_opes.csv
+C148,2,6,11,0.48685091052711665,free,C148/relevant_opes.csv
+C148,2,6,12,0.24343978263509303,free,C148/relevant_opes.csv
+C148,2,6,13,-0.0021590712304337886,free,C148/relevant_opes.csv
+C148,2,7,7,0.2730752628973863,free,C148/relevant_opes.csv
+C148,2,7,8,0.3354443236331475,free,C148/relevant_opes.csv
+C148,2,7,9,-0.2482550710903355,free,C148/relevant_opes.csv
+C148,2,7,10,-0.6237590011992366,free,C148/relevant_opes.csv
+C148,2,7,11,0.21106394654290164,free,C148/relevant_opes.csv
+C148,2,7,12,0.1835732675346843,free,C148/relevant_opes.csv
+C148,2,7,13,-0.15842962332602137,free,C148/relevant_opes.csv
+C148,2,8,8,-0.7399517221166888,free,C148/relevant_opes.csv
+C148,2,8,9,0.03521473658596927,free,C148/relevant_opes.csv
+C148,2,8,10,-0.052481199102262774,free,C148/relevant_opes.csv
+C148,2,8,11,0.1721229572578596,free,C148/relevant_opes.csv
+C148,2,8,12,-0.3774238287290783,free,C148/relevant_opes.csv
+C148,2,8,13,-0.03922838309943121,free,C148/relevant_opes.csv
+C148,2,9,9,0.441800558179802,free,C148/relevant_opes.csv
+C148,2,9,10,0.2475949617659028,free,C148/relevant_opes.csv
+C148,2,9,11,0.05106933307865327,free,C148/relevant_opes.csv
+C148,2,9,12,0.3585946092870394,free,C148/relevant_opes.csv
+C148,2,9,13,0.3521884967925687,free,C148/relevant_opes.csv
+C148,2,10,10,-0.13172933706278261,free,C148/relevant_opes.csv
+C148,2,10,11,-0.0008056024622700185,free,C148/relevant_opes.csv
+C148,2,10,12,-0.2862897900324808,free,C148/relevant_opes.csv
+C148,2,10,13,0.33107437793109395,free,C148/relevant_opes.csv
+C148,2,11,11,0.6890642575937612,free,C148/relevant_opes.csv
+C148,2,11,12,0.01268245094325301,free,C148/relevant_opes.csv
+C148,2,11,13,0.03849679315615542,free,C148/relevant_opes.csv
+C148,2,12,12,0.1411054421089217,free,C148/relevant_opes.csv
+C148,2,12,13,-0.2300870688853269,free,C148/relevant_opes.csv
+C148,2,13,13,0.04791701948102076,free,C148/relevant_opes.csv
+C148,3,3,3,0.34895629789376503,free,C148/relevant_opes.csv
+C148,3,3,4,-0.6983332360597253,free,C148/relevant_opes.csv
+C148,3,3,5,0.5021094766661603,free,C148/relevant_opes.csv
+C148,3,3,6,0.4911518819659264,free,C148/relevant_opes.csv
+C148,3,3,7,0.13668001762552087,free,C148/relevant_opes.csv
+C148,3,3,8,0.23039723897941217,free,C148/relevant_opes.csv
+C148,3,3,9,0.1882447371313326,free,C148/relevant_opes.csv
+C148,3,3,10,0.2144737441236271,free,C148/relevant_opes.csv
+C148,3,3,11,0.07279480289168308,free,C148/relevant_opes.csv
+C148,3,3,12,-0.1039260702545038,free,C148/relevant_opes.csv
+C148,3,3,13,0.0729465138156961,free,C148/relevant_opes.csv
+C148,3,4,4,0.3608745913849916,free,C148/relevant_opes.csv
+C148,3,4,5,0.3055508948619235,free,C148/relevant_opes.csv
+C148,3,4,6,-0.14367975618968143,free,C148/relevant_opes.csv
+C148,3,4,7,0.25251631146168496,free,C148/relevant_opes.csv
+C148,3,4,8,-0.07049277712185167,free,C148/relevant_opes.csv
+C148,3,4,9,-0.1512272722831628,free,C148/relevant_opes.csv
+C148,3,4,10,-0.006507796654180928,free,C148/relevant_opes.csv
+C148,3,4,11,0.1695572124700726,free,C148/relevant_opes.csv
+C148,3,4,12,-0.11058762256160702,free,C148/relevant_opes.csv
+C148,3,4,13,-0.0857315034584041,free,C148/relevant_opes.csv
+C148,3,5,5,0.23110537384946003,free,C148/relevant_opes.csv
+C148,3,5,6,0.3392947611799811,free,C148/relevant_opes.csv
+C148,3,5,7,-0.35676166549210375,free,C148/relevant_opes.csv
+C148,3,5,8,-0.2852591101785513,free,C148/relevant_opes.csv
+C148,3,5,9,0.2575168612784615,free,C148/relevant_opes.csv
+C148,3,5,10,0.4263128028332221,free,C148/relevant_opes.csv
+C148,3,5,11,0.14859972444902683,free,C148/relevant_opes.csv
+C148,3,5,12,0.14433658922242115,free,C148/relevant_opes.csv
+C148,3,5,13,0.019393993500483563,free,C148/relevant_opes.csv
+C148,3,6,6,0.043988606872018055,free,C148/relevant_opes.csv
+C148,3,6,7,-0.06957488516009579,free,C148/relevant_opes.csv
+C148,3,6,8,0.08663137688137881,free,C148/relevant_opes.csv
+C148,3,6,9,0.7604630734971487,free,C148/relevant_opes.csv
+C148,3,6,10,0.07461598556324228,free,C148/relevant_opes.csv
+C148,3,6,11,0.3406555800684741,free,C148/relevant_opes.csv
+C148,3,6,12,0.16683973694942064,free,C148/relevant_opes.csv
+C148,3,6,13,0.2771069199963379,free,C148/relevant_opes.csv
+C148,3,7,7,0.25306918395459727,free,C148/relevant_opes.csv
+C148,3,7,8,-0.24253405907116632,free,C148/relevant_opes.csv
+C148,3,7,9,0.058863280351317056,free,C148/relevant_opes.csv
+C148,3,7,10,-0.36520183818784707,free,C148/relevant_opes.csv
+C148,3,7,11,-0.39260016761745237,free,C148/relevant_opes.csv
+C148,3,7,12,0.23196417260104193,free,C148/relevant_opes.csv
+C148,3,7,13,-0.21968230275222245,free,C148/relevant_opes.csv
+C148,3,8,8,0.41102575320836754,free,C148/relevant_opes.csv
+C148,3,8,9,-0.1987358539212378,free,C148/relevant_opes.csv
+C148,3,8,10,-0.01399831238662708,free,C148/relevant_opes.csv
+C148,3,8,11,-0.19371172419823368,free,C148/relevant_opes.csv
+C148,3,8,12,0.3958041320839335,free,C148/relevant_opes.csv
+C148,3,8,13,0.20401595277165843,free,C148/relevant_opes.csv
+C148,3,9,9,0.1359522444186941,free,C148/relevant_opes.csv
+C148,3,9,10,0.33271230270085805,free,C148/relevant_opes.csv
+C148,3,9,11,-0.021675418719070073,free,C148/relevant_opes.csv
+C148,3,9,12,0.24297286796447198,free,C148/relevant_opes.csv
+C148,3,9,13,0.31031767473139016,free,C148/relevant_opes.csv
+C148,3,10,10,0.04939797404744787,free,C148/relevant_opes.csv
+C148,3,10,11,0.36638116868402093,free,C148/relevant_opes.csv
+C148,3,10,12,-0.18860954829849813,free,C148/relevant_opes.csv
+C148,3,10,13,0.3508176033362332,free,C148/relevant_opes.csv
+C148,3,11,11,0.03014849585740372,free,C148/relevant_opes.csv
+C148,3,11,12,0.13659638791048018,free,C148/relevant_opes.csv
+C148,3,11,13,0.04138344136198259,free,C148/relevant_opes.csv
+C148,3,12,12,0.16919188979242353,free,C148/relevant_opes.csv
+C148,3,12,13,0.0407714888383423,free,C148/relevant_opes.csv
+C148,3,13,13,0.03618019116378753,free,C148/relevant_opes.csv
+C148,4,4,4,0.4335623591761475,free,C148/relevant_opes.csv
+C148,4,4,5,0.07496672762002939,free,C148/relevant_opes.csv
+C148,4,4,6,0.27431000414663326,free,C148/relevant_opes.csv
+C148,4,4,7,0.4012597099708512,free,C148/relevant_opes.csv
+C148,4,4,8,0.4814872321328767,free,C148/relevant_opes.csv
+C148,4,4,9,0.0865168863040623,free,C148/relevant_opes.csv
+C148,4,4,10,-0.1685262378952852,free,C148/relevant_opes.csv
+C148,4,4,11,0.2308549454973325,free,C148/relevant_opes.csv
+C148,4,4,12,0.3095942020325692,free,C148/relevant_opes.csv
+C148,4,4,13,-0.07362226451325667,free,C148/relevant_opes.csv
+C148,4,5,5,-0.05843956993938792,free,C148/relevant_opes.csv
+C148,4,5,6,-0.09509814399209422,free,C148/relevant_opes.csv
+C148,4,5,7,0.019408185500084957,free,C148/relevant_opes.csv
+C148,4,5,8,0.21521080853581603,free,C148/relevant_opes.csv
+C148,4,5,9,-0.22303001203506717,free,C148/relevant_opes.csv
+C148,4,5,10,0.06356104338731618,free,C148/relevant_opes.csv
+C148,4,5,11,-0.27553715625522057,free,C148/relevant_opes.csv
+C148,4,5,12,0.1998656383848535,free,C148/relevant_opes.csv
+C148,4,5,13,-0.0002415858146451345,free,C148/relevant_opes.csv
+C148,4,6,6,0.040067971401818614,free,C148/relevant_opes.csv
+C148,4,6,7,0.027493866398104277,free,C148/relevant_opes.csv
+C148,4,6,8,-0.09673930005096704,free,C148/relevant_opes.csv
+C148,4,6,9,-0.004294816590668187,free,C148/relevant_opes.csv
+C148,4,6,10,-0.40768798105069876,free,C148/relevant_opes.csv
+C148,4,6,11,0.2626779126543652,free,C148/relevant_opes.csv
+C148,4,6,12,0.05859208604452589,free,C148/relevant_opes.csv
+C148,4,6,13,-0.32453701869009854,free,C148/relevant_opes.csv
+C148,4,7,7,0.10188536924180136,free,C148/relevant_opes.csv
+C148,4,7,8,-0.16426965551539308,free,C148/relevant_opes.csv
+C148,4,7,9,-0.15225287892342904,free,C148/relevant_opes.csv
+C148,4,7,10,0.09964794871912046,free,C148/relevant_opes.csv
+C148,4,7,11,0.43609569620929195,free,C148/relevant_opes.csv
+C148,4,7,12,0.5149620527864827,free,C148/relevant_opes.csv
+C148,4,7,13,-0.16930664872769757,free,C148/relevant_opes.csv
+C148,4,8,8,-0.21117498144996866,free,C148/relevant_opes.csv
+C148,4,8,9,-0.08967287170301752,free,C148/relevant_opes.csv
+C148,4,8,10,-0.026491799212434174,free,C148/relevant_opes.csv
+C148,4,8,11,0.17510855660489294,free,C148/relevant_opes.csv
+C148,4,8,12,0.18789650070790712,free,C148/relevant_opes.csv
+C148,4,8,13,-0.24626378355891418,free,C148/relevant_opes.csv
+C148,4,9,9,-0.1824894762205509,free,C148/relevant_opes.csv
+C148,4,9,10,-0.08760391589222408,free,C148/relevant_opes.csv
+C148,4,9,11,-0.03446815097519966,free,C148/relevant_opes.csv
+C148,4,9,12,0.027827512991568982,free,C148/relevant_opes.csv
+C148,4,9,13,-0.172239398498383,free,C148/relevant_opes.csv
+C148,4,10,10,0.34038807735473753,free,C148/relevant_opes.csv
+C148,4,10,11,-0.07724981751089319,free,C148/relevant_opes.csv
+C148,4,10,12,0.11807625416117253,free,C148/relevant_opes.csv
+C148,4,10,13,0.09427296948628444,free,C148/relevant_opes.csv
+C148,4,11,11,-0.00587626323191839,free,C148/relevant_opes.csv
+C148,4,11,12,0.07415646665598657,free,C148/relevant_opes.csv
+C148,4,11,13,-0.05022082023859936,free,C148/relevant_opes.csv
+C148,4,12,12,0.025808943130356227,free,C148/relevant_opes.csv
+C148,4,12,13,-0.011060826001648615,free,C148/relevant_opes.csv
+C148,4,13,13,-0.005223558380107257,free,C148/relevant_opes.csv
+C148,5,5,5,-0.003327559039804435,free,C148/relevant_opes.csv
+C148,5,5,6,0.025060786381835357,free,C148/relevant_opes.csv
+C148,5,5,7,-0.010777661125962517,free,C148/relevant_opes.csv
+C148,5,5,8,0.252330075192463,free,C148/relevant_opes.csv
+C148,5,5,9,0.5667311716798712,free,C148/relevant_opes.csv
+C148,5,5,10,0.5273695210821624,free,C148/relevant_opes.csv
+C148,5,5,11,0.4414986926812544,free,C148/relevant_opes.csv
+C148,5,5,12,0.15152177584835447,free,C148/relevant_opes.csv
+C148,5,5,13,0.3881200621518714,free,C148/relevant_opes.csv
+C148,5,6,6,0.005709780309989005,free,C148/relevant_opes.csv
+C148,5,6,7,-0.03447072441102116,free,C148/relevant_opes.csv
+C148,5,6,8,-0.1127657815723618,free,C148/relevant_opes.csv
+C148,5,6,9,0.08198287674760119,free,C148/relevant_opes.csv
+C148,5,6,10,0.1037137366025616,free,C148/relevant_opes.csv
+C148,5,6,11,0.3940607283028576,free,C148/relevant_opes.csv
+C148,5,6,12,-0.07542514734601691,free,C148/relevant_opes.csv
+C148,5,6,13,0.6038442373514752,free,C148/relevant_opes.csv
+C148,5,7,7,0.014051176897751112,free,C148/relevant_opes.csv
+C148,5,7,8,0.07054825491218099,free,C148/relevant_opes.csv
+C148,5,7,9,-0.17302448630028402,free,C148/relevant_opes.csv
+C148,5,7,10,-0.00141278456283708,free,C148/relevant_opes.csv
+C148,5,7,11,0.04390479072834739,free,C148/relevant_opes.csv
+C148,5,7,12,-0.3328603710910567,free,C148/relevant_opes.csv
+C148,5,7,13,-0.35388592422987886,free,C148/relevant_opes.csv
+C148,5,8,8,0.14406333584802866,free,C148/relevant_opes.csv
+C148,5,8,9,-0.02390661350442364,free,C148/relevant_opes.csv
+C148,5,8,10,0.12260067357133694,free,C148/relevant_opes.csv
+C148,5,8,11,0.08643336197912067,free,C148/relevant_opes.csv
+C148,5,8,12,0.004295052838220339,free,C148/relevant_opes.csv
+C148,5,8,13,-0.17890394516429012,free,C148/relevant_opes.csv
+C148,5,9,9,0.09703402898526507,free,C148/relevant_opes.csv
+C148,5,9,10,0.20316875122147932,free,C148/relevant_opes.csv
+C148,5,9,11,0.03305774349204049,free,C148/relevant_opes.csv
+C148,5,9,12,-0.07561453983632484,free,C148/relevant_opes.csv
+C148,5,9,13,0.06977597229298255,free,C148/relevant_opes.csv
+C148,5,10,10,0.05055405122488751,free,C148/relevant_opes.csv
+C148,5,10,11,0.059302174298688635,free,C148/relevant_opes.csv
+C148,5,10,12,0.058959919515071776,free,C148/relevant_opes.csv
+C148,5,10,13,0.010004373751107019,free,C148/relevant_opes.csv
+C148,5,11,11,0.053239157675376396,free,C148/relevant_opes.csv
+C148,5,11,12,0.021333562140110507,free,C148/relevant_opes.csv
+C148,5,11,13,0.01228698745288566,free,C148/relevant_opes.csv
+C148,5,12,12,0.01276287833786828,free,C148/relevant_opes.csv
+C148,5,12,13,0.009816475909842212,free,C148/relevant_opes.csv
+C148,5,13,13,0.0018749253061606005,free,C148/relevant_opes.csv
+C148,6,6,6,-0.003915865018811745,free,C148/relevant_opes.csv
+C148,6,6,7,0.0029794868000547277,free,C148/relevant_opes.csv
+C148,6,6,8,0.022327547686277836,free,C148/relevant_opes.csv
+C148,6,6,9,0.04923064044500761,free,C148/relevant_opes.csv
+C148,6,6,10,0.1126586852788605,free,C148/relevant_opes.csv
+C148,6,6,11,0.024067115427342717,free,C148/relevant_opes.csv
+C148,6,6,12,0.26282376349713227,free,C148/relevant_opes.csv
+C148,6,6,13,0.2714181584542649,free,C148/relevant_opes.csv
+C148,6,7,7,0.008843062768008343,free,C148/relevant_opes.csv
+C148,6,7,8,0.011591358426626536,free,C148/relevant_opes.csv
+C148,6,7,9,-0.07291711650649574,free,C148/relevant_opes.csv
+C148,6,7,10,0.004254856493395311,free,C148/relevant_opes.csv
+C148,6,7,11,-0.010942080400004472,free,C148/relevant_opes.csv
+C148,6,7,12,0.16488613796962154,free,C148/relevant_opes.csv
+C148,6,7,13,-0.4160355691782203,free,C148/relevant_opes.csv
+C148,6,8,8,0.028029399307768925,free,C148/relevant_opes.csv
+C148,6,8,9,0.06362454344262346,free,C148/relevant_opes.csv
+C148,6,8,10,-0.0599617863859763,free,C148/relevant_opes.csv
+C148,6,8,11,-0.07261104726819792,free,C148/relevant_opes.csv
+C148,6,8,12,-0.02721644021338267,free,C148/relevant_opes.csv
+C148,6,8,13,0.01919494142989087,free,C148/relevant_opes.csv
+C148,6,9,9,0.03563073478526825,free,C148/relevant_opes.csv
+C148,6,9,10,0.05846435904067496,free,C148/relevant_opes.csv
+C148,6,9,11,0.26546680409123546,free,C148/relevant_opes.csv
+C148,6,9,12,0.048220570008717434,free,C148/relevant_opes.csv
+C148,6,9,13,0.11686864254780578,free,C148/relevant_opes.csv
+C148,6,10,10,0.24164956793792203,free,C148/relevant_opes.csv
+C148,6,10,11,-0.009097920624582869,free,C148/relevant_opes.csv
+C148,6,10,12,-0.0958010125545391,free,C148/relevant_opes.csv
+C148,6,10,13,0.02232555863292848,free,C148/relevant_opes.csv
+C148,6,11,11,-0.001019162180044695,free,C148/relevant_opes.csv
+C148,6,11,12,0.055481181068688476,free,C148/relevant_opes.csv
+C148,6,11,13,-0.0005950670420134712,free,C148/relevant_opes.csv
+C148,6,12,12,0.016654954769169675,free,C148/relevant_opes.csv
+C148,6,12,13,0.000421841238584424,free,C148/relevant_opes.csv
+C148,6,13,13,0.0017763869535498886,free,C148/relevant_opes.csv
+C148,7,7,7,0.06838040080617352,free,C148/relevant_opes.csv
+C148,7,7,8,0.019078072249761765,free,C148/relevant_opes.csv
+C148,7,7,9,0.11607564335593462,free,C148/relevant_opes.csv
+C148,7,7,10,-0.018018176023091297,free,C148/relevant_opes.csv
+C148,7,7,11,0.2587143547936588,free,C148/relevant_opes.csv
+C148,7,7,12,-0.15404139588462099,free,C148/relevant_opes.csv
+C148,7,7,13,-0.23144802420167007,free,C148/relevant_opes.csv
+C148,7,8,8,0.14607646429681131,free,C148/relevant_opes.csv
+C148,7,8,9,-0.0628484359045275,free,C148/relevant_opes.csv
+C148,7,8,10,-0.06804621394924638,free,C148/relevant_opes.csv
+C148,7,8,11,0.0443593052639018,free,C148/relevant_opes.csv
+C148,7,8,12,0.22885884630294817,free,C148/relevant_opes.csv
+C148,7,8,13,0.20754040385198244,free,C148/relevant_opes.csv
+C148,7,9,9,-0.16736185402988024,free,C148/relevant_opes.csv
+C148,7,9,10,0.007401539117479187,free,C148/relevant_opes.csv
+C148,7,9,11,-0.044912274652057466,free,C148/relevant_opes.csv
+C148,7,9,12,-0.15770730111333384,free,C148/relevant_opes.csv
+C148,7,9,13,-0.010454941591936868,free,C148/relevant_opes.csv
+C148,7,10,10,-0.013526082028087059,free,C148/relevant_opes.csv
+C148,7,10,11,-0.2243988254582605,free,C148/relevant_opes.csv
+C148,7,10,12,-0.07527721520106583,free,C148/relevant_opes.csv
+C148,7,10,13,-0.18906396914995996,free,C148/relevant_opes.csv
+C148,7,11,11,0.17108732977694463,free,C148/relevant_opes.csv
+C148,7,11,12,0.024039403802749305,free,C148/relevant_opes.csv
+C148,7,11,13,-0.036551924432779104,free,C148/relevant_opes.csv
+C148,7,12,12,0.13424566274924501,free,C148/relevant_opes.csv
+C148,7,12,13,0.013218187422746611,free,C148/relevant_opes.csv
+C148,7,13,13,-0.009897794706521598,free,C148/relevant_opes.csv
+C148,8,8,8,0.2828064610265918,free,C148/relevant_opes.csv
+C148,8,8,9,-0.014597224774200055,free,C148/relevant_opes.csv
+C148,8,8,10,-0.0967223687508841,free,C148/relevant_opes.csv
+C148,8,8,11,0.056892416517003316,free,C148/relevant_opes.csv
+C148,8,8,12,0.12357877752483862,free,C148/relevant_opes.csv
+C148,8,8,13,0.24585020910304176,free,C148/relevant_opes.csv
+C148,8,9,9,0.12830268251004695,free,C148/relevant_opes.csv
+C148,8,9,10,-0.34268764215356345,free,C148/relevant_opes.csv
+C148,8,9,11,0.036978540979741445,free,C148/relevant_opes.csv
+C148,8,9,12,0.12351375380709499,free,C148/relevant_opes.csv
+C148,8,9,13,0.06034422348925235,free,C148/relevant_opes.csv
+C148,8,10,10,0.09142120474689233,free,C148/relevant_opes.csv
+C148,8,10,11,0.10838991856696964,free,C148/relevant_opes.csv
+C148,8,10,12,0.19638535079806071,free,C148/relevant_opes.csv
+C148,8,10,13,0.20854103339226512,free,C148/relevant_opes.csv
+C148,8,11,11,0.08420844452202861,free,C148/relevant_opes.csv
+C148,8,11,12,-0.3296914245456085,free,C148/relevant_opes.csv
+C148,8,11,13,-0.19992271645253462,free,C148/relevant_opes.csv
+C148,8,12,12,0.4334174205079329,free,C148/relevant_opes.csv
+C148,8,12,13,-0.05838644173585209,free,C148/relevant_opes.csv
+C148,8,13,13,0.03104739234612726,free,C148/relevant_opes.csv
+C148,9,9,9,0.640675102507977,free,C148/relevant_opes.csv
+C148,9,9,10,0.22553231289277728,free,C148/relevant_opes.csv
+C148,9,9,11,0.02905982352059688,free,C148/relevant_opes.csv
+C148,9,9,12,-0.24112705797702844,free,C148/relevant_opes.csv
+C148,9,9,13,0.38735139665235807,free,C148/relevant_opes.csv
+C148,9,10,10,0.022817872133653234,free,C148/relevant_opes.csv
+C148,9,10,11,0.19248025508666688,free,C148/relevant_opes.csv
+C148,9,10,12,0.2772616719151191,free,C148/relevant_opes.csv
+C148,9,10,13,0.5490415202620187,free,C148/relevant_opes.csv
+C148,9,11,11,0.7411074530578661,free,C148/relevant_opes.csv
+C148,9,11,12,-0.03553863234243957,free,C148/relevant_opes.csv
+C148,9,11,13,0.11459077411605642,free,C148/relevant_opes.csv
+C148,9,12,12,-0.2725787434663861,free,C148/relevant_opes.csv
+C148,9,12,13,0.33916464547481734,free,C148/relevant_opes.csv
+C148,9,13,13,0.16549009513764976,free,C148/relevant_opes.csv
+C148,10,10,10,0.6352542449562907,free,C148/relevant_opes.csv
+C148,10,10,11,0.2201367085925659,free,C148/relevant_opes.csv
+C148,10,10,12,0.22061191399722468,free,C148/relevant_opes.csv
+C148,10,10,13,-0.0416152039205785,free,C148/relevant_opes.csv
+C148,10,11,11,-0.029370850177993547,free,C148/relevant_opes.csv
+C148,10,11,12,-0.15715496499114595,free,C148/relevant_opes.csv
+C148,10,11,13,0.5519741267036752,free,C148/relevant_opes.csv
+C148,10,12,12,0.14298926459905517,free,C148/relevant_opes.csv
+C148,10,12,13,-0.017971215033588037,free,C148/relevant_opes.csv
+C148,10,13,13,-0.030032494999573656,free,C148/relevant_opes.csv
+C148,11,11,11,0.035911609044550666,free,C148/relevant_opes.csv
+C148,11,11,12,0.42723389136763495,free,C148/relevant_opes.csv
+C148,11,11,13,0.2929360686139849,free,C148/relevant_opes.csv
+C148,11,12,12,0.7479310005047791,free,C148/relevant_opes.csv
+C148,11,12,13,-0.35098640263299674,free,C148/relevant_opes.csv
+C148,11,13,13,0.6563253394307093,free,C148/relevant_opes.csv
+C148,12,12,12,-0.19501466101883763,free,C148/relevant_opes.csv
+C148,12,12,13,-0.2082493900898494,free,C148/relevant_opes.csv
+C148,12,13,13,0.5250334131340689,free,C148/relevant_opes.csv
+C148,13,13,13,1.4561915673042694,free,C148/relevant_opes.csv
+X,1,1,1,-0.7765567847241711,free,X/exact_scalar_ope.csv
+X,1,1,2,-0.8816054974454403,free,X/exact_scalar_ope.csv
+X,1,1,3,0.9323878769376865,free,X/exact_scalar_ope.csv
+X,1,1,4,-0.5587579241794498,free,X/exact_scalar_ope.csv
+X,1,1,5,0.3433867155975377,free,X/exact_scalar_ope.csv
+X,1,1,6,-0.020569511626943916,free,X/exact_scalar_ope.csv
+X,1,1,7,0.012369452034812243,free,X/exact_scalar_ope.csv
+X,1,1,8,0.05393781706313762,free,X/exact_scalar_ope.csv
+X,1,1,9,0.09130775925674514,free,X/exact_scalar_ope.csv
+X,1,1,10,0.07395475520099888,free,X/exact_scalar_ope.csv
+X,1,1,11,-0.005570865177604704,free,X/exact_scalar_ope.csv
+X,1,1,12,-0.023612725715189336,free,X/exact_scalar_ope.csv
+X,1,1,13,0.04222958169360195,free,X/exact_scalar_ope.csv
+X,1,2,2,-0.4260077525357672,free,X/exact_scalar_ope.csv
+X,1,2,3,0.5036498299891901,free,X/exact_scalar_ope.csv
+X,1,2,4,0.3315709928576752,free,X/exact_scalar_ope.csv
+X,1,2,5,0.35162544328783585,free,X/exact_scalar_ope.csv
+X,1,2,6,-0.07970469043762107,free,X/exact_scalar_ope.csv
+X,1,2,7,-0.10520732308756829,free,X/exact_scalar_ope.csv
+X,1,2,8,0.03897052669964674,free,X/exact_scalar_ope.csv
+X,1,2,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,2,10,-0.015326747197984244,free,X/exact_scalar_ope.csv
+X,1,2,11,0.07367410041123909,free,X/exact_scalar_ope.csv
+X,1,2,12,-0.03415669771290118,free,X/exact_scalar_ope.csv
+X,1,2,13,0.017321495972663508,free,X/exact_scalar_ope.csv
+X,1,3,3,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,3,4,0.016121508709342237,free,X/exact_scalar_ope.csv
+X,1,3,5,-0.7912053736510533,free,X/exact_scalar_ope.csv
+X,1,3,6,0.24249153610854252,free,X/exact_scalar_ope.csv
+X,1,3,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,3,8,0.12977885848544735,free,X/exact_scalar_ope.csv
+X,1,3,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,3,10,-0.1108019422403111,free,X/exact_scalar_ope.csv
+X,1,3,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,3,12,0.0841831800468651,free,X/exact_scalar_ope.csv
+X,1,3,13,-0.0031391287554889285,free,X/exact_scalar_ope.csv
+X,1,4,4,0.45282907251504734,free,X/exact_scalar_ope.csv
+X,1,4,5,0.6068142985304017,free,X/exact_scalar_ope.csv
+X,1,4,6,0.09289895009861124,free,X/exact_scalar_ope.csv
+X,1,4,7,-0.21867176151061754,free,X/exact_scalar_ope.csv
+X,1,4,8,-0.09493088464982949,free,X/exact_scalar_ope.csv
+X,1,4,9,0.11751144462705605,free,X/exact_scalar_ope.csv
+X,1,4,10,0.05558569976931786,free,X/exact_scalar_ope.csv
+X,1,4,11,0.010455054015487037,free,X/exact_scalar_ope.csv
+X,1,4,12,0.02962891495924336,free,X/exact_scalar_ope.csv
+X,1,4,13,-0.010712639904862526,free,X/exact_scalar_ope.csv
+X,1,5,5,-0.7011638084889183,free,X/exact_scalar_ope.csv
+X,1,5,6,0.5237338132170437,free,X/exact_scalar_ope.csv
+X,1,5,7,0.2874307129462572,free,X/exact_scalar_ope.csv
+X,1,5,8,-0.3055350684674829,free,X/exact_scalar_ope.csv
+X,1,5,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,5,10,-0.08475793759769612,free,X/exact_scalar_ope.csv
+X,1,5,11,0.005984749104012453,free,X/exact_scalar_ope.csv
+X,1,5,12,0.04745254254111669,free,X/exact_scalar_ope.csv
+X,1,5,13,-0.006077881860491963,free,X/exact_scalar_ope.csv
+X,1,6,6,-0.6746302022798811,free,X/exact_scalar_ope.csv
+X,1,6,7,-0.41069366179808664,free,X/exact_scalar_ope.csv
+X,1,6,8,0.13408579438568566,free,X/exact_scalar_ope.csv
+X,1,6,9,0.541662316512576,free,X/exact_scalar_ope.csv
+X,1,6,10,0.3953986279170501,free,X/exact_scalar_ope.csv
+X,1,6,11,0.16867846503326359,free,X/exact_scalar_ope.csv
+X,1,6,12,-0.13699516652882637,free,X/exact_scalar_ope.csv
+X,1,6,13,0.012092789105361748,free,X/exact_scalar_ope.csv
+X,1,7,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,7,8,0.5246585527247282,free,X/exact_scalar_ope.csv
+X,1,7,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,7,10,0.6059033204515899,free,X/exact_scalar_ope.csv
+X,1,7,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,7,12,-0.25983617147600274,free,X/exact_scalar_ope.csv
+X,1,7,13,0.09521579844336986,free,X/exact_scalar_ope.csv
+X,1,8,8,0.6110219945932701,free,X/exact_scalar_ope.csv
+X,1,8,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,8,10,-0.3411613344277844,free,X/exact_scalar_ope.csv
+X,1,8,11,-0.3413917954765632,free,X/exact_scalar_ope.csv
+X,1,8,12,0.21799616892203016,free,X/exact_scalar_ope.csv
+X,1,8,13,0.14381629862272458,free,X/exact_scalar_ope.csv
+X,1,9,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,9,10,-0.6457626457818445,free,X/exact_scalar_ope.csv
+X,1,9,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,9,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,9,13,-0.32747922642599286,free,X/exact_scalar_ope.csv
+X,1,10,10,0.005802882907808164,free,X/exact_scalar_ope.csv
+X,1,10,11,-0.08443010995852991,free,X/exact_scalar_ope.csv
+X,1,10,12,0.6676700003359304,free,X/exact_scalar_ope.csv
+X,1,10,13,-0.30918796344822724,free,X/exact_scalar_ope.csv
+X,1,11,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,1,11,12,0.13717395094698584,free,X/exact_scalar_ope.csv
+X,1,11,13,-0.4340207125453926,free,X/exact_scalar_ope.csv
+X,1,12,12,-0.4614511310676208,free,X/exact_scalar_ope.csv
+X,1,12,13,0.303319541694281,free,X/exact_scalar_ope.csv
+X,1,13,13,0.10007604789555756,free,X/exact_scalar_ope.csv
+X,2,2,2,0.6328957008070317,free,X/exact_scalar_ope.csv
+X,2,2,3,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,2,4,-0.8262603897711069,free,X/exact_scalar_ope.csv
+X,2,2,5,0.666603690622254,free,X/exact_scalar_ope.csv
+X,2,2,6,0.15646056177878995,free,X/exact_scalar_ope.csv
+X,2,2,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,2,8,0.1337988639583937,free,X/exact_scalar_ope.csv
+X,2,2,9,-0.07640209836404507,free,X/exact_scalar_ope.csv
+X,2,2,10,0.1232439396436946,free,X/exact_scalar_ope.csv
+X,2,2,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,2,12,-0.09822493570684118,free,X/exact_scalar_ope.csv
+X,2,2,13,-0.02480079836140157,free,X/exact_scalar_ope.csv
+X,2,3,3,-0.6237748330586652,free,X/exact_scalar_ope.csv
+X,2,3,4,0.6184354920932165,free,X/exact_scalar_ope.csv
+X,2,3,5,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,3,6,0.17566348762345393,free,X/exact_scalar_ope.csv
+X,2,3,7,0.21113296916217208,free,X/exact_scalar_ope.csv
+X,2,3,8,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,3,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,3,10,-0.060447202799911455,free,X/exact_scalar_ope.csv
+X,2,3,11,0.06658773080114577,free,X/exact_scalar_ope.csv
+X,2,3,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,3,13,-0.04411613211443813,free,X/exact_scalar_ope.csv
+X,2,4,4,0.49196243713363974,free,X/exact_scalar_ope.csv
+X,2,4,5,-0.17782264535437975,free,X/exact_scalar_ope.csv
+X,2,4,6,-0.37700296241498016,free,X/exact_scalar_ope.csv
+X,2,4,7,0.31059223440063427,free,X/exact_scalar_ope.csv
+X,2,4,8,0.08223574836731146,free,X/exact_scalar_ope.csv
+X,2,4,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,4,10,0.09810611604347441,free,X/exact_scalar_ope.csv
+X,2,4,11,0.09664658433095898,free,X/exact_scalar_ope.csv
+X,2,4,12,0.0814239623157231,free,X/exact_scalar_ope.csv
+X,2,4,13,0.04911336301687308,free,X/exact_scalar_ope.csv
+X,2,5,5,-0.5153296129629369,free,X/exact_scalar_ope.csv
+X,2,5,6,0.44254105169928976,free,X/exact_scalar_ope.csv
+X,2,5,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,5,8,0.09682719954641103,free,X/exact_scalar_ope.csv
+X,2,5,9,-0.346792203648441,free,X/exact_scalar_ope.csv
+X,2,5,10,-0.08666161650046396,free,X/exact_scalar_ope.csv
+X,2,5,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,5,12,0.03091580960568301,free,X/exact_scalar_ope.csv
+X,2,5,13,-0.008058185557630203,free,X/exact_scalar_ope.csv
+X,2,6,6,0.2566089708844514,free,X/exact_scalar_ope.csv
+X,2,6,7,-0.6163292692590394,free,X/exact_scalar_ope.csv
+X,2,6,8,0.3501785832785165,free,X/exact_scalar_ope.csv
+X,2,6,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,6,10,0.537378778592438,free,X/exact_scalar_ope.csv
+X,2,6,11,-0.25617272531728597,free,X/exact_scalar_ope.csv
+X,2,6,12,-0.2506503247753528,free,X/exact_scalar_ope.csv
+X,2,6,13,0.0007812919000122704,free,X/exact_scalar_ope.csv
+X,2,7,7,-0.10676186453568887,free,X/exact_scalar_ope.csv
+X,2,7,8,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,7,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,7,10,-0.023224890141122518,free,X/exact_scalar_ope.csv
+X,2,7,11,0.5538606167695153,free,X/exact_scalar_ope.csv
+X,2,7,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,7,13,0.15976963801341973,free,X/exact_scalar_ope.csv
+X,2,8,8,-0.546294124224772,free,X/exact_scalar_ope.csv
+X,2,8,9,-0.22287909596343738,free,X/exact_scalar_ope.csv
+X,2,8,10,0.27141463060263193,free,X/exact_scalar_ope.csv
+X,2,8,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,8,12,0.022530648158646683,free,X/exact_scalar_ope.csv
+X,2,8,13,-0.19760831230691409,free,X/exact_scalar_ope.csv
+X,2,9,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,9,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,9,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,9,12,0.7164851818858178,free,X/exact_scalar_ope.csv
+X,2,9,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,10,10,-0.3643939069550891,free,X/exact_scalar_ope.csv
+X,2,10,11,-0.42797005407927013,free,X/exact_scalar_ope.csv
+X,2,10,12,0.2484617217826277,free,X/exact_scalar_ope.csv
+X,2,10,13,-0.17297528668581336,free,X/exact_scalar_ope.csv
+X,2,11,11,0.46834399414609224,free,X/exact_scalar_ope.csv
+X,2,11,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,2,11,13,0.3638919740990476,free,X/exact_scalar_ope.csv
+X,2,12,12,0.23272852305704445,free,X/exact_scalar_ope.csv
+X,2,12,13,0.31709582976598694,free,X/exact_scalar_ope.csv
+X,2,13,13,-0.19130530643944307,free,X/exact_scalar_ope.csv
+X,3,3,3,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,3,4,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,3,5,0.6922924934611182,free,X/exact_scalar_ope.csv
+X,3,3,6,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,3,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,3,8,0.4578861541535181,free,X/exact_scalar_ope.csv
+X,3,3,9,0.3348612918515429,free,X/exact_scalar_ope.csv
+X,3,3,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,3,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,3,12,-0.07399309409134536,free,X/exact_scalar_ope.csv
+X,3,3,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,4,4,0.5914112705883428,free,X/exact_scalar_ope.csv
+X,3,4,5,0.22360157736915914,free,X/exact_scalar_ope.csv
+X,3,4,6,0.3281590941750315,free,X/exact_scalar_ope.csv
+X,3,4,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,4,8,-0.18172921367798492,free,X/exact_scalar_ope.csv
+X,3,4,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,4,10,0.17147322593834016,free,X/exact_scalar_ope.csv
+X,3,4,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,4,12,0.12435779566802897,free,X/exact_scalar_ope.csv
+X,3,4,13,-0.0948265243531518,free,X/exact_scalar_ope.csv
+X,3,5,5,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,5,6,-0.2980840339443064,free,X/exact_scalar_ope.csv
+X,3,5,7,-0.43376975081903935,free,X/exact_scalar_ope.csv
+X,3,5,8,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,5,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,5,10,0.38379020478414944,free,X/exact_scalar_ope.csv
+X,3,5,11,0.24412102862203672,free,X/exact_scalar_ope.csv
+X,3,5,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,5,13,0.05672513139270287,free,X/exact_scalar_ope.csv
+X,3,6,6,0.2486665779108612,free,X/exact_scalar_ope.csv
+X,3,6,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,6,8,-0.14374762217806797,free,X/exact_scalar_ope.csv
+X,3,6,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,6,10,-0.25686533763070074,free,X/exact_scalar_ope.csv
+X,3,6,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,6,12,0.5084501629603599,free,X/exact_scalar_ope.csv
+X,3,6,13,-0.13058409803075255,free,X/exact_scalar_ope.csv
+X,3,7,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,7,8,0.3187716534861896,free,X/exact_scalar_ope.csv
+X,3,7,9,-0.7297585576165757,free,X/exact_scalar_ope.csv
+X,3,7,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,7,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,7,12,0.4074144711342144,free,X/exact_scalar_ope.csv
+X,3,7,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,8,8,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,8,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,8,10,0.4732032778762284,free,X/exact_scalar_ope.csv
+X,3,8,11,-0.18410392356305638,free,X/exact_scalar_ope.csv
+X,3,8,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,8,13,0.33933446760067365,free,X/exact_scalar_ope.csv
+X,3,9,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,9,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,9,11,0.2795387699514637,free,X/exact_scalar_ope.csv
+X,3,9,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,9,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,10,10,0.3963834539903831,free,X/exact_scalar_ope.csv
+X,3,10,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,10,12,0.06799483735624566,free,X/exact_scalar_ope.csv
+X,3,10,13,0.26996268835290504,free,X/exact_scalar_ope.csv
+X,3,11,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,11,12,-0.2639988256773312,free,X/exact_scalar_ope.csv
+X,3,11,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,12,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,3,12,13,-0.10723884465003503,free,X/exact_scalar_ope.csv
+X,3,13,13,0.08890014919359096,free,X/exact_scalar_ope.csv
+X,4,4,4,-0.41072936974877544,free,X/exact_scalar_ope.csv
+X,4,4,5,0.13770160374133594,free,X/exact_scalar_ope.csv
+X,4,4,6,0.30078095901129515,free,X/exact_scalar_ope.csv
+X,4,4,7,0.06822341708426123,free,X/exact_scalar_ope.csv
+X,4,4,8,0.5406003887357432,free,X/exact_scalar_ope.csv
+X,4,4,9,-0.17374805803465296,free,X/exact_scalar_ope.csv
+X,4,4,10,0.38034719871607875,free,X/exact_scalar_ope.csv
+X,4,4,11,-0.3218161314605556,free,X/exact_scalar_ope.csv
+X,4,4,12,0.06166313159202315,free,X/exact_scalar_ope.csv
+X,4,4,13,0.038552461497617395,free,X/exact_scalar_ope.csv
+X,4,5,5,-0.14113581116766044,free,X/exact_scalar_ope.csv
+X,4,5,6,-0.012984492928160443,free,X/exact_scalar_ope.csv
+X,4,5,7,0.3043463711788756,free,X/exact_scalar_ope.csv
+X,4,5,8,0.19091372582136382,free,X/exact_scalar_ope.csv
+X,4,5,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,5,10,-0.12522791637520578,free,X/exact_scalar_ope.csv
+X,4,5,11,-0.03348983947016717,free,X/exact_scalar_ope.csv
+X,4,5,12,0.26334023416260444,free,X/exact_scalar_ope.csv
+X,4,5,13,0.12033310532838142,free,X/exact_scalar_ope.csv
+X,4,6,6,-0.048563280536145316,free,X/exact_scalar_ope.csv
+X,4,6,7,0.15541065995834943,free,X/exact_scalar_ope.csv
+X,4,6,8,0.12811945129762004,free,X/exact_scalar_ope.csv
+X,4,6,9,0.3391695335518675,free,X/exact_scalar_ope.csv
+X,4,6,10,0.15209097437231597,free,X/exact_scalar_ope.csv
+X,4,6,11,0.3425466999326929,free,X/exact_scalar_ope.csv
+X,4,6,12,0.3155741137259086,free,X/exact_scalar_ope.csv
+X,4,6,13,0.3337964077903182,free,X/exact_scalar_ope.csv
+X,4,7,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,7,8,-0.03128588303999394,free,X/exact_scalar_ope.csv
+X,4,7,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,7,10,0.1607887452005039,free,X/exact_scalar_ope.csv
+X,4,7,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,7,12,-0.27241065753891847,free,X/exact_scalar_ope.csv
+X,4,7,13,-0.2579905572368236,free,X/exact_scalar_ope.csv
+X,4,8,8,-0.3516502179190696,free,X/exact_scalar_ope.csv
+X,4,8,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,8,10,0.27685167685559814,free,X/exact_scalar_ope.csv
+X,4,8,11,0.43043762171990396,free,X/exact_scalar_ope.csv
+X,4,8,12,0.26738876280033974,free,X/exact_scalar_ope.csv
+X,4,8,13,-0.387507862975353,free,X/exact_scalar_ope.csv
+X,4,9,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,9,10,0.1843541638388938,free,X/exact_scalar_ope.csv
+X,4,9,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,9,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,9,13,-0.11453127515366879,free,X/exact_scalar_ope.csv
+X,4,10,10,-0.1326122453315477,free,X/exact_scalar_ope.csv
+X,4,10,11,0.06882092504488647,free,X/exact_scalar_ope.csv
+X,4,10,12,0.18500131424613858,free,X/exact_scalar_ope.csv
+X,4,10,13,0.0859857554761449,free,X/exact_scalar_ope.csv
+X,4,11,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,4,11,12,0.01956644641362552,free,X/exact_scalar_ope.csv
+X,4,11,13,0.01721258518604192,free,X/exact_scalar_ope.csv
+X,4,12,12,-0.05256528506158344,free,X/exact_scalar_ope.csv
+X,4,12,13,-0.014064911347426198,free,X/exact_scalar_ope.csv
+X,4,13,13,-0.003876767510777003,free,X/exact_scalar_ope.csv
+X,5,5,5,0.015400151665676726,free,X/exact_scalar_ope.csv
+X,5,5,6,-0.0384214668779741,free,X/exact_scalar_ope.csv
+X,5,5,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,5,8,0.2784765206305663,free,X/exact_scalar_ope.csv
+X,5,5,9,0.43482533254136685,free,X/exact_scalar_ope.csv
+X,5,5,10,0.4976773619186023,free,X/exact_scalar_ope.csv
+X,5,5,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,5,12,-0.5626867498560176,free,X/exact_scalar_ope.csv
+X,5,5,13,0.2696977181567478,free,X/exact_scalar_ope.csv
+X,5,6,6,0.01843978557037429,free,X/exact_scalar_ope.csv
+X,5,6,7,0.04230140369282333,free,X/exact_scalar_ope.csv
+X,5,6,8,0.030408016271609377,free,X/exact_scalar_ope.csv
+X,5,6,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,6,10,-0.09124407777902992,free,X/exact_scalar_ope.csv
+X,5,6,11,-0.420688585390696,free,X/exact_scalar_ope.csv
+X,5,6,12,0.341464218754752,free,X/exact_scalar_ope.csv
+X,5,6,13,-0.4719307250924801,free,X/exact_scalar_ope.csv
+X,5,7,7,0.1735978327524688,free,X/exact_scalar_ope.csv
+X,5,7,8,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,7,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,7,10,-0.16023575016206235,free,X/exact_scalar_ope.csv
+X,5,7,11,0.18299573450669088,free,X/exact_scalar_ope.csv
+X,5,7,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,7,13,-0.3510013580671746,free,X/exact_scalar_ope.csv
+X,5,8,8,-0.007286248963810673,free,X/exact_scalar_ope.csv
+X,5,8,9,0.2400209801277702,free,X/exact_scalar_ope.csv
+X,5,8,10,0.009239219500616562,free,X/exact_scalar_ope.csv
+X,5,8,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,8,12,-0.09205764337460967,free,X/exact_scalar_ope.csv
+X,5,8,13,-0.13996764091322234,free,X/exact_scalar_ope.csv
+X,5,9,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,9,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,9,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,9,12,-0.17747613122088612,free,X/exact_scalar_ope.csv
+X,5,9,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,10,10,0.22207206858865255,free,X/exact_scalar_ope.csv
+X,5,10,11,-0.010633026906631851,free,X/exact_scalar_ope.csv
+X,5,10,12,-0.02303806912484329,free,X/exact_scalar_ope.csv
+X,5,10,13,-0.0070764900613121415,free,X/exact_scalar_ope.csv
+X,5,11,11,0.04446189161645753,free,X/exact_scalar_ope.csv
+X,5,11,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,5,11,13,0.015406213765927906,free,X/exact_scalar_ope.csv
+X,5,12,12,0.04968801198963645,free,X/exact_scalar_ope.csv
+X,5,12,13,-0.00814180386416088,free,X/exact_scalar_ope.csv
+X,5,13,13,0.0032813602998864413,free,X/exact_scalar_ope.csv
+X,6,6,6,0.017696962635723068,free,X/exact_scalar_ope.csv
+X,6,6,7,-0.002797300275335405,free,X/exact_scalar_ope.csv
+X,6,6,8,0.019070422173948564,free,X/exact_scalar_ope.csv
+X,6,6,9,0.052719885490882176,free,X/exact_scalar_ope.csv
+X,6,6,10,0.10643733562240694,free,X/exact_scalar_ope.csv
+X,6,6,11,-0.19259411980431734,free,X/exact_scalar_ope.csv
+X,6,6,12,-0.26416123145957243,free,X/exact_scalar_ope.csv
+X,6,6,13,0.01929012046466865,free,X/exact_scalar_ope.csv
+X,6,7,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,6,7,8,-0.012277104558244914,free,X/exact_scalar_ope.csv
+X,6,7,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,6,7,10,0.10760312735639731,free,X/exact_scalar_ope.csv
+X,6,7,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,6,7,12,0.033596057454315875,free,X/exact_scalar_ope.csv
+X,6,7,13,0.33648580235592945,free,X/exact_scalar_ope.csv
+X,6,8,8,0.021141790984650417,free,X/exact_scalar_ope.csv
+X,6,8,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,6,8,10,0.046509157250702336,free,X/exact_scalar_ope.csv
+X,6,8,11,-0.027847674990403557,free,X/exact_scalar_ope.csv
+X,6,8,12,0.09502769863756258,free,X/exact_scalar_ope.csv
+X,6,8,13,-0.24236163691961854,free,X/exact_scalar_ope.csv
+X,6,9,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,6,9,10,-0.23670355213711433,free,X/exact_scalar_ope.csv
+X,6,9,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,6,9,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,6,9,13,-0.026075823149493638,free,X/exact_scalar_ope.csv
+X,6,10,10,0.0866453215532203,free,X/exact_scalar_ope.csv
+X,6,10,11,-0.13308803490545645,free,X/exact_scalar_ope.csv
+X,6,10,12,0.15122577130744827,free,X/exact_scalar_ope.csv
+X,6,10,13,-0.058480933384177085,free,X/exact_scalar_ope.csv
+X,6,11,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,6,11,12,0.09367175846744753,free,X/exact_scalar_ope.csv
+X,6,11,13,0.026918247542098473,free,X/exact_scalar_ope.csv
+X,6,12,12,0.06615731601073771,free,X/exact_scalar_ope.csv
+X,6,12,13,0.007377900244258927,free,X/exact_scalar_ope.csv
+X,6,13,13,-0.0031460862762055135,free,X/exact_scalar_ope.csv
+X,7,7,7,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,7,8,0.11478574698905299,free,X/exact_scalar_ope.csv
+X,7,7,9,-0.018350705708707015,free,X/exact_scalar_ope.csv
+X,7,7,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,7,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,7,12,-0.34069094276487377,free,X/exact_scalar_ope.csv
+X,7,7,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,8,8,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,8,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,8,10,-0.2013058365968783,free,X/exact_scalar_ope.csv
+X,7,8,11,-0.26668179948771675,free,X/exact_scalar_ope.csv
+X,7,8,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,8,13,0.3949508092897963,free,X/exact_scalar_ope.csv
+X,7,9,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,9,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,9,11,-0.44639785149336636,free,X/exact_scalar_ope.csv
+X,7,9,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,9,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,10,10,0.0737163496320492,free,X/exact_scalar_ope.csv
+X,7,10,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,10,12,0.2821364878987841,free,X/exact_scalar_ope.csv
+X,7,10,13,-0.21700992574778716,free,X/exact_scalar_ope.csv
+X,7,11,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,11,12,-0.1260741691179293,free,X/exact_scalar_ope.csv
+X,7,11,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,12,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,7,12,13,0.021117335244271108,free,X/exact_scalar_ope.csv
+X,7,13,13,0.008140303656887962,free,X/exact_scalar_ope.csv
+X,8,8,8,0.2537998050228854,free,X/exact_scalar_ope.csv
+X,8,8,9,-0.1769874244865699,free,X/exact_scalar_ope.csv
+X,8,8,10,0.1892325568576094,free,X/exact_scalar_ope.csv
+X,8,8,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,8,8,12,0.15802932072206088,free,X/exact_scalar_ope.csv
+X,8,8,13,0.37847248957065355,free,X/exact_scalar_ope.csv
+X,8,9,9,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,8,9,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,8,9,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,8,9,12,-0.09580661524709394,free,X/exact_scalar_ope.csv
+X,8,9,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,8,10,10,0.015108296367075877,free,X/exact_scalar_ope.csv
+X,8,10,11,-0.08749738576179385,free,X/exact_scalar_ope.csv
+X,8,10,12,-0.003166312063334731,free,X/exact_scalar_ope.csv
+X,8,10,13,0.24781405169987453,free,X/exact_scalar_ope.csv
+X,8,11,11,0.4089752635415909,free,X/exact_scalar_ope.csv
+X,8,11,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,8,11,13,-0.12740857127160757,free,X/exact_scalar_ope.csv
+X,8,12,12,0.24433200402492314,free,X/exact_scalar_ope.csv
+X,8,12,13,-0.026091068487031466,free,X/exact_scalar_ope.csv
+X,8,13,13,0.024619805781438197,free,X/exact_scalar_ope.csv
+X,9,9,9,0.777296407076879,free,X/exact_scalar_ope.csv
+X,9,9,10,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,9,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,9,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,9,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,10,10,0.21354564981835217,free,X/exact_scalar_ope.csv
+X,9,10,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,10,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,10,13,0.5411903852845431,free,X/exact_scalar_ope.csv
+X,9,11,11,-0.6000771311794005,free,X/exact_scalar_ope.csv
+X,9,11,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,11,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,12,12,0.6050562757857573,free,X/exact_scalar_ope.csv
+X,9,12,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,9,13,13,-0.10670927649162674,free,X/exact_scalar_ope.csv
+X,10,10,10,0.6676774670101305,free,X/exact_scalar_ope.csv
+X,10,10,11,0.2778297076494794,free,X/exact_scalar_ope.csv
+X,10,10,12,-0.16024264604606608,free,X/exact_scalar_ope.csv
+X,10,10,13,-0.12217356239681149,free,X/exact_scalar_ope.csv
+X,10,11,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,10,11,12,0.06253697760483885,free,X/exact_scalar_ope.csv
+X,10,11,13,0.22196430606048723,free,X/exact_scalar_ope.csv
+X,10,12,12,0.6048183887136097,free,X/exact_scalar_ope.csv
+X,10,12,13,-0.21873478181371925,free,X/exact_scalar_ope.csv
+X,10,13,13,0.22808982004626582,free,X/exact_scalar_ope.csv
+X,11,11,11,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,11,11,12,-0.7136137527889456,free,X/exact_scalar_ope.csv
+X,11,11,13,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,11,12,12,0.0,imposed fusion zero,X/exact_scalar_ope.csv
+X,11,12,13,-0.6533725937450493,free,X/exact_scalar_ope.csv
+X,11,13,13,-0.7092562260001606,free,X/exact_scalar_ope.csv
+X,12,12,12,-0.14395803932539075,free,X/exact_scalar_ope.csv
+X,12,12,13,0.2480849884609153,free,X/exact_scalar_ope.csv
+X,12,13,13,-0.5659796184233306,free,X/exact_scalar_ope.csv
+X,13,13,13,1.2277677997739511,free,X/exact_scalar_ope.csv
+T,1,1,1,1.5580395016472548,free,T/working_cubics.csv
+T,1,1,2,-3.369924594432145e-07,"free, predicted zero",T/working_cubics.csv
+T,1,1,3,1.1089778900402443,free,T/working_cubics.csv
+T,1,1,4,1.0384151555617613e-07,"free, predicted zero",T/working_cubics.csv
+T,1,1,5,0.8833775181113134,free,T/working_cubics.csv
+T,1,1,6,-0.05501495275562255,free,T/working_cubics.csv
+T,1,1,7,-3.5350508894306914e-08,"free, predicted zero",T/working_cubics.csv
+T,1,1,8,0.10060207694859312,free,T/working_cubics.csv
+T,1,1,9,0.13303544867799244,free,T/working_cubics.csv
+T,1,1,10,2.85441748479877e-08,"free, predicted zero",T/working_cubics.csv
+T,1,1,11,0.01952680524836866,free,T/working_cubics.csv
+T,1,1,12,0.08466212465077542,free,T/working_cubics.csv
+T,1,1,13,-1.5600044209399324e-08,"free, predicted zero",T/working_cubics.csv
+T,1,2,2,-0.3136916863904733,free,T/working_cubics.csv
+T,1,2,3,-2.7481563942368025e-07,"free, predicted zero",T/working_cubics.csv
+T,1,2,4,0.3177163521290658,free,T/working_cubics.csv
+T,1,2,5,-5.6654214277560714e-08,"free, predicted zero",T/working_cubics.csv
+T,1,2,6,5.998007959106633e-08,"free, predicted zero",T/working_cubics.csv
+T,1,2,7,-0.09243264266413764,free,T/working_cubics.csv
+T,1,2,8,-1.6386588761469124e-08,"free, predicted zero",T/working_cubics.csv
+T,1,2,9,-2.467881488380909e-08,"free, predicted zero",T/working_cubics.csv
+T,1,2,10,0.08860309981652878,free,T/working_cubics.csv
+T,1,2,11,1.2733437080521524e-08,"free, predicted zero",T/working_cubics.csv
+T,1,2,12,-2.0082108939979622e-08,"free, predicted zero",T/working_cubics.csv
+T,1,2,13,-0.04631301654209392,free,T/working_cubics.csv
+T,1,3,3,0.03993359350767598,free,T/working_cubics.csv
+T,1,3,4,-1.3165229575100096e-07,"free, predicted zero",T/working_cubics.csv
+T,1,3,5,0.5689844894363576,free,T/working_cubics.csv
+T,1,3,6,-0.31376385980740856,free,T/working_cubics.csv
+T,1,3,7,-5.544410106126837e-08,"free, predicted zero",T/working_cubics.csv
+T,1,3,8,0.021677289434928814,free,T/working_cubics.csv
+T,1,3,9,-0.021867277625308826,free,T/working_cubics.csv
+T,1,3,10,8.076030551883468e-09,"free, predicted zero",T/working_cubics.csv
+T,1,3,11,0.12374586542821545,free,T/working_cubics.csv
+T,1,3,12,0.04055007254159094,free,T/working_cubics.csv
+T,1,3,13,1.0972529624511766e-08,"free, predicted zero",T/working_cubics.csv
+T,1,4,4,-0.7633362145210871,free,T/working_cubics.csv
+T,1,4,5,6.67878070167447e-08,"free, predicted zero",T/working_cubics.csv
+T,1,4,6,-1.14002877455585e-08,"free, predicted zero",T/working_cubics.csv
+T,1,4,7,0.11654781411846506,free,T/working_cubics.csv
+T,1,4,8,-4.44003884874546e-08,"free, predicted zero",T/working_cubics.csv
+T,1,4,9,3.09032795383781e-08,"free, predicted zero",T/working_cubics.csv
+T,1,4,10,0.15064948098614062,free,T/working_cubics.csv
+T,1,4,11,2.1003619838885683e-09,"free, predicted zero",T/working_cubics.csv
+T,1,4,12,9.73889074835712e-10,"free, predicted zero",T/working_cubics.csv
+T,1,4,13,0.05780957377559829,free,T/working_cubics.csv
+T,1,5,5,1.022221761214854,free,T/working_cubics.csv
+T,1,5,6,-0.6771253097914705,free,T/working_cubics.csv
+T,1,5,7,-4.52123339435623e-09,"free, predicted zero",T/working_cubics.csv
+T,1,5,8,0.21459295027833955,free,T/working_cubics.csv
+T,1,5,9,0.281425090823438,free,T/working_cubics.csv
+T,1,5,10,-1.787354128870759e-08,"free, predicted zero",T/working_cubics.csv
+T,1,5,11,0.06645097861722453,free,T/working_cubics.csv
+T,1,5,12,0.02068987384717228,free,T/working_cubics.csv
+T,1,5,13,-2.8066724929213706e-09,"free, predicted zero",T/working_cubics.csv
+T,1,6,6,0.5023170546413133,free,T/working_cubics.csv
+T,1,6,7,1.9036562672421115e-07,"free, predicted zero",T/working_cubics.csv
+T,1,6,8,-0.7156421006703603,free,T/working_cubics.csv
+T,1,6,9,-0.7160910005523979,free,T/working_cubics.csv
+T,1,6,10,2.861529258001414e-08,"free, predicted zero",T/working_cubics.csv
+T,1,6,11,-0.22781314720923676,free,T/working_cubics.csv
+T,1,6,12,-0.18348418131820055,free,T/working_cubics.csv
+T,1,6,13,-6.539970841584942e-09,"free, predicted zero",T/working_cubics.csv
+T,1,7,7,-0.14299939523958402,free,T/working_cubics.csv
+T,1,7,8,-6.363688753346846e-08,"free, predicted zero",T/working_cubics.csv
+T,1,7,9,-3.8266313137348196e-08,"free, predicted zero",T/working_cubics.csv
+T,1,7,10,-0.3618873637378658,free,T/working_cubics.csv
+T,1,7,11,4.0892205178777946e-08,"free, predicted zero",T/working_cubics.csv
+T,1,7,12,-8.035162249977563e-08,"free, predicted zero",T/working_cubics.csv
+T,1,7,13,-0.002844715964018618,free,T/working_cubics.csv
+T,1,8,8,-0.2705044842214516,free,T/working_cubics.csv
+T,1,8,9,0.7016965416006123,free,T/working_cubics.csv
+T,1,8,10,2.165724653338925e-08,"free, predicted zero",T/working_cubics.csv
+T,1,8,11,0.14156557548290238,free,T/working_cubics.csv
+T,1,8,12,0.5588825904048629,free,T/working_cubics.csv
+T,1,8,13,2.7699779658798816e-08,"free, predicted zero",T/working_cubics.csv
+T,1,9,9,0.25293246693064075,free,T/working_cubics.csv
+T,1,9,10,1.3721668436713457e-07,"free, predicted zero",T/working_cubics.csv
+T,1,9,11,0.5537380491345182,free,T/working_cubics.csv
+T,1,9,12,0.5245630308853878,free,T/working_cubics.csv
+T,1,9,13,-5.640679419582817e-08,"free, predicted zero",T/working_cubics.csv
+T,1,10,10,-0.19424450354365622,free,T/working_cubics.csv
+T,1,10,11,-6.391041867634944e-08,"free, predicted zero",T/working_cubics.csv
+T,1,10,12,-5.101204023861994e-08,"free, predicted zero",T/working_cubics.csv
+T,1,10,13,-0.06971277042081381,free,T/working_cubics.csv
+T,1,11,11,0.24036390745883324,free,T/working_cubics.csv
+T,1,11,12,0.4819376676062971,free,T/working_cubics.csv
+T,1,11,13,-7.518382614566607e-08,"free, predicted zero",T/working_cubics.csv
+T,1,12,12,0.20316456997639265,free,T/working_cubics.csv
+T,1,12,13,3.378513017946109e-08,"free, predicted zero",T/working_cubics.csv
+T,1,13,13,-0.35004526206771774,free,T/working_cubics.csv
+T,2,2,2,1.5019093857167877e-07,"free, predicted zero",T/working_cubics.csv
+T,2,2,3,-0.8207405302068189,free,T/working_cubics.csv
+T,2,2,4,-3.1929522909210336e-08,"free, predicted zero",T/working_cubics.csv
+T,2,2,5,0.7084010362931656,free,T/working_cubics.csv
+T,2,2,6,0.2564086593949705,free,T/working_cubics.csv
+T,2,2,7,3.8768359631058503e-08,"free, predicted zero",T/working_cubics.csv
+T,2,2,8,0.06501027543231709,free,T/working_cubics.csv
+T,2,2,9,-0.03732778552603032,free,T/working_cubics.csv
+T,2,2,10,-2.4193596270106768e-08,"free, predicted zero",T/working_cubics.csv
+T,2,2,11,0.1284990653662171,free,T/working_cubics.csv
+T,2,2,12,0.000436147071565248,free,T/working_cubics.csv
+T,2,2,13,1.5419358380730704e-08,"free, predicted zero",T/working_cubics.csv
+T,2,3,3,-6.1611744553932e-08,"free, predicted zero",T/working_cubics.csv
+T,2,3,4,-0.9991303709363578,free,T/working_cubics.csv
+T,2,3,5,-7.00121334939636e-08,"free, predicted zero",T/working_cubics.csv
+T,2,3,6,7.681732829098483e-08,"free, predicted zero",T/working_cubics.csv
+T,2,3,7,-0.22060344359233297,free,T/working_cubics.csv
+T,2,3,8,-1.7612686533616032e-08,"free, predicted zero",T/working_cubics.csv
+T,2,3,9,-8.746914195874442e-10,"free, predicted zero",T/working_cubics.csv
+T,2,3,10,0.01311387139178337,free,T/working_cubics.csv
+T,2,3,11,-1.824898415582952e-08,"free, predicted zero",T/working_cubics.csv
+T,2,3,12,-2.6899877068303515e-09,"free, predicted zero",T/working_cubics.csv
+T,2,3,13,0.09045663976810303,free,T/working_cubics.csv
+T,2,4,4,1.0613900254108996e-07,"free, predicted zero",T/working_cubics.csv
+T,2,4,5,0.3155569462743687,free,T/working_cubics.csv
+T,2,4,6,0.008159348347274279,free,T/working_cubics.csv
+T,2,4,7,3.1157892586486756e-08,"free, predicted zero",T/working_cubics.csv
+T,2,4,8,-0.33973615800147877,free,T/working_cubics.csv
+T,2,4,9,0.19941441941055024,free,T/working_cubics.csv
+T,2,4,10,-3.01308971099472e-08,"free, predicted zero",T/working_cubics.csv
+T,2,4,11,0.03853141173378345,free,T/working_cubics.csv
+T,2,4,12,-0.0044315581706837635,free,T/working_cubics.csv
+T,2,4,13,-8.652284318483897e-09,"free, predicted zero",T/working_cubics.csv
+T,2,5,5,-1.3514618659076376e-07,"free, predicted zero",T/working_cubics.csv
+T,2,5,6,6.017559234552811e-08,"free, predicted zero",T/working_cubics.csv
+T,2,5,7,0.4940853510426437,free,T/working_cubics.csv
+T,2,5,8,2.106284248827964e-09,"free, predicted zero",T/working_cubics.csv
+T,2,5,9,-6.015060982220082e-08,"free, predicted zero",T/working_cubics.csv
+T,2,5,10,-0.18239385256547877,free,T/working_cubics.csv
+T,2,5,11,-9.979507519381173e-09,"free, predicted zero",T/working_cubics.csv
+T,2,5,12,1.5345150381434765e-09,"free, predicted zero",T/working_cubics.csv
+T,2,5,13,-0.01030711629130523,free,T/working_cubics.csv
+T,2,6,6,-1.8907990472394833e-07,"free, predicted zero",T/working_cubics.csv
+T,2,6,7,0.6939281061023131,free,T/working_cubics.csv
+T,2,6,8,1.551825984769811e-07,"free, predicted zero",T/working_cubics.csv
+T,2,6,9,6.01830872669745e-08,"free, predicted zero",T/working_cubics.csv
+T,2,6,10,0.17692824678397276,free,T/working_cubics.csv
+T,2,6,11,1.1218621074896793e-09,"free, predicted zero",T/working_cubics.csv
+T,2,6,12,5.593957945095513e-08,"free, predicted zero",T/working_cubics.csv
+T,2,6,13,-0.06959597258549406,free,T/working_cubics.csv
+T,2,7,7,1.8222196424287246e-07,"free, predicted zero",T/working_cubics.csv
+T,2,7,8,-0.1883517787713066,free,T/working_cubics.csv
+T,2,7,9,0.5490403979790682,free,T/working_cubics.csv
+T,2,7,10,1.4691861994287478e-08,"free, predicted zero",T/working_cubics.csv
+T,2,7,11,0.5220880699216852,free,T/working_cubics.csv
+T,2,7,12,-0.32742954588756945,free,T/working_cubics.csv
+T,2,7,13,-1.381732644106035e-08,"free, predicted zero",T/working_cubics.csv
+T,2,8,8,-2.5999479088813437e-08,"free, predicted zero",T/working_cubics.csv
+T,2,8,9,-6.978405945342514e-08,"free, predicted zero",T/working_cubics.csv
+T,2,8,10,0.1999264123899324,free,T/working_cubics.csv
+T,2,8,11,1.582166311204906e-08,"free, predicted zero",T/working_cubics.csv
+T,2,8,12,-8.161362549680401e-08,"free, predicted zero",T/working_cubics.csv
+T,2,8,13,0.34449982282451896,free,T/working_cubics.csv
+T,2,9,9,-4.5617024529269905e-08,"free, predicted zero",T/working_cubics.csv
+T,2,9,10,0.6432950138408274,free,T/working_cubics.csv
+T,2,9,11,-7.327531045392657e-08,"free, predicted zero",T/working_cubics.csv
+T,2,9,12,-1.1496349410102551e-07,"free, predicted zero",T/working_cubics.csv
+T,2,9,13,-0.34252032491204554,free,T/working_cubics.csv
+T,2,10,10,-8.661837984035323e-09,"free, predicted zero",T/working_cubics.csv
+T,2,10,11,-0.5299810057571411,free,T/working_cubics.csv
+T,2,10,12,-0.4620348809077384,free,T/working_cubics.csv
+T,2,10,13,4.602942579454138e-08,"free, predicted zero",T/working_cubics.csv
+T,2,11,11,-1.0443521240971755e-08,"free, predicted zero",T/working_cubics.csv
+T,2,11,12,-6.917159630108066e-08,"free, predicted zero",T/working_cubics.csv
+T,2,11,13,-0.445291202543373,free,T/working_cubics.csv
+T,2,12,12,1.6612826493194127e-08,"free, predicted zero",T/working_cubics.csv
+T,2,12,13,0.4029741355188215,free,T/working_cubics.csv
+T,2,13,13,-2.8814060197181126e-08,"free, predicted zero",T/working_cubics.csv
+T,3,3,3,-0.13319089511989504,free,T/working_cubics.csv
+T,3,3,4,-1.2918893389740671e-08,"free, predicted zero",T/working_cubics.csv
+T,3,3,5,0.810157553546286,free,T/working_cubics.csv
+T,3,3,6,0.24276264861483982,free,T/working_cubics.csv
+T,3,3,7,1.3212008324252112e-09,"free, predicted zero",T/working_cubics.csv
+T,3,3,8,0.05973515632248985,free,T/working_cubics.csv
+T,3,3,9,0.3928241377046095,free,T/working_cubics.csv
+T,3,3,10,-1.436192118981318e-08,"free, predicted zero",T/working_cubics.csv
+T,3,3,11,0.0327520412300926,free,T/working_cubics.csv
+T,3,3,12,-0.05942012839026475,free,T/working_cubics.csv
+T,3,3,13,8.612946039484186e-09,"free, predicted zero",T/working_cubics.csv
+T,3,4,4,0.4629795740814265,free,T/working_cubics.csv
+T,3,4,5,-1.569578866054878e-08,"free, predicted zero",T/working_cubics.csv
+T,3,4,6,3.439180635836558e-08,"free, predicted zero",T/working_cubics.csv
+T,3,4,7,-0.480456564473997,free,T/working_cubics.csv
+T,3,4,8,-1.8453072335601302e-08,"free, predicted zero",T/working_cubics.csv
+T,3,4,9,7.050034317444068e-09,"free, predicted zero",T/working_cubics.csv
+T,3,4,10,-0.2583029906667856,free,T/working_cubics.csv
+T,3,4,11,-5.941146924296416e-09,"free, predicted zero",T/working_cubics.csv
+T,3,4,12,2.480133056646565e-09,"free, predicted zero",T/working_cubics.csv
+T,3,4,13,0.020867551176720057,free,T/working_cubics.csv
+T,3,5,5,-0.08302044377167583,free,T/working_cubics.csv
+T,3,5,6,-0.42367942006460996,free,T/working_cubics.csv
+T,3,5,7,-4.176637721424841e-08,"free, predicted zero",T/working_cubics.csv
+T,3,5,8,0.3596199340910718,free,T/working_cubics.csv
+T,3,5,9,0.16210393764600384,free,T/working_cubics.csv
+T,3,5,10,2.5666741088656544e-08,"free, predicted zero",T/working_cubics.csv
+T,3,5,11,-0.12873339313945154,free,T/working_cubics.csv
+T,3,5,12,0.20325129640038478,free,T/working_cubics.csv
+T,3,5,13,-1.1187545793547386e-08,"free, predicted zero",T/working_cubics.csv
+T,3,6,6,0.23692283363047872,free,T/working_cubics.csv
+T,3,6,7,7.568197088137526e-08,"free, predicted zero",T/working_cubics.csv
+T,3,6,8,0.21435505058818405,free,T/working_cubics.csv
+T,3,6,9,-0.33306680450607,free,T/working_cubics.csv
+T,3,6,10,-2.6217296692334785e-08,"free, predicted zero",T/working_cubics.csv
+T,3,6,11,-0.5151283372655223,free,T/working_cubics.csv
+T,3,6,12,-0.18560326790664836,free,T/working_cubics.csv
+T,3,6,13,-4.628497215532981e-08,"free, predicted zero",T/working_cubics.csv
+T,3,7,7,-0.5936889497685501,free,T/working_cubics.csv
+T,3,7,8,-9.188054315567158e-08,"free, predicted zero",T/working_cubics.csv
+T,3,7,9,-4.769474709892921e-09,"free, predicted zero",T/working_cubics.csv
+T,3,7,10,0.37579652622055226,free,T/working_cubics.csv
+T,3,7,11,-7.232733555185234e-08,"free, predicted zero",T/working_cubics.csv
+T,3,7,12,-1.0379992856464184e-08,"free, predicted zero",T/working_cubics.csv
+T,3,7,13,0.4878585412934517,free,T/working_cubics.csv
+T,3,8,8,0.7534917943209934,free,T/working_cubics.csv
+T,3,8,9,0.019717792184577712,free,T/working_cubics.csv
+T,3,8,10,4.213275479208944e-08,"free, predicted zero",T/working_cubics.csv
+T,3,8,11,0.4849013180543277,free,T/working_cubics.csv
+T,3,8,12,-0.18812171518550858,free,T/working_cubics.csv
+T,3,8,13,5.217630147833929e-08,"free, predicted zero",T/working_cubics.csv
+T,3,9,9,0.2558886907618097,free,T/working_cubics.csv
+T,3,9,10,2.300860736827739e-08,"free, predicted zero",T/working_cubics.csv
+T,3,9,11,-0.09867552254193745,free,T/working_cubics.csv
+T,3,9,12,0.4825468323767967,free,T/working_cubics.csv
+T,3,9,13,-4.468711615469037e-08,"free, predicted zero",T/working_cubics.csv
+T,3,10,10,-0.25053504142355715,free,T/working_cubics.csv
+T,3,10,11,1.4928218032451655e-08,"free, predicted zero",T/working_cubics.csv
+T,3,10,12,2.0952812424484462e-08,"free, predicted zero",T/working_cubics.csv
+T,3,10,13,0.16194997844474565,free,T/working_cubics.csv
+T,3,11,11,-0.39382489863418174,free,T/working_cubics.csv
+T,3,11,12,0.05272530082711855,free,T/working_cubics.csv
+T,3,11,13,-2.0996485447803728e-08,"free, predicted zero",T/working_cubics.csv
+T,3,12,12,0.2562449460616903,free,T/working_cubics.csv
+T,3,12,13,1.286657195087533e-08,"free, predicted zero",T/working_cubics.csv
+T,3,13,13,-0.013474684745558081,free,T/working_cubics.csv
+T,4,4,4,4.7968542430572255e-08,"free, predicted zero",T/working_cubics.csv
+T,4,4,5,0.42886909699594933,free,T/working_cubics.csv
+T,4,4,6,0.5987652982094431,free,T/working_cubics.csv
+T,4,4,7,2.198638522483919e-08,"free, predicted zero",T/working_cubics.csv
+T,4,4,8,0.5135335717542233,free,T/working_cubics.csv
+T,4,4,9,0.153432857081551,free,T/working_cubics.csv
+T,4,4,10,-1.5008598079683238e-08,"free, predicted zero",T/working_cubics.csv
+T,4,4,11,0.09275023794502005,free,T/working_cubics.csv
+T,4,4,12,-0.29565299800456196,free,T/working_cubics.csv
+T,4,4,13,1.30443767768255e-09,"free, predicted zero",T/working_cubics.csv
+T,4,5,5,9.134478530630728e-10,"free, predicted zero",T/working_cubics.csv
+T,4,5,6,-3.4916417414008546e-08,"free, predicted zero",T/working_cubics.csv
+T,4,5,7,0.22781260161611522,free,T/working_cubics.csv
+T,4,5,8,4.84492690724308e-09,"free, predicted zero",T/working_cubics.csv
+T,4,5,9,7.727539718854469e-10,"free, predicted zero",T/working_cubics.csv
+T,4,5,10,-0.09959021643818776,free,T/working_cubics.csv
+T,4,5,11,1.8794361452081404e-08,"free, predicted zero",T/working_cubics.csv
+T,4,5,12,8.955304506025811e-10,"free, predicted zero",T/working_cubics.csv
+T,4,5,13,-0.20605869647889102,free,T/working_cubics.csv
+T,4,6,6,-1.0275876266656527e-08,"free, predicted zero",T/working_cubics.csv
+T,4,6,7,-0.05158758673425588,free,T/working_cubics.csv
+T,4,6,8,2.7669113383906226e-08,"free, predicted zero",T/working_cubics.csv
+T,4,6,9,-4.369842334128051e-09,"free, predicted zero",T/working_cubics.csv
+T,4,6,10,-0.3543669527812633,free,T/working_cubics.csv
+T,4,6,11,-2.6834259267455104e-08,"free, predicted zero",T/working_cubics.csv
+T,4,6,12,-2.578257783084449e-08,"free, predicted zero",T/working_cubics.csv
+T,4,6,13,-0.5235157059069797,free,T/working_cubics.csv
+T,4,7,7,4.4106348764853384e-08,"free, predicted zero",T/working_cubics.csv
+T,4,7,8,-0.39654367783159455,free,T/working_cubics.csv
+T,4,7,9,-0.07508737901300712,free,T/working_cubics.csv
+T,4,7,10,-3.7662832953943e-08,"free, predicted zero",T/working_cubics.csv
+T,4,7,11,0.5201709450994012,free,T/working_cubics.csv
+T,4,7,12,-0.0043962191499334145,free,T/working_cubics.csv
+T,4,7,13,-1.2004320319289944e-08,"free, predicted zero",T/working_cubics.csv
+T,4,8,8,-4.340331965146536e-08,"free, predicted zero",T/working_cubics.csv
+T,4,8,9,6.960680579637261e-09,"free, predicted zero",T/working_cubics.csv
+T,4,8,10,-0.13892293452674775,free,T/working_cubics.csv
+T,4,8,11,4.454957556220428e-08,"free, predicted zero",T/working_cubics.csv
+T,4,8,12,-3.8704374246589754e-08,"free, predicted zero",T/working_cubics.csv
+T,4,8,13,-0.37834607193323866,free,T/working_cubics.csv
+T,4,9,9,-1.460167943855637e-10,"free, predicted zero",T/working_cubics.csv
+T,4,9,10,-0.2568355539015005,free,T/working_cubics.csv
+T,4,9,11,-3.517793549687301e-09,"free, predicted zero",T/working_cubics.csv
+T,4,9,12,-7.256886655178229e-10,"free, predicted zero",T/working_cubics.csv
+T,4,9,13,-0.17707412363954586,free,T/working_cubics.csv
+T,4,10,10,4.1766702502147446e-08,"free, predicted zero",T/working_cubics.csv
+T,4,10,11,-0.055312359996075186,free,T/working_cubics.csv
+T,4,10,12,0.17285728881164228,free,T/working_cubics.csv
+T,4,10,13,1.2607125493294509e-09,"free, predicted zero",T/working_cubics.csv
+T,4,11,11,1.1382675503251845e-08,"free, predicted zero",T/working_cubics.csv
+T,4,11,12,2.0117913517074218e-08,"free, predicted zero",T/working_cubics.csv
+T,4,11,13,-0.07842423689990169,free,T/working_cubics.csv
+T,4,12,12,-1.1977573639134004e-09,"free, predicted zero",T/working_cubics.csv
+T,4,12,13,0.029221224080734364,free,T/working_cubics.csv
+T,4,13,13,-1.4684970541363571e-08,"free, predicted zero",T/working_cubics.csv
+T,5,5,5,0.1104129349623282,free,T/working_cubics.csv
+T,5,5,6,-0.04997034342448564,free,T/working_cubics.csv
+T,5,5,7,-1.3698730355226708e-08,"free, predicted zero",T/working_cubics.csv
+T,5,5,8,0.26683070091565964,free,T/working_cubics.csv
+T,5,5,9,0.6028626230620309,free,T/working_cubics.csv
+T,5,5,10,7.452374993308441e-09,"free, predicted zero",T/working_cubics.csv
+T,5,5,11,0.628815259239419,free,T/working_cubics.csv
+T,5,5,12,0.3751416084998172,free,T/working_cubics.csv
+T,5,5,13,3.7212426387951747e-09,"free, predicted zero",T/working_cubics.csv
+T,5,6,6,0.010206472113199905,free,T/working_cubics.csv
+T,5,6,7,1.7540233142815256e-08,"free, predicted zero",T/working_cubics.csv
+T,5,6,8,-0.165948383435262,free,T/working_cubics.csv
+T,5,6,9,-0.05279487686384118,free,T/working_cubics.csv
+T,5,6,10,-5.364168257617637e-08,"free, predicted zero",T/working_cubics.csv
+T,5,6,11,-0.06902253638574671,free,T/working_cubics.csv
+T,5,6,12,-0.7052845604364999,free,T/working_cubics.csv
+T,5,6,13,8.302974803034852e-08,"free, predicted zero",T/working_cubics.csv
+T,5,7,7,0.13617505272533498,free,T/working_cubics.csv
+T,5,7,8,-1.9819200590065248e-08,"free, predicted zero",T/working_cubics.csv
+T,5,7,9,9.235532290547826e-09,"free, predicted zero",T/working_cubics.csv
+T,5,7,10,0.327004490494885,free,T/working_cubics.csv
+T,5,7,11,8.302217723774697e-10,"free, predicted zero",T/working_cubics.csv
+T,5,7,12,-9.433804798449536e-08,"free, predicted zero",T/working_cubics.csv
+T,5,7,13,-0.46269908699794693,free,T/working_cubics.csv
+T,5,8,8,0.16063935442306887,free,T/working_cubics.csv
+T,5,8,9,-0.049419517914466526,free,T/working_cubics.csv
+T,5,8,10,4.144622705943257e-08,"free, predicted zero",T/working_cubics.csv
+T,5,8,11,0.1428978854711676,free,T/working_cubics.csv
+T,5,8,12,0.08730323133533588,free,T/working_cubics.csv
+T,5,8,13,-2.2503301000184564e-08,"free, predicted zero",T/working_cubics.csv
+T,5,9,9,0.3775404281221198,free,T/working_cubics.csv
+T,5,9,10,-7.574960798496357e-09,"free, predicted zero",T/working_cubics.csv
+T,5,9,11,0.17813638709946164,free,T/working_cubics.csv
+T,5,9,12,-0.06210889241542866,free,T/working_cubics.csv
+T,5,9,13,8.227662894167043e-09,"free, predicted zero",T/working_cubics.csv
+T,5,10,10,-0.012563256626006034,free,T/working_cubics.csv
+T,5,10,11,4.915419587369025e-09,"free, predicted zero",T/working_cubics.csv
+T,5,10,12,3.83836808962105e-09,"free, predicted zero",T/working_cubics.csv
+T,5,10,13,-0.08021712419659768,free,T/working_cubics.csv
+T,5,11,11,0.04165704948933693,free,T/working_cubics.csv
+T,5,11,12,0.054771891994748675,free,T/working_cubics.csv
+T,5,11,13,4.5076795722919894e-10,"free, predicted zero",T/working_cubics.csv
+T,5,12,12,0.035663005603984776,free,T/working_cubics.csv
+T,5,12,13,1.1639309819807822e-10,"free, predicted zero",T/working_cubics.csv
+T,5,13,13,0.008406513694448775,free,T/working_cubics.csv
+T,6,6,6,0.022871442174819,free,T/working_cubics.csv
+T,6,6,7,1.842791421695315e-08,"free, predicted zero",T/working_cubics.csv
+T,6,6,8,0.01670108813458857,free,T/working_cubics.csv
+T,6,6,9,0.0932384690300045,free,T/working_cubics.csv
+T,6,6,10,-1.13749817983355e-08,"free, predicted zero",T/working_cubics.csv
+T,6,6,11,0.32645852814271004,free,T/working_cubics.csv
+T,6,6,12,-0.08727169899392397,free,T/working_cubics.csv
+T,6,6,13,5.623381166109258e-08,"free, predicted zero",T/working_cubics.csv
+T,6,7,7,0.024491837946974633,free,T/working_cubics.csv
+T,6,7,8,1.4775081893798666e-09,"free, predicted zero",T/working_cubics.csv
+T,6,7,9,-6.7911846644532635e-09,"free, predicted zero",T/working_cubics.csv
+T,6,7,10,0.0113490233499574,free,T/working_cubics.csv
+T,6,7,11,1.2028376079964259e-08,"free, predicted zero",T/working_cubics.csv
+T,6,7,12,6.111425493840064e-08,"free, predicted zero",T/working_cubics.csv
+T,6,7,13,-0.19341508643450392,free,T/working_cubics.csv
+T,6,8,8,0.12876429716932475,free,T/working_cubics.csv
+T,6,8,9,-0.08104972011682125,free,T/working_cubics.csv
+T,6,8,10,-7.069136009174179e-10,"free, predicted zero",T/working_cubics.csv
+T,6,8,11,-0.03267802762107832,free,T/working_cubics.csv
+T,6,8,12,-0.37190140533284427,free,T/working_cubics.csv
+T,6,8,13,-2.0312587895585794e-08,"free, predicted zero",T/working_cubics.csv
+T,6,9,9,-0.052688217113726475,free,T/working_cubics.csv
+T,6,9,10,1.3669850539616467e-08,"free, predicted zero",T/working_cubics.csv
+T,6,9,11,-0.08627599723815714,free,T/working_cubics.csv
+T,6,9,12,-0.14306695606754694,free,T/working_cubics.csv
+T,6,9,13,3.53159359359567e-08,"free, predicted zero",T/working_cubics.csv
+T,6,10,10,0.15995357814071384,free,T/working_cubics.csv
+T,6,10,11,-2.89616613507734e-08,"free, predicted zero",T/working_cubics.csv
+T,6,10,12,-3.447523749062892e-09,"free, predicted zero",T/working_cubics.csv
+T,6,10,13,0.022724878592170743,free,T/working_cubics.csv
+T,6,11,11,0.11731023237960203,free,T/working_cubics.csv
+T,6,11,12,-0.030839215054634408,free,T/working_cubics.csv
+T,6,11,13,1.616406254286813e-08,"free, predicted zero",T/working_cubics.csv
+T,6,12,12,0.021659623732179275,free,T/working_cubics.csv
+T,6,12,13,1.6989126146232323e-09,"free, predicted zero",T/working_cubics.csv
+T,6,13,13,0.018972016464851527,free,T/working_cubics.csv
+T,7,7,7,-4.216057456748815e-09,"free, predicted zero",T/working_cubics.csv
+T,7,7,8,0.1181661752877367,free,T/working_cubics.csv
+T,7,7,9,0.12499930731877312,free,T/working_cubics.csv
+T,7,7,10,-4.281698767809635e-08,"free, predicted zero",T/working_cubics.csv
+T,7,7,11,0.30855881780841066,free,T/working_cubics.csv
+T,7,7,12,-0.2747224172620604,free,T/working_cubics.csv
+T,7,7,13,-4.0462524969902663e-08,"free, predicted zero",T/working_cubics.csv
+T,7,8,8,4.519842524727991e-08,"free, predicted zero",T/working_cubics.csv
+T,7,8,9,-5.299786650529996e-09,"free, predicted zero",T/working_cubics.csv
+T,7,8,10,0.016608347345817467,free,T/working_cubics.csv
+T,7,8,11,-6.025198751127244e-09,"free, predicted zero",T/working_cubics.csv
+T,7,8,12,-2.3444849554536153e-08,"free, predicted zero",T/working_cubics.csv
+T,7,8,13,0.3869997909184392,free,T/working_cubics.csv
+T,7,9,9,-4.232867347253355e-08,"free, predicted zero",T/working_cubics.csv
+T,7,9,10,-0.3124674748923711,free,T/working_cubics.csv
+T,7,9,11,-1.3500884599769366e-08,"free, predicted zero",T/working_cubics.csv
+T,7,9,12,1.754968932967902e-08,"free, predicted zero",T/working_cubics.csv
+T,7,9,13,-0.2344254393553475,free,T/working_cubics.csv
+T,7,10,10,-2.1114798404936335e-08,"free, predicted zero",T/working_cubics.csv
+T,7,10,11,0.13920572679141077,free,T/working_cubics.csv
+T,7,10,12,-0.06443188870243742,free,T/working_cubics.csv
+T,7,10,13,1.944218030074522e-08,"free, predicted zero",T/working_cubics.csv
+T,7,11,11,3.132852448192079e-08,"free, predicted zero",T/working_cubics.csv
+T,7,11,12,-3.332421941454309e-08,"free, predicted zero",T/working_cubics.csv
+T,7,11,13,-0.18530591294649254,free,T/working_cubics.csv
+T,7,12,12,-4.51500026800745e-09,"free, predicted zero",T/working_cubics.csv
+T,7,12,13,-0.007428600967078664,free,T/working_cubics.csv
+T,7,13,13,-3.227916894360959e-09,"free, predicted zero",T/working_cubics.csv
+T,8,8,8,-2.5576681803905628e-05,free,T/working_cubics.csv
+T,8,8,9,0.3826909697618856,free,T/working_cubics.csv
+T,8,8,10,-3.363184784392972e-08,"free, predicted zero",T/working_cubics.csv
+T,8,8,11,0.006399568499093469,free,T/working_cubics.csv
+T,8,8,12,0.01889660186919753,free,T/working_cubics.csv
+T,8,8,13,5.8386575866881535e-08,"free, predicted zero",T/working_cubics.csv
+T,8,9,9,0.12565624776968587,free,T/working_cubics.csv
+T,8,9,10,-7.292682878745297e-09,"free, predicted zero",T/working_cubics.csv
+T,8,9,11,0.00945953115616709,free,T/working_cubics.csv
+T,8,9,12,-0.03939589119307142,free,T/working_cubics.csv
+T,8,9,13,-4.577824812006951e-08,"free, predicted zero",T/working_cubics.csv
+T,8,10,10,0.5367450814111467,free,T/working_cubics.csv
+T,8,10,11,5.222090237793966e-08,"free, predicted zero",T/working_cubics.csv
+T,8,10,12,-1.3365519201244843e-08,"free, predicted zero",T/working_cubics.csv
+T,8,10,13,0.22168185421850078,free,T/working_cubics.csv
+T,8,11,11,0.013396937127447031,free,T/working_cubics.csv
+T,8,11,12,0.4803957964277741,free,T/working_cubics.csv
+T,8,11,13,-4.7925814474856565e-08,"free, predicted zero",T/working_cubics.csv
+T,8,12,12,0.11366687769411164,free,T/working_cubics.csv
+T,8,12,13,5.457297144586046e-08,"free, predicted zero",T/working_cubics.csv
+T,8,13,13,0.15344281183815117,free,T/working_cubics.csv
+T,9,9,9,-0.016414903337272756,free,T/working_cubics.csv
+T,9,9,10,3.670441436276949e-08,"free, predicted zero",T/working_cubics.csv
+T,9,9,11,0.16430974453152083,free,T/working_cubics.csv
+T,9,9,12,0.7347217219838976,free,T/working_cubics.csv
+T,9,9,13,4.883198752256556e-09,"free, predicted zero",T/working_cubics.csv
+T,9,10,10,-0.17938809168861866,free,T/working_cubics.csv
+T,9,10,11,-3.491580419258758e-08,"free, predicted zero",T/working_cubics.csv
+T,9,10,12,2.1944913655856765e-08,"free, predicted zero",T/working_cubics.csv
+T,9,10,13,0.38980573047630096,free,T/working_cubics.csv
+T,9,11,11,0.7316782680065598,free,T/working_cubics.csv
+T,9,11,12,-0.1205310324747768,free,T/working_cubics.csv
+T,9,11,13,2.8278465348726127e-08,"free, predicted zero",T/working_cubics.csv
+T,9,12,12,0.2653688172030951,free,T/working_cubics.csv
+T,9,12,13,-5.3528244173438155e-08,"free, predicted zero",T/working_cubics.csv
+T,9,13,13,-0.010530547495177284,free,T/working_cubics.csv
+T,10,10,10,1.210442332696048e-07,"free, predicted zero",T/working_cubics.csv
+T,10,10,11,-0.40629628726232786,free,T/working_cubics.csv
+T,10,10,12,0.5055968546215187,free,T/working_cubics.csv
+T,10,10,13,-7.804452531409057e-08,"free, predicted zero",T/working_cubics.csv
+T,10,11,11,-2.1484251956585303e-08,"free, predicted zero",T/working_cubics.csv
+T,10,11,12,7.254978121937446e-08,"free, predicted zero",T/working_cubics.csv
+T,10,11,13,-0.17072732485566816,free,T/working_cubics.csv
+T,10,12,12,-8.024287431293197e-08,"free, predicted zero",T/working_cubics.csv
+T,10,12,13,-0.6467299649526134,free,T/working_cubics.csv
+T,10,13,13,-4.371078398742401e-09,"free, predicted zero",T/working_cubics.csv
+T,11,11,11,0.3892574545857535,free,T/working_cubics.csv
+T,11,11,12,0.03685648411523779,free,T/working_cubics.csv
+T,11,11,13,-4.81160133743148e-08,"free, predicted zero",T/working_cubics.csv
+T,11,12,12,0.6388290148463593,free,T/working_cubics.csv
+T,11,12,13,1.9691243997134374e-08,"free, predicted zero",T/working_cubics.csv
+T,11,13,13,1.0422203638052887,free,T/working_cubics.csv
+T,12,12,12,0.7454770143803879,free,T/working_cubics.csv
+T,12,12,13,-2.9676075711508494e-08,"free, predicted zero",T/working_cubics.csv
+T,12,13,13,-0.8421826927572355,free,T/working_cubics.csv
+T,13,13,13,2.392403226205009e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,1,1,2.0457539277268014e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,1,2,1.5826971297978896,free,T/working_cubics.csv
+T_gauged,1,1,3,0.5779503035459029,free,T/working_cubics.csv
+T_gauged,1,1,4,1.545324298407229e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,1,5,7.247235695864689e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,1,6,0.13802810280497552,free,T/working_cubics.csv
+T_gauged,1,1,7,-2.6184897530899194e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,1,8,0.012187364929480905,free,T/working_cubics.csv
+T_gauged,1,1,9,-0.021011896731910236,free,T/working_cubics.csv
+T_gauged,1,1,10,0.04865280540432472,free,T/working_cubics.csv
+T_gauged,1,1,11,-1.100469091334251e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,1,12,4.891904377861138e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,1,13,0.04153388681748243,free,T/working_cubics.csv
+T_gauged,1,1,14,0.025369444122196515,free,T/working_cubics.csv
+T_gauged,1,1,15,-1.1436633437461788e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,2,2.1434616593970152e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,3,-3.853706167013298e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,4,1.2743783702582812,free,T/working_cubics.csv
+T_gauged,1,2,5,0.3127373355493255,free,T/working_cubics.csv
+T_gauged,1,2,6,-1.355303894609026e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,7,0.04439035567155872,free,T/working_cubics.csv
+T_gauged,1,2,8,-4.8296354613564473e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,9,-8.966747394950007e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,10,1.2615179808350668e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,11,0.054764006467532704,free,T/working_cubics.csv
+T_gauged,1,2,12,0.05467840930927562,free,T/working_cubics.csv
+T_gauged,1,2,13,1.878756065944177e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,14,4.8468591217312716e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,2,15,0.04984993990556142,free,T/working_cubics.csv
+T_gauged,1,3,3,-4.2790389352888033e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,3,4,0.5816425365048549,free,T/working_cubics.csv
+T_gauged,1,3,5,0.6471878150511247,free,T/working_cubics.csv
+T_gauged,1,3,6,-3.203439948920808e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,3,7,-0.0013974771726513408,free,T/working_cubics.csv
+T_gauged,1,3,8,-6.913972646312078e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,3,9,5.380911638504279e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,3,10,3.2197459473668735e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,3,11,0.14179683284248196,free,T/working_cubics.csv
+T_gauged,1,3,12,-0.036209394744887324,free,T/working_cubics.csv
+T_gauged,1,3,13,8.020552899767112e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,3,14,1.9111545266999403e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,3,15,0.00718087630579699,free,T/working_cubics.csv
+T_gauged,1,4,4,2.737861665007986e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,4,5,4.952026521065745e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,4,6,1.0189892854141724,free,T/working_cubics.csv
+T_gauged,1,4,7,1.566193318979689e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,4,8,0.1154946065564244,free,T/working_cubics.csv
+T_gauged,1,4,9,0.17502522484421218,free,T/working_cubics.csv
+T_gauged,1,4,10,0.027556618557574988,free,T/working_cubics.csv
+T_gauged,1,4,11,-5.882591772000665e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,4,12,1.7055257532246333e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,4,13,0.016019383940655333,free,T/working_cubics.csv
+T_gauged,1,4,14,0.046502962091216724,free,T/working_cubics.csv
+T_gauged,1,4,15,-2.235611059611003e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,5,5,9.941877607005283e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,5,6,1.059699969013645,free,T/working_cubics.csv
+T_gauged,1,5,7,3.404641663909955e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,5,8,0.43680535912451846,free,T/working_cubics.csv
+T_gauged,1,5,9,-0.03959329311699741,free,T/working_cubics.csv
+T_gauged,1,5,10,0.1504376110993013,free,T/working_cubics.csv
+T_gauged,1,5,11,-3.065093716354446e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,5,12,6.022917067502145e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,5,13,0.011752403171532283,free,T/working_cubics.csv
+T_gauged,1,5,14,0.008781587879167722,free,T/working_cubics.csv
+T_gauged,1,5,15,-1.5630339038962752e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,6,6,-9.744476836414312e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,6,7,0.6604689277331502,free,T/working_cubics.csv
+T_gauged,1,6,8,-2.5565898757577345e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,6,9,1.4502421730047412e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,6,10,8.619750003818613e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,6,11,0.06296602038472372,free,T/working_cubics.csv
+T_gauged,1,6,12,0.12659041851438332,free,T/working_cubics.csv
+T_gauged,1,6,13,-7.140031378793985e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,6,14,-4.2842715642849336e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,6,15,-0.0006177367681840379,free,T/working_cubics.csv
+T_gauged,1,7,7,1.7797312213474948e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,7,8,1.0274462008783785,free,T/working_cubics.csv
+T_gauged,1,7,9,0.5035065179654628,free,T/working_cubics.csv
+T_gauged,1,7,10,0.44066747130277417,free,T/working_cubics.csv
+T_gauged,1,7,11,-9.301759567539314e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,7,12,9.9829020319513e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,7,13,0.04220934452894927,free,T/working_cubics.csv
+T_gauged,1,7,14,0.009136433956252438,free,T/working_cubics.csv
+T_gauged,1,7,15,-6.6358021713635255e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,8,8,-2.112175954450384e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,8,9,-6.009149489860374e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,8,10,1.7734569705073786e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,8,11,0.7854274392948789,free,T/working_cubics.csv
+T_gauged,1,8,12,0.16249465713208514,free,T/working_cubics.csv
+T_gauged,1,8,13,-1.1913128365337803e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,8,14,-3.406404133444928e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,8,15,-0.003751145525298954,free,T/working_cubics.csv
+T_gauged,1,9,9,-1.7094991958090616e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,9,10,1.1956661595149837e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,9,11,0.5211667603812228,free,T/working_cubics.csv
+T_gauged,1,9,12,0.5731070415556979,free,T/working_cubics.csv
+T_gauged,1,9,13,-2.871172302835001e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,9,14,1.3538023505592246e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,9,15,0.2217053454095087,free,T/working_cubics.csv
+T_gauged,1,10,10,3.787907764381126e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,10,11,0.8239098980132012,free,T/working_cubics.csv
+T_gauged,1,10,12,0.7343032730098268,free,T/working_cubics.csv
+T_gauged,1,10,13,1.737422960343194e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,10,14,1.0044166115704634e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,10,15,0.25090859541538174,free,T/working_cubics.csv
+T_gauged,1,11,11,-3.754602000868874e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,11,12,-1.6502961969454654e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,11,13,0.7674071763598963,free,T/working_cubics.csv
+T_gauged,1,11,14,0.4272037649054248,free,T/working_cubics.csv
+T_gauged,1,11,15,-6.137974698339985e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,12,12,9.500244495531675e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,12,13,0.0063074616624494186,free,T/working_cubics.csv
+T_gauged,1,12,14,0.6430580321139124,free,T/working_cubics.csv
+T_gauged,1,12,15,-1.9523486249342262e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,13,13,1.909869872328597e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,13,14,4.6589759742199126e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,13,15,0.5262929533508421,free,T/working_cubics.csv
+T_gauged,1,14,14,1.4159696062883221e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,1,14,15,0.8169529220624284,free,T/working_cubics.csv
+T_gauged,1,15,15,-1.1203846571838562e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,2,2,1.5580412799845063,free,T/working_cubics.csv
+T_gauged,2,2,3,1.1089794019063959,free,T/working_cubics.csv
+T_gauged,2,2,4,2.9421990461445053e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,2,5,4.287219617899857e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,2,6,0.8833776512723934,free,T/working_cubics.csv
+T_gauged,2,2,7,2.076611973199464e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,2,8,0.055015903231935025,free,T/working_cubics.csv
+T_gauged,2,2,9,0.10060182033823192,free,T/working_cubics.csv
+T_gauged,2,2,10,0.1330358112192638,free,T/working_cubics.csv
+T_gauged,2,2,11,-3.025788029622046e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,2,12,2.734113335459957e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,2,13,0.01952444830952935,free,T/working_cubics.csv
+T_gauged,2,2,14,0.08466249917688252,free,T/working_cubics.csv
+T_gauged,2,2,15,-3.7347218515917386e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,3,3,0.039933982342759924,free,T/working_cubics.csv
+T_gauged,2,3,4,-3.0858584602326996e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,3,5,2.297185720423588e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,3,6,0.5689851549913683,free,T/working_cubics.csv
+T_gauged,2,3,7,2.6299833253208365e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,3,8,0.31376451221480756,free,T/working_cubics.csv
+T_gauged,2,3,9,0.02167611729589354,free,T/working_cubics.csv
+T_gauged,2,3,10,-0.021866560557449198,free,T/working_cubics.csv
+T_gauged,2,3,11,4.594525089655175e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,3,12,2.743439672017637e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,3,13,0.1237450566793614,free,T/working_cubics.csv
+T_gauged,2,3,14,0.04055299750812447,free,T/working_cubics.csv
+T_gauged,2,3,15,-4.319508308961273e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,4,4,0.8862059841537185,free,T/working_cubics.csv
+T_gauged,2,4,5,1.2191936491328763,free,T/working_cubics.csv
+T_gauged,2,4,6,-5.434550283622309e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,4,7,0.335029005477882,free,T/working_cubics.csv
+T_gauged,2,4,8,-1.8687826222179757e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,4,9,-2.4592562263221245e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,4,10,4.01099449244996e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,4,11,0.17357419249575992,free,T/working_cubics.csv
+T_gauged,2,4,12,0.16042277460058574,free,T/working_cubics.csv
+T_gauged,2,4,13,2.0784732650941185e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,4,14,8.841259721861996e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,4,15,0.05231873884059101,free,T/working_cubics.csv
+T_gauged,2,5,5,0.2707052235721192,free,T/working_cubics.csv
+T_gauged,2,5,6,3.572406006756259e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,5,7,0.7094103947790865,free,T/working_cubics.csv
+T_gauged,2,5,8,2.4578845594072905e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,5,9,1.0067452033020153e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,5,10,8.85218931018279e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,5,11,0.3239620181484099,free,T/working_cubics.csv
+T_gauged,2,5,12,-0.027815887212351346,free,T/working_cubics.csv
+T_gauged,2,5,13,3.629403878944262e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,5,14,1.1703950243969263e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,5,15,0.035684560560616904,free,T/working_cubics.csv
+T_gauged,2,6,6,1.0222213681587011,free,T/working_cubics.csv
+T_gauged,2,6,7,-2.6959978808227706e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,6,8,0.6771264948491159,free,T/working_cubics.csv
+T_gauged,2,6,9,0.21459101320784618,free,T/working_cubics.csv
+T_gauged,2,6,10,0.2814253006670163,free,T/working_cubics.csv
+T_gauged,2,6,11,-7.794237047684564e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,6,12,1.844370166103611e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,6,13,0.0664493316210532,free,T/working_cubics.csv
+T_gauged,2,6,14,0.020691410865552044,free,T/working_cubics.csv
+T_gauged,2,6,15,-1.8278024488422205e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,7,7,0.6432967403443558,free,T/working_cubics.csv
+T_gauged,2,7,8,-3.356965456326826e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,7,9,3.8370026580713604e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,7,10,1.6561235463022953e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,7,11,0.6870821452704956,free,T/working_cubics.csv
+T_gauged,2,7,12,0.6096722830978897,free,T/working_cubics.csv
+T_gauged,2,7,13,-1.3437797657229962e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,7,14,1.9209422213287253e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,7,15,0.022227996430924872,free,T/working_cubics.csv
+T_gauged,2,8,8,0.5023242772381319,free,T/working_cubics.csv
+T_gauged,2,8,9,0.7156395219217204,free,T/working_cubics.csv
+T_gauged,2,8,10,0.7160956897099646,free,T/working_cubics.csv
+T_gauged,2,8,11,-1.7074106316191185e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,8,12,-4.696396169882929e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,8,13,0.22780710787182443,free,T/working_cubics.csv
+T_gauged,2,8,14,0.18349284469012964,free,T/working_cubics.csv
+T_gauged,2,8,15,-1.9698081928178686e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,9,9,-0.27051267561134545,free,T/working_cubics.csv
+T_gauged,2,9,10,0.7016931648483455,free,T/working_cubics.csv
+T_gauged,2,9,11,-1.599716451773181e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,9,12,-1.2779888196812656e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,9,13,0.14154710865036824,free,T/working_cubics.csv
+T_gauged,2,9,14,0.5588835952004545,free,T/working_cubics.csv
+T_gauged,2,9,15,-3.868877554031184e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,10,10,0.252939940285694,free,T/working_cubics.csv
+T_gauged,2,10,11,1.5855642971562585e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,10,12,1.625130954379066e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,10,13,0.5537258046082475,free,T/working_cubics.csv
+T_gauged,2,10,14,0.5245798605565052,free,T/working_cubics.csv
+T_gauged,2,10,15,1.378892782971913e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,11,11,0.9383326851948128,free,T/working_cubics.csv
+T_gauged,2,11,12,0.6955954058429941,free,T/working_cubics.csv
+T_gauged,2,11,13,-1.2726361510004549e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,11,14,-1.1401503433452537e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,11,15,0.6193167978118418,free,T/working_cubics.csv
+T_gauged,2,12,12,0.1488717461360063,free,T/working_cubics.csv
+T_gauged,2,12,13,2.626106631657559e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,12,14,6.63486510212105e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,12,15,0.5392094518804995,free,T/working_cubics.csv
+T_gauged,2,13,13,0.24033898383627608,free,T/working_cubics.csv
+T_gauged,2,13,14,0.48194188516733105,free,T/working_cubics.csv
+T_gauged,2,13,15,-4.618011866096251e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,14,14,0.20320078667679994,free,T/working_cubics.csv
+T_gauged,2,14,15,3.684531966223651e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,2,15,15,0.4803463184409216,free,T/working_cubics.csv
+T_gauged,3,3,3,-0.1331871518242275,free,T/working_cubics.csv
+T_gauged,3,3,4,-5.099649949208403e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,3,5,3.767584795824063e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,3,6,0.8101571459996036,free,T/working_cubics.csv
+T_gauged,3,3,7,-7.113001128106816e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,3,8,-0.2427618991430244,free,T/working_cubics.csv
+T_gauged,3,3,9,0.05973717491341698,free,T/working_cubics.csv
+T_gauged,3,3,10,0.3928242527609167,free,T/working_cubics.csv
+T_gauged,3,3,11,-9.016306978632274e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,3,12,1.1598498772526816e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,3,13,0.032751589944839184,free,T/working_cubics.csv
+T_gauged,3,3,14,-0.05941918473121879,free,T/working_cubics.csv
+T_gauged,3,3,15,-5.3285524207521085e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,4,4,0.8954637572216898,free,T/working_cubics.csv
+T_gauged,3,4,5,-0.12317968613904029,free,T/working_cubics.csv
+T_gauged,3,4,6,5.504711741191938e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,4,7,0.5387404096293952,free,T/working_cubics.csv
+T_gauged,3,4,8,-7.508336634005913e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,4,9,-7.082409857699986e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,4,10,2.6113196484563017e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,4,11,0.10770912086522813,free,T/working_cubics.csv
+T_gauged,3,4,12,0.06492706942483788,free,T/working_cubics.csv
+T_gauged,3,4,13,-8.037734065504918e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,4,14,-1.2729270551835511e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,4,15,0.1048524181186233,free,T/working_cubics.csv
+T_gauged,3,5,5,0.6699618919506015,free,T/working_cubics.csv
+T_gauged,3,5,6,-3.5615946230577393e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,5,7,0.10730526529553767,free,T/working_cubics.csv
+T_gauged,3,5,8,1.742572146713882e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,5,9,1.436538242136071e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,5,10,3.2723338259755467e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,5,11,0.11264954813351218,free,T/working_cubics.csv
+T_gauged,3,5,12,0.4639688334026985,free,T/working_cubics.csv
+T_gauged,3,5,13,-7.762851992863839e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,5,14,9.716099997343703e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,5,15,-0.025293166007013777,free,T/working_cubics.csv
+T_gauged,3,6,6,-0.08302082536643203,free,T/working_cubics.csv
+T_gauged,3,6,7,-2.2812559062230797e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,6,8,0.42368142440566603,free,T/working_cubics.csv
+T_gauged,3,6,9,0.3596177459903373,free,T/working_cubics.csv
+T_gauged,3,6,10,0.16210393213791566,free,T/working_cubics.csv
+T_gauged,3,6,11,-4.356537890793661e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,6,12,-2.295867855881192e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,6,13,-0.12873847759057,free,T/working_cubics.csv
+T_gauged,3,6,14,0.20324869643824664,free,T/working_cubics.csv
+T_gauged,3,6,15,3.4813003212898733e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,7,7,-0.05611826013359588,free,T/working_cubics.csv
+T_gauged,3,7,8,-4.222874687161598e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,7,9,-1.682790395471715e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,7,10,1.6784638034450974e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,7,11,0.7325856308761882,free,T/working_cubics.csv
+T_gauged,3,7,12,-0.13828091433093667,free,T/working_cubics.csv
+T_gauged,3,7,13,5.823078227801778e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,7,14,9.758881551345306e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,7,15,0.21587532742650964,free,T/working_cubics.csv
+T_gauged,3,8,8,0.23692243632810372,free,T/working_cubics.csv
+T_gauged,3,8,9,-0.21435392547720386,free,T/working_cubics.csv
+T_gauged,3,8,10,0.3330698232379506,free,T/working_cubics.csv
+T_gauged,3,8,11,-8.397318333458044e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,8,12,1.861219465529187e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,8,13,0.5151232561246877,free,T/working_cubics.csv
+T_gauged,3,8,14,0.18561531544254764,free,T/working_cubics.csv
+T_gauged,3,8,15,-5.841992482961767e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,9,9,0.7534944465488467,free,T/working_cubics.csv
+T_gauged,3,9,10,0.019718068475865894,free,T/working_cubics.csv
+T_gauged,3,9,11,-8.181645475328757e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,9,12,3.2429521733499346e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,9,13,0.48490439922858153,free,T/working_cubics.csv
+T_gauged,3,9,14,-0.18810421263933874,free,T/working_cubics.csv
+T_gauged,3,9,15,-4.229321195251244e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,10,10,0.25588837433219075,free,T/working_cubics.csv
+T_gauged,3,10,11,-7.053426351251342e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,10,12,7.899255079175086e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,10,13,-0.09868733130242127,free,T/working_cubics.csv
+T_gauged,3,10,14,0.4825434688165644,free,T/working_cubics.csv
+T_gauged,3,10,15,7.228344434905577e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,11,11,-0.054572966428217205,free,T/working_cubics.csv
+T_gauged,3,11,12,0.35201861452081945,free,T/working_cubics.csv
+T_gauged,3,11,13,2.242639173763011e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,11,14,-1.087557963053541e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,11,15,0.3334139673819399,free,T/working_cubics.csv
+T_gauged,3,12,12,0.3229005143287629,free,T/working_cubics.csv
+T_gauged,3,12,13,-3.6580729292853413e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,12,14,1.2494146037807822e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,12,15,0.19409085342915558,free,T/working_cubics.csv
+T_gauged,3,13,13,-0.3938237230162061,free,T/working_cubics.csv
+T_gauged,3,13,14,0.05270644455273251,free,T/working_cubics.csv
+T_gauged,3,13,15,1.488765715628888e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,14,14,0.25624594520243243,free,T/working_cubics.csv
+T_gauged,3,14,15,-3.756624648807572e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,3,15,15,0.05964045838573939,free,T/working_cubics.csv
+T_gauged,4,4,4,6.619234931585438e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,4,5,3.0342237749956603e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,4,6,0.676319680774047,free,T/working_cubics.csv
+T_gauged,4,4,7,6.882609301749117e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,4,8,0.6058563671135695,free,T/working_cubics.csv
+T_gauged,4,4,9,-0.05732248997336716,free,T/working_cubics.csv
+T_gauged,4,4,10,0.4190166845681824,free,T/working_cubics.csv
+T_gauged,4,4,11,-9.414239354143793e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,4,12,3.2795228387076034e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,4,13,0.08121174036849318,free,T/working_cubics.csv
+T_gauged,4,4,14,0.15041031573769303,free,T/working_cubics.csv
+T_gauged,4,4,15,-3.759806588747008e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,5,5,2.533324338187641e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,5,6,0.25456531647974995,free,T/working_cubics.csv
+T_gauged,4,5,7,2.461257051950305e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,5,8,0.4013783489883043,free,T/working_cubics.csv
+T_gauged,4,5,9,0.6207278321047016,free,T/working_cubics.csv
+T_gauged,4,5,10,0.1651197083591383,free,T/working_cubics.csv
+T_gauged,4,5,11,-6.196508820312093e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,5,12,1.3079829193113824e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,5,13,0.2650319734093238,free,T/working_cubics.csv
+T_gauged,4,5,14,0.04052255847750891,free,T/working_cubics.csv
+T_gauged,4,5,15,4.631021355506435e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,6,6,-2.3380051660716922e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,6,7,0.4344270284787394,free,T/working_cubics.csv
+T_gauged,4,6,8,-2.309194858444729e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,6,9,-2.806349895628261e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,6,10,1.4883562707110235e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,6,11,0.6774324962556065,free,T/working_cubics.csv
+T_gauged,4,6,12,0.22157345779002896,free,T/working_cubics.csv
+T_gauged,4,6,13,-1.2802447003793634e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,6,14,1.3879654789036254e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,6,15,0.10156211322837191,free,T/working_cubics.csv
+T_gauged,4,7,7,-2.3956121644235674e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,7,8,0.049256929684903604,free,T/working_cubics.csv
+T_gauged,4,7,9,0.21334382585740685,free,T/working_cubics.csv
+T_gauged,4,7,10,0.6334398201426409,free,T/working_cubics.csv
+T_gauged,4,7,11,-1.4050083355472775e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,7,12,7.546021918574351e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,7,13,0.30846070264091807,free,T/working_cubics.csv
+T_gauged,4,7,14,0.5094519267752987,free,T/working_cubics.csv
+T_gauged,4,7,15,-1.1402165849226877e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,8,8,-8.090028372540905e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,8,9,-4.21488347708653e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,8,10,8.073076741018719e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,8,11,0.38226729556397215,free,T/working_cubics.csv
+T_gauged,4,8,12,0.7879558534421803,free,T/working_cubics.csv
+T_gauged,4,8,13,-2.9300013650275535e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,8,14,-1.2199409092120038e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,8,15,0.3672412275591763,free,T/working_cubics.csv
+T_gauged,4,9,9,2.7781199080975115e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,9,10,1.0153110417869361e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,9,11,0.44871312113904593,free,T/working_cubics.csv
+T_gauged,4,9,12,0.032729599293043345,free,T/working_cubics.csv
+T_gauged,4,9,13,1.2500177290801825e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,9,14,2.2595025303149803e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,9,15,0.24742719097492408,free,T/working_cubics.csv
+T_gauged,4,10,10,2.022484359773213e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,10,11,0.43274195097852836,free,T/working_cubics.csv
+T_gauged,4,10,12,-0.049767819757999904,free,T/working_cubics.csv
+T_gauged,4,10,13,1.2439276191537172e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,10,14,1.4302440019082112e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,10,15,0.658097520512346,free,T/working_cubics.csv
+T_gauged,4,11,11,-1.9786815886682816e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,11,12,1.377817101476583e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,11,13,0.047196731713485554,free,T/working_cubics.csv
+T_gauged,4,11,14,0.5975732341893462,free,T/working_cubics.csv
+T_gauged,4,11,15,-1.5306975727178635e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,12,12,4.797556210485508e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,12,13,0.6477214590261409,free,T/working_cubics.csv
+T_gauged,4,12,14,-0.006638258083175449,free,T/working_cubics.csv
+T_gauged,4,12,15,1.1005735726073245e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,13,13,-4.5251056341264883e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,13,14,1.4776331089739714e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,13,15,0.12944287607454774,free,T/working_cubics.csv
+T_gauged,4,14,14,9.957067424983545e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,4,14,15,0.02264414930956063,free,T/working_cubics.csv
+T_gauged,4,15,15,-2.1433625971372694e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,5,5,-3.582786249989705e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,5,6,-0.014728468141658064,free,T/working_cubics.csv
+T_gauged,5,5,7,8.016421792702565e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,5,8,0.055236079636728226,free,T/working_cubics.csv
+T_gauged,5,5,9,-0.07054793370748413,free,T/working_cubics.csv
+T_gauged,5,5,10,0.6715635112104195,free,T/working_cubics.csv
+T_gauged,5,5,11,-1.0355143867005885e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,5,12,4.114348720598987e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,5,13,-0.025205988505617897,free,T/working_cubics.csv
+T_gauged,5,5,14,0.5130160679741284,free,T/working_cubics.csv
+T_gauged,5,5,15,2.717767350392356e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,6,6,7.037214867234815e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,6,7,0.02300638022639388,free,T/working_cubics.csv
+T_gauged,5,6,8,-8.08916769628632e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,6,9,1.5220944584033442e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,6,10,1.1919588482822406e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,6,11,0.534955663173986,free,T/working_cubics.csv
+T_gauged,5,6,12,0.44745103641823686,free,T/working_cubics.csv
+T_gauged,5,6,13,2.973952880331919e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,6,14,-3.3514897114713815e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,6,15,0.3358035624257326,free,T/working_cubics.csv
+T_gauged,5,7,7,7.47342996018166e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,7,8,0.02388365400918511,free,T/working_cubics.csv
+T_gauged,5,7,9,0.12910750570774862,free,T/working_cubics.csv
+T_gauged,5,7,10,-0.05146522912247564,free,T/working_cubics.csv
+T_gauged,5,7,11,1.8424450412032366e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,7,12,1.5072996109588674e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,7,13,0.5753762958369846,free,T/working_cubics.csv
+T_gauged,5,7,14,0.35899965201831735,free,T/working_cubics.csv
+T_gauged,5,7,15,3.82763180395287e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,8,8,-8.997337942093921e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,8,9,6.167877124371367e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,8,10,5.997060003803945e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,8,11,0.24697396240156613,free,T/working_cubics.csv
+T_gauged,5,8,12,-0.07504522493432714,free,T/working_cubics.csv
+T_gauged,5,8,13,-3.5176848412675136e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,8,14,3.3802539183044503e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,8,15,0.5986008820086826,free,T/working_cubics.csv
+T_gauged,5,9,9,7.41413766595028e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,9,10,2.242739215884041e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,9,11,0.0992544526381712,free,T/working_cubics.csv
+T_gauged,5,9,12,0.020727252002315708,free,T/working_cubics.csv
+T_gauged,5,9,13,5.597891127078225e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,9,14,4.3800337393850635e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,9,15,0.3150647867553975,free,T/working_cubics.csv
+T_gauged,5,10,10,7.599051112397472e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,10,11,0.1356489603186462,free,T/working_cubics.csv
+T_gauged,5,10,12,0.3265356415356303,free,T/working_cubics.csv
+T_gauged,5,10,13,2.23838634750707e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,10,14,2.363687377348323e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,10,15,-0.04456105636919194,free,T/working_cubics.csv
+T_gauged,5,11,11,-4.940192729380681e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,11,12,-6.6199891009617974e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,11,13,-0.031473361517945594,free,T/working_cubics.csv
+T_gauged,5,11,14,0.10030162113085635,free,T/working_cubics.csv
+T_gauged,5,11,15,2.2654463963411274e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,12,12,-2.0895302612393076e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,12,13,0.0071563141190033215,free,T/working_cubics.csv
+T_gauged,5,12,14,0.1497049669186755,free,T/working_cubics.csv
+T_gauged,5,12,15,-2.212710341625358e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,13,13,2.745933148558429e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,13,14,6.842862031626906e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,13,15,0.0018204592701539886,free,T/working_cubics.csv
+T_gauged,5,14,14,1.4960310046691237e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,5,14,15,0.02067177849217626,free,T/working_cubics.csv
+T_gauged,5,15,15,1.9136022641951659e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,6,6,0.11041319296044304,free,T/working_cubics.csv
+T_gauged,6,6,7,-2.7581914797830815e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,6,8,0.04997192984202766,free,T/working_cubics.csv
+T_gauged,6,6,9,0.26682859826181166,free,T/working_cubics.csv
+T_gauged,6,6,10,0.6028662146507848,free,T/working_cubics.csv
+T_gauged,6,6,11,-1.8805669824283825e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,6,12,-3.875503806605231e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,6,13,0.6288041063962173,free,T/working_cubics.csv
+T_gauged,6,6,14,0.37515705109107506,free,T/working_cubics.csv
+T_gauged,6,6,15,-3.4256419141723937e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,7,7,-0.00941061490883662,free,T/working_cubics.csv
+T_gauged,6,7,8,-4.9648515200157635e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,7,9,-4.5497322531249184e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,7,10,2.517684558486479e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,7,11,0.10454554490301778,free,T/working_cubics.csv
+T_gauged,6,7,12,0.31292469176668436,free,T/working_cubics.csv
+T_gauged,6,7,13,-2.623646890803144e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,7,14,-3.480515434884085e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,7,15,0.7536885220243974,free,T/working_cubics.csv
+T_gauged,6,8,8,0.010207834370400092,free,T/working_cubics.csv
+T_gauged,6,8,9,0.16594749360730157,free,T/working_cubics.csv
+T_gauged,6,8,10,0.05279510981525675,free,T/working_cubics.csv
+T_gauged,6,8,11,-2.4839605203755547e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,8,12,2.92414144416486e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,8,13,0.06900732016017151,free,T/working_cubics.csv
+T_gauged,6,8,14,0.7052899470782666,free,T/working_cubics.csv
+T_gauged,6,8,15,-3.90415526704473e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,9,9,0.16063869776616133,free,T/working_cubics.csv
+T_gauged,6,9,10,-0.04941762675922592,free,T/working_cubics.csv
+T_gauged,6,9,11,6.931713786838212e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,9,12,3.043237610583169e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,9,13,0.14289811501867886,free,T/working_cubics.csv
+T_gauged,6,9,14,0.0873031512938003,free,T/working_cubics.csv
+T_gauged,6,9,15,-1.5555943744594454e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,10,10,0.37753811893833095,free,T/working_cubics.csv
+T_gauged,6,10,11,-3.6381216343108453e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,10,12,2.916085290898827e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,10,13,0.17813874313634434,free,T/working_cubics.csv
+T_gauged,6,10,14,-0.062097212585297205,free,T/working_cubics.csv
+T_gauged,6,10,15,5.995664433639215e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,11,11,0.24303215591162458,free,T/working_cubics.csv
+T_gauged,6,11,12,0.18609499149100697,free,T/working_cubics.csv
+T_gauged,6,11,13,-3.855122025945986e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,11,14,1.2057466327021534e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,11,15,0.2482768048511472,free,T/working_cubics.csv
+T_gauged,6,12,12,-0.08031602313235063,free,T/working_cubics.csv
+T_gauged,6,12,13,-1.0704979348118015e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,12,14,-6.380222266535725e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,12,15,0.012916001091711909,free,T/working_cubics.csv
+T_gauged,6,13,13,0.04165522107489086,free,T/working_cubics.csv
+T_gauged,6,13,14,0.05477588682468761,free,T/working_cubics.csv
+T_gauged,6,13,15,-8.494274317880101e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,14,14,0.03564621263714761,free,T/working_cubics.csv
+T_gauged,6,14,15,-9.403571075845243e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,6,15,15,0.004886996845933907,free,T/working_cubics.csv
+T_gauged,7,7,7,3.485433124688475e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,7,8,0.0009200401034981311,free,T/working_cubics.csv
+T_gauged,7,7,9,0.011975628618027867,free,T/working_cubics.csv
+T_gauged,7,7,10,0.08260926570001371,free,T/working_cubics.csv
+T_gauged,7,7,11,-1.86706096653706e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,7,12,2.564055187486318e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,7,13,-0.13796925662343917,free,T/working_cubics.csv
+T_gauged,7,7,14,0.3064221277551177,free,T/working_cubics.csv
+T_gauged,7,7,15,4.7663589183132926e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,8,8,-4.211966180599042e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,8,9,9.759381983813901e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,8,10,9.654359268318732e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,8,11,0.04382834268334328,free,T/working_cubics.csv
+T_gauged,7,8,12,0.011505621926944154,free,T/working_cubics.csv
+T_gauged,7,8,13,3.801377302454922e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,8,14,-1.3586232600179345e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,8,15,0.4445790643225164,free,T/working_cubics.csv
+T_gauged,7,9,9,-2.2894591403094928e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,9,10,-1.6591854658310723e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,9,11,-0.001565308648224795,free,T/working_cubics.csv
+T_gauged,7,9,12,0.2059965293987955,free,T/working_cubics.csv
+T_gauged,7,9,13,1.7106424971338388e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,9,14,5.67870128871834e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,9,15,0.013612604523280267,free,T/working_cubics.csv
+T_gauged,7,10,10,3.4415076511373683e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,10,11,0.06586269758098455,free,T/working_cubics.csv
+T_gauged,7,10,12,0.10459677643545993,free,T/working_cubics.csv
+T_gauged,7,10,13,5.3934690920414345e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,10,14,3.4150833566645714e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,10,15,0.10266443446070408,free,T/working_cubics.csv
+T_gauged,7,11,11,-2.8468948463929068e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,11,12,-2.28925056478634e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,11,13,0.24015260340214437,free,T/working_cubics.csv
+T_gauged,7,11,14,0.15867829449852697,free,T/working_cubics.csv
+T_gauged,7,11,15,-2.513561443590316e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,12,12,4.894680898893951e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,12,13,-0.026955504008230904,free,T/working_cubics.csv
+T_gauged,7,12,14,-0.05653238162752192,free,T/working_cubics.csv
+T_gauged,7,12,15,3.265479903197242e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,13,13,-1.0189371831319123e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,13,14,2.953735244839941e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,13,15,0.026814405600729854,free,T/working_cubics.csv
+T_gauged,7,14,14,1.812584696550031e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,7,14,15,0.005553391070898966,free,T/working_cubics.csv
+T_gauged,7,15,15,-7.438394464658048e-09,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,8,8,-0.02287426144124583,free,T/working_cubics.csv
+T_gauged,8,8,9,0.016704067684905146,free,T/working_cubics.csv
+T_gauged,8,8,10,0.09323918747835823,free,T/working_cubics.csv
+T_gauged,8,8,11,-2.287566068199133e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,8,12,1.7440081841066786e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,8,13,0.3264639837673987,free,T/working_cubics.csv
+T_gauged,8,8,14,-0.08725540299643034,free,T/working_cubics.csv
+T_gauged,8,8,15,-9.424251950192087e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,9,9,-0.12876543414557462,free,T/working_cubics.csv
+T_gauged,8,9,10,0.08104728248651873,free,T/working_cubics.csv
+T_gauged,8,9,11,-1.909331319960765e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,9,12,-2.948732244701475e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,9,13,0.03266946534826872,free,T/working_cubics.csv
+T_gauged,8,9,14,0.37189491337136543,free,T/working_cubics.csv
+T_gauged,8,9,15,-5.702724785780397e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,10,10,0.05269166125077035,free,T/working_cubics.csv
+T_gauged,8,10,11,4.362511344731086e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,10,12,4.83860858404646e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,10,13,0.08627722212707103,free,T/working_cubics.csv
+T_gauged,8,10,14,0.1430675530783876,free,T/working_cubics.csv
+T_gauged,8,10,15,1.9372268407863136e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,11,11,0.24768103668989294,free,T/working_cubics.csv
+T_gauged,8,11,12,0.027196920622076997,free,T/working_cubics.csv
+T_gauged,8,11,13,-2.1813739566834844e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,11,14,-3.416884349051225e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,11,15,0.0869447919120979,free,T/working_cubics.csv
+T_gauged,8,12,12,0.20707157975376236,free,T/working_cubics.csv
+T_gauged,8,12,13,-1.1924902823262564e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,12,14,2.352780954033037e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,12,15,0.1884914555654409,free,T/working_cubics.csv
+T_gauged,8,13,13,-0.11731768219233903,free,T/working_cubics.csv
+T_gauged,8,13,14,0.030812580321179436,free,T/working_cubics.csv
+T_gauged,8,13,15,3.9895639833720325e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,14,14,-0.02163667595760355,free,T/working_cubics.csv
+T_gauged,8,14,15,1.1187616590499312e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,8,15,15,0.015111680572171911,free,T/working_cubics.csv
+T_gauged,9,9,9,-1.9918079021531033e-05,free,T/working_cubics.csv
+T_gauged,9,9,10,0.3826811114972867,free,T/working_cubics.csv
+T_gauged,9,9,11,-8.830414993566551e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,9,12,-1.0367120987769552e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,9,13,0.006388259366489677,free,T/working_cubics.csv
+T_gauged,9,9,14,0.01891079969238754,free,T/working_cubics.csv
+T_gauged,9,9,15,9.040721991750339e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,10,10,0.12566435341529203,free,T/working_cubics.csv
+T_gauged,9,10,11,-2.3359461567902807e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,10,12,5.407389754062795e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,10,13,0.00945575786680726,free,T/working_cubics.csv
+T_gauged,9,10,14,-0.039392834127448005,free,T/working_cubics.csv
+T_gauged,9,10,15,1.0587879706351513e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,11,11,0.12095270133739362,free,T/working_cubics.csv
+T_gauged,9,11,12,0.2340920319503167,free,T/working_cubics.csv
+T_gauged,9,11,13,-2.537769340391083e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,11,14,1.0292046919003638e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,11,15,0.4562220123039203,free,T/working_cubics.csv
+T_gauged,9,12,12,0.0055115756304337914,free,T/working_cubics.csv
+T_gauged,9,12,13,5.6797677093319e-08,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,12,14,1.3658719316257155e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,12,15,0.13158067467626655,free,T/working_cubics.csv
+T_gauged,9,13,13,0.013404664743459718,free,T/working_cubics.csv
+T_gauged,9,13,14,0.4804272522276084,free,T/working_cubics.csv
+T_gauged,9,13,15,-5.824748686373726e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,14,14,0.1136666574736435,free,T/working_cubics.csv
+T_gauged,9,14,15,-1.238286966733502e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,9,15,15,-0.05023612120250554,free,T/working_cubics.csv
+T_gauged,10,10,10,-0.016400096174664123,free,T/working_cubics.csv
+T_gauged,10,10,11,2.1013754877128437e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,10,12,-1.2465120169986716e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,10,13,0.1642911294833437,free,T/working_cubics.csv
+T_gauged,10,10,14,0.7347063971044681,free,T/working_cubics.csv
+T_gauged,10,10,15,2.571613265466261e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,11,11,0.4589321046988598,free,T/working_cubics.csv
+T_gauged,10,11,12,-0.028758020973112006,free,T/working_cubics.csv
+T_gauged,10,11,13,6.72736150886492e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,11,14,-1.285086004908075e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,11,15,0.5747796627451641,free,T/working_cubics.csv
+T_gauged,10,12,12,0.6237625393719242,free,T/working_cubics.csv
+T_gauged,10,12,13,5.4578880801194035e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,12,14,1.4806842924283343e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,12,15,0.24104747254369396,free,T/working_cubics.csv
+T_gauged,10,13,13,0.7316864264869068,free,T/working_cubics.csv
+T_gauged,10,13,14,-0.12048518759877626,free,T/working_cubics.csv
+T_gauged,10,13,15,1.4469552742188378e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,14,14,0.2654123338897761,free,T/working_cubics.csv
+T_gauged,10,14,15,9.528773360762043e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,10,15,15,0.12113383249777936,free,T/working_cubics.csv
+T_gauged,11,11,11,-3.154157944705239e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,11,11,12,1.3218136572737563e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,11,11,13,0.45294418770220696,free,T/working_cubics.csv
+T_gauged,11,11,14,0.14168211373266446,free,T/working_cubics.csv
+T_gauged,11,11,15,-2.6481822557653703e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,11,12,12,-1.3998302663587815e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,11,12,13,0.2342609755409665,free,T/working_cubics.csv
+T_gauged,11,12,14,0.6417753284967551,free,T/working_cubics.csv
+T_gauged,11,12,15,-5.961878930025425e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,11,13,13,-1.7097305606208043e-05,"free, predicted zero",T/working_cubics.csv
+T_gauged,11,13,14,2.6324064993546065e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,11,13,15,0.01803195913589699,free,T/working_cubics.csv
+T_gauged,11,14,14,-5.763290932676506e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,11,14,15,0.44161958276287505,free,T/working_cubics.csv
+T_gauged,11,15,15,-3.6657199819716068e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,12,12,12,-3.372939325721727e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,12,12,13,-0.209530361964526,free,T/working_cubics.csv
+T_gauged,12,12,14,0.15202142248676476,free,T/working_cubics.csv
+T_gauged,12,12,15,3.3823107697291466e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,12,13,13,5.134150527012594e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,12,13,14,3.2444286262371675e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,12,13,15,0.7358966727831403,free,T/working_cubics.csv
+T_gauged,12,14,14,3.7377855459986566e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,12,14,15,0.09276030042528921,free,T/working_cubics.csv
+T_gauged,12,15,15,-7.515847933062568e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,13,13,13,0.38920366071134854,free,T/working_cubics.csv
+T_gauged,13,13,14,0.03680613067447897,free,T/working_cubics.csv
+T_gauged,13,13,15,-3.1188680277549134e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,13,14,14,0.638732284910289,free,T/working_cubics.csv
+T_gauged,13,14,15,4.053640193080125e-07,"free, predicted zero",T/working_cubics.csv
+T_gauged,13,15,15,0.6397263792802892,free,T/working_cubics.csv
+T_gauged,14,14,14,0.7453077047584444,free,T/working_cubics.csv
+T_gauged,14,14,15,1.7568138016329268e-06,"free, predicted zero",T/working_cubics.csv
+T_gauged,14,15,15,1.4062248046479002,free,T/working_cubics.csv
+T_gauged,15,15,15,-1.5055191584907472e-06,"free, predicted zero",T/working_cubics.csv

@@ -6,14 +6,9 @@ import itertools
 import json
 import re
 import xml.etree.ElementTree as ET
-from pathlib import Path
 
-from build_explorer import ROOT, NAMES, outputs, rows
-
-
-def require(ok, message):
-    if not ok:
-        raise ValueError(message)
+from build_explorer import ROOT, outputs, rows
+from check_prl import check_prl, require
 
 
 def digest(p):
@@ -44,14 +39,17 @@ def manifest():
     print(f"Verified {len(records)} data tables against the manifest.")
 
 
-def catalogue():
-    sizes = {r["theory"]: int(r["scalar_count_Delta_lt_2"]) for r in rows("theories")}
-    require(list(sizes) == list(NAMES) and list(sizes.values()) == [11, 13, 13, 13, 15], "Theory list")
-    scalars = rows("relevant_scalars")
+def legacy_catalogue():
+    """Keep the original checks against the five archived calculation keys."""
+    legacy = rows("legacy/theories")
+    sizes = {r["theory"]: int(r["scalar_count_Delta_lt_2"]) for r in legacy}
+    require(len(legacy) == 5 and sizes == {"C117": 11, "C148": 13, "X": 13, "T": 13, "T_gauged": 15},
+            "Legacy theory list")
+    scalars = rows("legacy/relevant_scalars")
     expected = {(k, str(i)) for k, n in sizes.items() for i in range(1, n+1)}
     for table, total in [("relevant_scalars", 65), ("lattice_comparison", 65), ("boundaries", 34),
                          ("spinning_below_3", 58), ("scalar_OPE", 2331)]:
-        records = rows(table)
+        records = rows("legacy/" + table)
         require(len(records) == total and {r["theory"] for r in records} == set(sizes), table)
         if table in ("relevant_scalars", "lattice_comparison"):
             require({(r["theory"], r["i"]) for r in records} == expected, f"Rank mismatch in {table}")
@@ -62,7 +60,7 @@ def catalogue():
     def key(k, r):
         return k, r["i"], r["j"], r["k"]
 
-    tensor = {key(r["theory"], r): r["C"] for r in rows("scalar_OPE")}
+    tensor = {key(r["theory"], r): r["C"] for r in rows("legacy/scalar_OPE")}
     triples = {(k, *t) for k, n in sizes.items() for t in
                itertools.combinations_with_replacement(map(str, range(1, n+1)), 3)}
     require(set(tensor) == triples, "Duplicate or missing triple")
@@ -127,6 +125,33 @@ def examples():
     print("Verified saved inputs and residual indices for both crossing examples.")
 
 
+def explorer():
+    """Verify what a reader actually has in the standalone HTML file."""
+    page = (ROOT / "explorer.html").read_text(encoding="utf-8")
+    match = re.search(r'<script id="data" type="application/json">(.*?)</script>', page, re.S)
+    require(match, "Missing offline explorer data")
+    models = json.loads(match[1])
+    require(list(models) == [f"T{i}" for i in range(1, 18)], "Explorer theory order")
+    for r in rows("theories"):
+        t = r["theory"]
+        model = models[t]
+        require(all(model[k] == v for k, v in r.items()),
+                f"Explorer identifiers for {t}")
+        n = int(r["scalar_count_Delta_lt_2"])
+        count = int(r["boundary_count"] or 0)
+        require(len(model["scalars"]) == n and len(model["ends"]) == count and
+                len(model["pairs"]) == count * (count + 1) // 2, f"Explorer coverage for {t}")
+        require([x["Delta_work"] for x in model["scalars"][:2]] ==
+                [r["scalar_gap"], r["second_scalar"]], f"Explorer scalar order for {t}")
+        require(len(model["cubic"]) == (n * (n + 1) * (n + 2) // 6 if count else 0),
+                f"Explorer coupling coverage for {t}")
+        if not count:
+            require(n + len(model["spin"]) == int(r["primary_count_Delta_lt_2"]),
+                    f"Signed spectrum for {t}")
+    displayed = [{**entry, "theory": t} for t, m in models.items() for entry in m["ends"]]
+    require(displayed == rows("boundaries"), "Explorer boundary labels and fits")
+
+
 def presentation():
     for p in ROOT.rglob("*.md"):
         if ".venv" in p.parts:
@@ -142,12 +167,14 @@ def presentation():
     for p, content in outputs().items():
         require(p.read_text(encoding="utf-8") == content, f"Stale {p.name}. Run python3 tools/build_explorer.py")
     require(len(ET.parse(ROOT / "docs/scalars.svg").findall(".//{*}circle")) == 65, "SVG count")
+    explorer()
     print("Verified local links, Python syntax and both generated views.")
 
 
 if __name__ == "__main__":
     manifest()
-    catalogue()
+    legacy_catalogue()
+    check_prl()
     gauging()
     examples()
     presentation()

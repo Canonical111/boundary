@@ -1,6 +1,6 @@
 # Reproduce the perturbative flow estimates
 
-Run the nominal first branch for C148 and for the five-state parafermion (PF5) and its charge conjugation orbifold. The replay starts with the saved quadratic and cubic beta function coefficients. It solves for the fixed points, evaluates their spectra and integrates the charge along the selected RG trajectories. It checks the results against the [C148 tables](../../data/flows/C148_to_PF5C/) and [PF5 tables](../../data/flows/PF5/).
+The run names use C117 for T1 and C148 for T2. Run the nominal first branch for C148 and for the five-state parafermion (PF5) and its charge conjugation orbifold. The replay starts with the saved quadratic and cubic beta function coefficients. It solves for the fixed points, evaluates their spectra and integrates the charge along the selected RG trajectories. It checks the results against the [C148 tables](../../data/flows/C148_to_PF5C/) and [PF5 tables](../../data/flows/PF5/).
 
 From the repository root, with Python, NumPy and SciPy installed, run
 
@@ -10,10 +10,10 @@ python3 -B methods/flows/replay.py
 
 The recorded environment was Python 3.12 with NumPy 2.5.5 and SciPy 1.18.1. Keep assertions enabled. The comparison uses an absolute tolerance of $10^{-9}$ on the available saved roots, charges and dimensions. This is a numerical replay tolerance. The precision of the physical estimates also depends on the perturbative truncation and the finite renormalization prescription.
 
-| Calculation | Quadratic $c_{\mathrm{IR}}$ | Cubic $c_{\mathrm{IR}}$ | Cubic charge metric quoted in the paper |
+| Calculation | Quadratic $c_{\mathrm{IR}}$ | Cubic $c_{\mathrm{IR}}$ | Cubic charge metric in this replay |
 | --- | ---: | ---: | --- |
-| C148 toward PF5/C | 1.146062402 | 1.146007125 | Linear correction |
-| PF5 and PF5/C toward C117 | 1.106733282 | 1.119257236 | Flat |
+| T2 toward PF5/C | 1.146062402 | 1.146007125 | Linear correction |
+| PF5 and PF5/C toward T1 | 1.106733282 | 1.119257236 | Flat |
 
 The first four C148 branch 1 dimensions differ from the corresponding PF5/C dimensions by at most 0.002804. The PF5/C cubic twist estimates are 0.088110, 0.223645, 0.892195, 1.271891 and 1.876696. The fifth is about 0.184 above the C117 bootstrap value.
 

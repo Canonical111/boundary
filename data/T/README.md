@@ -1,6 +1,8 @@
-# Testing the proposed gauging of T
+# Testing the proposed gauging from T5 to T4
 
-The parent and the candidate orbifold have the same working central charge, $c\simeq1.1713545$. Under the proposed gauging the eight invariant relevant scalars retain their interactions. The five odd scalars of the parent are replaced by seven projected twisted fields. The [working spectra](working_scalars.csv) use `parent` and `orb` for the two theories.
+The parent T5 (`T`) and the candidate orbifold T4 (`T_gauged`) have the same working central charge, $c\simeq1.1713545$. Under the proposed gauging the eight invariant relevant scalars retain their interactions. The five odd scalars of the parent are replaced by seven projected twisted fields. The [working spectra](working_scalars.csv) use `parent` for T5 and `orb` for T4. Both sets of files live in this directory.
+
+In the [boundary catalogue](../boundaries.csv), use `theory,boundary` to find an individual end. Match `orbit` across theories to follow the proposed gauging. For example, the fixed T5 boundary P corresponds to the T4 pair P and R. The 27 fixed boundaries and 23 pairs of T5 give 27 pairs and 23 fixed boundaries of T4. The [annuli](../annuli.csv) use the current theory numbers.
 
 ## What the comparison tests
 
@@ -8,8 +10,8 @@ Match the invariant fields by label before comparing couplings. Rank refers to i
 
 | Shared field | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Parent rank | 1 | 3 | 5 | 6 | 8 | 9 | 11 | 12 |
-| Orbifold rank | 2 | 3 | 6 | 8 | 9 | 10 | 13 | 14 |
+| T5 parent rank | 1 | 3 | 5 | 6 | 8 | 9 | 11 | 12 |
+| T4 orbifold rank | 2 | 3 | 6 | 8 | 9 | 10 | 13 | 14 |
 
 The mixed fits used shared dimensions and information from the same initialization. They fitted the two tensors separately, without imposing internal symmetry zeros. Inputs included sphere, torus, disk, annulus, cylinder and boundary crossing equations. Use `D_fit` at $c=1.171354500615$ with the [working couplings](working_cubics.csv). The preferred estimates in `D_work` come from a different stage.
 
@@ -30,7 +32,7 @@ The [original comparison table](transfer_tests.csv) contains five rows for each 
 | `identified` | 0 | 0 | 0 | 0 | 0 |
 | `fixed_identified` | 0 | 0 | 0 | 0 | 0 |
 
-**How sensitive is the conclusion?** The $6.9\times10^{-5}$ quoted in the manuscript belongs to `full`. The `fixed_joint` result is close. The discrepancies in `fixed_boundary` and `cold` are larger, reaching about 0.95% and 3.56%. The run spread means that the reference fit alone cannot establish a common precision across all variants.
+**How sensitive is the conclusion?** The $6.9\times10^{-5}$ in the reference comparison belongs to `full`. The `fixed_joint` result is close. The discrepancies in `fixed_boundary` and `cold` are larger, reaching about 0.95% and 3.56%. The run spread means that the reference fit alone cannot establish a common precision across all variants.
 
 The available records give the following information about the assumptions.
 

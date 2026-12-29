@@ -1,188 +1,198 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
-<title>Boundary bootstrap · Five candidate CFTs</title>
+<title>Boundary bootstrap · PRL v2 data explorer</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#192f40;background:#f6f7f4;font:15px/1.52 system-ui,sans-serif;--ink:#176b66}
-main{max-width:1080px;margin:auto;padding:38px 28px}h1,h2,p{margin:0 0 12px}
-h1{font:500 clamp(31px,5vw,48px)/1.14 Georgia,serif;letter-spacing:-.03em}
-h2{font:500 23px Georgia,serif}small,.sub{font-size:13px;color:#516575}header{margin-bottom:24px}
-.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-weight:700;font-size:11px;color:var(--ink);margin-bottom:12px}
-button,select,input{font:inherit;border:1px solid #c9d4d6;background:#fff;color:inherit;border-radius:7px;padding:8px 12px}
-button,select{cursor:pointer}button:hover,select:hover{border-color:var(--ink)}
-button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ecb352;outline-offset:2px}
-#choices{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:18px 0}
-#choices button{text-align:left;font-weight:650;padding:12px}#choices small{display:block;font-weight:400}
-button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
-button[aria-pressed=true] small{color:white}
-section{background:white;border:1px solid #dae2e1;border-radius:14px;padding:22px;margin:16px 0}
-.row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}
-#tags,#kinds{display:flex;gap:7px;flex-wrap:wrap}#tags button{padding:5px 9px;font-size:13px}
-#kinds button{font-size:14px}#scroll,.wide{overflow-x:auto}summary{cursor:pointer}footer pre{white-space:pre-wrap}
-table{width:100%;text-align:left;border-collapse:collapse;white-space:nowrap;line-height:1.7;font-size:14px}
-th,td{padding:8px 11px 8px 0;border-bottom:1px solid #e3ebeb}th{font-weight:600;color:#425665}
-td,.num,select,#detail{font-variant-numeric:tabular-nums}tbody tr:hover{background:#f7fafb}
-td button{font-size:13px;padding:3px 12px}#filter{width:178px;font-size:14px;margin-bottom:12px}
-#axis{height:62px;position:relative;margin:15px 15px 8px;border-bottom:1px solid #bac9cb;
-background:repeating-linear-gradient(90deg,#e1e9e9 0 1px,transparent 1px 25%)}
-#axis span{position:absolute;bottom:-23px;transform:translateX(-50%);font-size:12px;color:#506374}
-#axis i{position:absolute;width:3px;height:31px;bottom:0;background:var(--ink);transform:translateX(-50%);border-radius:2px}
-#axis i.hot{background:#d9762e;height:56px;width:5px;z-index:1}
-#detail{font-size:15px;margin:32px 0 14px;overflow-wrap:anywhere}
-#ope{background:#edf3f0;border:0}#ope select{min-width:58px;padding:6px}
-#value{font-size:21px;font-weight:620;overflow-wrap:anywhere;color:var(--ink)}
-#rule{font-weight:550;font-size:14px}.caption{margin:10px 0 4px;color:#445969;font-size:14px}
-footer{font-size:13px;color:#526271}noscript{color:#8a3123}
-@media(max-width:740px){main{padding:22px 14px}section{padding:15px}#choices{grid-template-columns:repeat(2,1fr)}
-#choices button{padding:9px}#choices button:last-child{grid-column:1/-1}#kinds button{flex-grow:1}#filter{width:100%}}
+:root{--ink:#152e34;--muted:#516970;--rule:#d8e2df;--sea:#006b60;--tint:#e1f3eb;--paper:#fbfcf9;--rust:#bc5022;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0}h1,h2{font:normal 27px/1.2 var(--serif);letter-spacing:-.02em}h3{font-size:15px;font-weight:600}
+button,input,select{color:inherit;font:inherit;line-height:1.4;background:white;border:1px solid #c5d4d1;border-radius:6px;padding:7px 11px;min-width:0}
+button,select,summary{cursor:pointer}button{font-weight:550}button:hover,select:hover{border-color:var(--sea);color:var(--sea)}
+button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:3px solid #eca451;outline-offset:2px}
+button:active{transform:translateY(1px)}
+button.link{color:var(--sea);padding:0;border:0;background:transparent;text-underline-offset:3px}button.link:hover{text-decoration:underline}
+.muted,small,footer,figcaption{color:var(--muted);font-size:13px}
+.kicker{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:650;color:var(--muted)}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.spread{justify-content:space-between}
+.wrap{max-width:1480px;padding-inline:clamp(18px,4vw,70px);margin:auto}
+header{background:#12373c;color:#fff}
+header .wrap{min-height:70px;gap:18px}
+.brand{font:23px var(--serif);letter-spacing:-.02em}
+.mark{width:37px;height:36px;color:#99dfbf}
+.version{color:#bbdcd4;font-size:13px;border-left:1px solid #577779;padding-left:14px}
+header .totals{color:#d8e7e5;font-size:13px;margin-left:auto}
+#help{color:#fff;border:1px solid #55767a;background:transparent;font-size:13px;padding:7px 12px}
+#help:hover{background:#ffffff15;border-color:#94b1ac}
+#layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:clamp(24px,3vw,48px);align-items:start}
+aside{padding-block:27px 20px;position:sticky;top:0;max-height:100vh;overflow:auto;scrollbar-width:thin}
+aside h2{font-size:23px}.count{color:var(--muted);font-size:12px;font-weight:500;letter-spacing:0}
+#find{width:100%;margin:12px 0 10px;font-size:13px}
+#choices button,.cols{display:grid;align-items:center;width:100%;grid-template-columns:44px 1fr 1fr;gap:4px;text-align:right;padding:5px 9px;border:0}
+.cols{color:var(--muted);font-size:12px;padding-block:4px}
+#choices button{background:transparent;font-size:13px;font-weight:400;border-radius:4px}
+#choices button span:first-child,.cols span:first-child{text-align:left}
+#choices button span:first-child{font:italic 18px var(--serif)}
+#choices button.new{border-top:1px solid var(--rule);margin-top:3px;padding-top:7px}
+#choices button:hover{background:#edf3ef}
+#choices button[aria-pressed=true]{background:var(--sea);color:#fff;font-weight:600;border-color:transparent}
+#choices button[aria-pressed=true]+button{border-color:transparent}
+#navNote{margin:12px 8px;font-size:12px}
+#mobile{display:none}
+main{min-width:0;padding:27px 0}
+#record{gap:18px;align-items:center}
+#theory{font:italic 46px/1.15 var(--serif);color:var(--sea);letter-spacing:-.02em}
+#facts{display:flex;gap:clamp(16px,2.4vw,36px);flex-wrap:wrap}
+.fact{display:grid;gap:2px}
+.fact b{font-size:16px;font-weight:550}
+#identity{margin:9px 0 13px;gap:6px 16px}
+#identity span{white-space:nowrap}#identity b{font-weight:600;color:var(--ink)}
+#kinds{display:flex;gap:clamp(16px,2vw,31px);border-bottom:1px solid #bccfca;overflow:auto;scrollbar-width:thin}
+#kinds button{white-space:nowrap;background:none;border:0;border-bottom:3px solid transparent;padding:12px 1px 10px;border-radius:0;color:var(--muted);font-size:14px}
+#kinds button[aria-pressed=true],#kinds button:hover{border-color:var(--sea);color:var(--sea)}
+#kinds span{margin-left:5px;font-weight:450;font-size:12px}
+.panel{background:white;border:1px solid var(--rule);border-radius:11px;margin-top:18px;overflow:hidden}
+#boundaryPanel{display:grid;grid-template-columns:minmax(0,1fr) minmax(252px,32%)}
+figure{margin:0;padding:18px 22px 15px;min-width:0}
+#plot{display:block;width:100%;height:181px;overflow:visible}
+#plot text{fill:var(--muted);font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#plot .point{cursor:pointer;stroke:white;stroke-width:1.1;fill:var(--sea)}
+#plot .point:hover,#plot .point.active{fill:var(--rust);stroke:#fff;stroke-width:1.8}
+#plot .grid{stroke:#dbe5e1}
+figcaption{display:flex;gap:6px 20px;flex-wrap:wrap;font-size:12px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--sea)}.dot.hot{background:var(--rust)}
+#inspector{padding:18px 20px;background:#eef6f1;border-left:1px solid var(--rule);display:flex;flex-direction:column;gap:9px}
+#inspector h2{font-size:29px;font-style:italic;overflow-wrap:anywhere}
+code,pre{font:12px ui-monospace,SFMono-Regular,Consolas,monospace}
+#inspector code{background:white;border:1px solid #d5e0dc;padding:3px 6px;border-radius:4px}
+#inspector dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px}
+dt{color:var(--muted)}dd{margin:0;text-align:right;overflow-wrap:anywhere}
+#strips{color:white;background:var(--sea);margin-top:auto;border-color:transparent;font-size:13px}
+#strips:hover{background:#07584f}
+#controls,#scalarPanel,#gauging{padding:18px 22px}
+#controls .row,#ope .row{gap:10px 18px}
+#controls label,#ope label{display:flex;gap:8px;align-items:center}
+#controls p,#gauging p,#scalarPanel p{margin-top:8px}
+#axis{height:65px;margin:12px 14px 32px;position:relative;border-bottom:1px solid #9db5ad;background:repeating-linear-gradient(90deg,#d9e3df 0 1px,transparent 1px 25%)}
+#axis span{position:absolute;bottom:-24px;transform:translateX(-50%);font-size:12px;color:var(--muted)}
+#axis button{padding:0;position:absolute;bottom:0;background:var(--sea);border:0;width:4px;height:34px;transform:translateX(-50%);border-radius:2px 2px 0 0}
+#axis button:hover,#axis button[aria-pressed=true]{background:var(--rust);height:54px;width:6px;z-index:1}
+#tags{gap:6px}
+#tags button{font-size:13px;padding:5px 9px}
+#tags button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}
+#ope{padding:15px 20px;margin:15px -22px -18px;background:#eef6f1}
+#ope select{padding:5px 9px}#value{font-weight:600;color:var(--sea);overflow-wrap:anywhere;font-size:16px}
+#dataTitle{font-size:24px}
+#toolbar{padding:16px 19px;gap:10px}
+#toolbar .row{gap:8px}
+#filter,#subset,#download{font-size:13px}
+#filter{width:180px;max-width:100%}#download{color:var(--sea)}
+#intro{padding:0 19px 13px;max-width:940px}
+.scroll{overflow:auto;scrollbar-width:thin}
+#results{max-height:530px}
+table{width:100%;white-space:nowrap;border-collapse:separate;border-spacing:0;text-align:left;font-size:13px}
+th,td{padding:9px 15px;border-bottom:1px solid #e1e9e5}
+th{position:sticky;top:0;background:#f0f4f1;color:#435f62;font-size:12px;font-weight:600;z-index:1}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f2f7f5}
+tr.selected{background:#e2f2eb}tr.selected td:first-child{box-shadow:inset 3px 0 var(--sea)}
+td button.link{font-size:14px}td code{color:#36545a}td .math{font:italic 18px var(--serif)}
+#status{padding:10px 19px;border-top:1px solid var(--rule);font-size:12px}
+#gauging .scroll{margin-top:12px}.warn{color:#96441e}
+footer{padding-top:18px;max-width:870px;line-height:1.65;font-size:12px}
+footer details{margin-top:6px}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+dialog{border:1px solid var(--rule);border-radius:12px;padding:25px;max-width:min(550px,92vw);color:var(--ink)}
+dialog::backdrop{background:#102a31aa}dialog h3{margin-top:18px}dialog p{margin-top:6px}dialog button{font-size:13px}
+@media(min-width:1450px){#plot{height:200px}#choices button{padding-block:7px}}
+@media(max-width:1130px){#layout{grid-template-columns:212px minmax(0,1fr);gap:22px}.wrap{padding-inline:22px}#facts{gap:12px}.fact b{font-size:14px}#record{gap:10px}#inspector{padding:16px}figure{padding:16px}#kinds{gap:16px}#kinds button{font-size:13px}}
+@media(max-width:970px){aside{display:none}#mobile{display:block;margin-bottom:15px}#pick{width:100%;max-width:100%;font-size:15px}#layout{display:block}main{padding-top:18px}header .totals{display:none}#help{margin-left:auto}}
+@media(max-width:690px){.wrap{padding-inline:14px}.brand{font-size:19px}.mark{width:28px}.version{display:none}header .wrap{min-height:56px;gap:8px}#boundaryPanel{display:block}#inspector{border-left:none;border-top:1px solid var(--rule)}#facts{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;flex:1}.kicker{font-size:10px}#theory{font-size:36px}#identity{font-size:12px}#kinds{flex-wrap:wrap;gap:0 16px}#kinds button{padding:7px 1px}#kinds span{display:none}#plot{height:160px}#toolbar,#controls,#scalarPanel,#gauging{padding:14px}#ope{margin:14px -14px -14px;padding:14px}#filter{width:140px;flex:1;min-width:120px}#toolbar .row{width:100%}#intro{padding-inline:14px}#dataTitle{font-size:22px}th,td{padding:8px 10px}.panel{margin-top:13px}#value{font-size:14px}#controls select{max-width:180px}}
+@media(max-width:400px){.brand{font-size:17px;gap:7px}#help{font-size:12px;padding:6px 9px}#facts{gap:7px 10px}.fact b{font-size:13px}.fact .kicker{letter-spacing:.06em}#record{gap:7px}#theory{font-size:30px}}
 </style>
+</head>
+<body>
+<header><div class="wrap row">
+<div class="row brand"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="20" cy="20" r="17"/><path d="M3 20h34M20 3C18 14 14 18 3 20c11 2 15 6 17 17 2-11 6-15 17-17C26 18 22 14 20 3Z"/></g><circle cx="20" cy="20" r="3" fill="#ffb57d"/></svg>Boundary bootstrap</div>
+<span class="version">PRL v2 &nbsp; / &nbsp; Data explorer</span>
+<span class="totals">17 theories &nbsp; · &nbsp; 384 boundary candidates</span>
+<button id="help">Reading guide</button>
+</div></header>
+<noscript>Enable JavaScript to explore these tables offline.</noscript>
+<div id="layout" class="wrap">
+<aside>
+<div class="row spread"><h2>Theories</h2><span class="count">Table I</span></div>
+<input type="search" id="find" aria-label="Find a theory" placeholder="Find theory or source ID">
+<div class="cols"><span>CFT</span><span>c (fit)</span><span>Δ₁</span></div>
+<nav id="choices" aria-label="Theories"></nav>
+<p class="muted" id="navNote">Grouped by proposed central charge, then ordered by scalar gap.</p>
+</aside>
 <main>
-<header><div class="eyebrow">Virasoro bootstrap &nbsp; / &nbsp; Numerical data</div>
-<h1>Five candidate CFTs from the boundary</h1>
-<p>Choose a theory to compare its light bulk spectrum with lattice measurements and inspect the fitted interactions.</p>
-<noscript>Enable JavaScript to explore the data offline.</noscript>
-<nav aria-label="Theory" id="choices"></nav></header>
-<section>
-<div class="row between"><h2 id="summary"></h2><span class="sub">Nonidentity scalars · 0 &lt; Δ &lt; 2</span></div>
-<div id="axis" aria-hidden="true"></div>
-<div id="detail" aria-live="polite"></div><div id="tags" aria-label="Select scalar rank"></div>
-<p class="caption" id="hint"></p>
+<div id="mobile"><select aria-label="Choose a theory" id="pick"></select></div>
+<div class="row" id="record"><h1 id="theory"></h1><div id="facts"></div></div>
+<div id="identity" class="row muted"></div>
+<nav id="kinds" aria-label="Data views"></nav>
+<section id="boundaryPanel" class="panel" hidden>
+<figure>
+<div class="row spread"><h3>Boundary spectrum</h3><span class="muted">First self weight <i>h</i> vs. overlap <i>g</i></span></div>
+<svg id="plot" role="img" aria-label="Boundary candidates by vacuum overlap and first self weight on a logarithmic scale"></svg>
+<figcaption><span><i class="dot hot"></i>Selected</span><span><i class="dot"></i>Candidate</span><span id="cutoff"></span></figcaption>
+</figure>
+<div id="inspector"><div id="selected"></div><button id="strips">Explore strips →</button></div>
 </section>
-<section id="ope">
-<h2>Scalar OPE coefficient</h2>
-<div class="row">
-<label>i <select id="i"></select></label>
-<label>j <select id="j"></select></label>
-<label>k <select id="k"></select></label>
-<output class="num" id="value" aria-live="polite"></output><span id="rule"></span>
+<section id="scalarPanel" class="panel" hidden>
+<div class="row spread"><h3 id="scalarTitle"></h3><span class="muted">Bulk dimension Δ</span></div>
+<div id="axis"></div><div class="row" id="tags" aria-label="Scalar rank"></div>
+<p class="muted" id="hint"></p>
+<div id="ope">
+<div class="row"><h3>Scalar OPE</h3>
+<label>i<select id="i"></select></label><label>j<select id="j"></select></label><label>k<select id="k"></select></label>
+<output id="value" aria-live="polite"></output><span id="rule"></span></div>
+<p class="muted" id="kin"></p>
 </div>
-<p id="kin" class="caption"></p>
-<small>Three ranks in any order. Signs refer to the selected fit. Changing a field’s sign flips each coefficient containing it an odd number of times.</small>
 </section>
-<section>
-<div class="row between"><nav aria-label="Tables" id="kinds"></nav><input id="filter" type="search" placeholder="Filter rows" aria-label="Filter visible table"></div>
-<p id="intro" class="caption"></p>
-<div id="scroll" tabindex="0"><table aria-describedby="intro"><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<section id="controls" class="panel" hidden></section>
+<section id="table" class="panel">
+<div class="row spread" id="toolbar"><h2 id="dataTitle"></h2>
+<div class="row"><select id="subset" aria-label="Filter boundary candidates" hidden><option value="all">All candidates</option><option value="checked">Checked range</option><option value="stable">h &gt; 1</option><option value="direct">Direct vacuum test</option></select>
+<input type="search" id="filter" aria-label="Filter rows" placeholder="Filter rows">
+<button id="download" title="Download the filtered table as CSV">↓ CSV</button></div></div>
+<p id="intro" class="muted"></p>
+<div class="scroll" id="results" tabindex="0"><table aria-labelledby="dataTitle" aria-describedby="intro"><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<p id="status" class="muted" aria-live="polite"></p>
 </section>
-<section id="gauging" hidden>
-<h2>Gauging T · Six comparisons</h2>
-<p>The parent and orbifold fits share dimensions and initialization information. Of 120 common triples, 22 align the field signs. The other 98 test agreement after alignment. These numbers are relative norms, expressed as fractions.</p>
-<div class="wide" tabindex="0">
+<section id="gauging" class="panel" hidden>
+<h2>Gauging T₅ to obtain T₄</h2>
+<p>The proposed pair shares eight even scalars. The fits use common dimensions and initialization. Of 120 common triples, 22 align the field signs. The other 98 test agreement. Relative norms are fractions.</p>
+<div class="scroll" tabindex="0">
 <table aria-label="Six parent and orbifold comparisons">
-<thead><tr><th>Run</th><th>22 for signs</th><th>Other 98</th><th>All 120</th><th>Max absolute error on 98</th><th>Sign mismatches on 98</th></tr></thead>
+<thead><tr><th>Run</th><th>22 for signs</th><th>Other 98</th><th>All 120</th><th>Max error on 98</th><th>Sign mismatches</th></tr></thead>
 <tbody>__TRANSFER__</tbody>
 </table>
 </div>
-<p class="caption">The manuscript quotes the full fit. The discrepancy on the other 98 triples reaches 3.56% in the cold run. The source gives only partial details on the alternative fits. The zero rows do not establish independent agreement.</p>
+<p class="muted">The Letter quotes the full fit. The cold run gives a discrepancy of 3.56% on the other 98 triples. Shared inputs limit the independence of these comparisons.</p>
 </section>
-<footer><p>Dalimil Mazáč and Zechuan Zheng. <cite>New irrational 2d CFTs from boundary bootstrap</cite>. Manuscript in preparation (2026).</p>
-<p>Working estimates from finite fits. Stored digits indicate the values used in the calculation. The number of resolved fields and the proposed symmetries remain subject to further checks. All tables on this page are embedded in the file.</p>
+<footer>Dalimil Mazáč and Zechuan Zheng · <cite>1d bootstrap is all you need</cite> · PRL v2, manuscript in preparation (2026).
+<p>Numerical estimates from finite fits. Stored digits can exceed the accuracy of the estimates. All data shown here are embedded for offline use.</p>
 <details><summary>MIT license</summary><pre>__LICENSE__</pre></details></footer>
-</main>
+</main></div>
+<dialog id="guide" aria-labelledby="guideTitle">
+<div class="row spread"><h2 id="guideTitle">Reading guide</h2><form method="dialog"><button>Close</button></form></div>
+<h3>Theory numbers</h3>
+<p>Table I orders 17 candidates in 10 proposed central charge groups. The pairs 4/5, 7/8 and 11/13 exchanged numbers since the earlier v2. Raw T4hat is now T₄ and raw T4 is T₅. T₁₄ and T₁₅ are distinguished by their second scalars.</p>
+<h3>Boundaries and strips</h3>
+<p>Use the theory and boundary ID together. T₁ has 15 triples ordered by increasing g on the + member. Search A01_0 or its old label A. Partners with identical g and h share a dot. The shaded region is the tested range through G. The dashed line marks h = 1. Completeness and elementarity tests are conditional.</p>
+<p>Select a boundary in the table or plot, then explore strips with that end. The first weight excludes the vacuum on a self strip. T₄ and T₅ share orbit IDs across the proposed gauging.</p>
+<h3>Coverage</h3>
+<p>All theories include primaries below Δ = 2. T₁–T₅ also include 384 boundary candidates, 17,834 unordered annuli, spin records below Δ = 3 and 2,331 scalar OPE triples. A missing view means that dataset was not supplied. The lattice views use either Table II or the separate forecasts of Table S2.</p>
+<p>The CSV button exports the filtered table at stored precision. Signs of OPE coefficients follow the field conventions of each fit.</p>
+</dialog>
 <script id="data" type="application/json">__DATA__</script>
 <script>
-'use strict';
-const el = id => document.getElementById(id);
-const models = JSON.parse(el('data').textContent);
-const selects = ['i','j','k'].map(el);
-const hints = {
- C117:'Six even and five odd scalars under the proposed internal ℤ₂. Some zeros follow from the imposed duality rules.',
- C148:'All 13 self-couplings are nonzero in the fit. The sphere and disk comparisons use a separate sign convention.',
- X:'The proposed line sectors are 1, L, M and N. Only rank 9 belongs to the singlet sector.',
- T:'Eight invariant fields are shared with the proposed orbifold. Compare C₁₁₁ here with C₂₂₂ in T_gauged.',
- T_gauged:'Seven projected twists replace the five odd fields of T. The lightest invariant field now has rank 2.'
-};
-const views={
- Scalars:['Rank','Δ working','Sector','Cᵢᵢᵢ','Δ in OPE fit','Fit'],
- Spin:['Label','Δ','J','Orientation','Sector'],
- Boundaries:['End','g','First self h','Assessment','Proposed action','Fit'],
- Lattice:['Rank','Δ working','Δ lattice','Lattice − bootstrap','Sector']
-};
-const intro={
- Scalars:'Select a rank to inspect that field and load its self-coupling. The OPE fit can use slightly different dimensions.',
- Spin:'Nonzero spin below Δ = 3. A pair represents both orientations. A signed row represents one orientation.',
- Boundaries:'The first self weight excludes the identity. Exchanged ends may share a row. Stability depends on the assumed spectrum.',
- Lattice:'Ranks are local to the theory. T and its proposed orbifold share measurements of invariant fields.'
-};
-let current, rank=1, view='Scalars';
-function button(label,active,action) {
- const o=document.createElement('button');o.textContent=label;
- o.setAttribute('aria-pressed',active?'true':'false');o.onclick=action;return o;
-}
-function choose(key) {
- current=key;
- el('gauging').hidden=key!=='T' && key!=='T_gauged';
- const d=models[key];
- document.body.style.setProperty('--ink',d.color);
- el('choices').replaceChildren();
- for (const [k,m] of Object.entries(models)) {
-  const b=button(m.name+' · '+k,k===key,()=>choose(k));
-  const small=document.createElement('small');small.textContent='c ≈ '+m.c;
-  b.append(small);el('choices').append(b);
- }
- el('summary').textContent=key+' · '+d.scalars.length+' relevant scalars';
- el('hint').textContent=hints[key];
- el('axis').replaceChildren();el('tags').replaceChildren();
- for (let j=0;j<5;j++){
-  const tick=document.createElement('span');tick.style.left=(j*25)+'%';tick.textContent=j/2;el('axis').append(tick);
- }
- for (const s of selects) s.replaceChildren();
- for(const r of d.scalars){
-  const mark=document.createElement('i');mark.style.left=(50*Number(r.Delta_work))+'%';el('axis').append(mark);
-  const tag=button('Δ'+r.i,false,()=>inspect(Number(r.i)));tag.title='Δ = '+r.Delta_work;el('tags').append(tag);
-  for(const s of selects) s.add(new Option(r.i,r.i));
- }
- el('filter').value='';inspect(1);
-}
-function inspect(i) {
- rank=i;
- const r=models[current].scalars[i-1];
- el('detail').textContent='Rank '+r.i+'   ·   Δ = '+r.Delta_work+'   ·   '+r.sector+'   ·   Cᵢᵢᵢ = '+r.C_iii;
- [...el('tags').children].forEach((b,n)=>b.setAttribute('aria-pressed',String(n+1===i)));
- el('axis').querySelectorAll('i').forEach((b,n)=>b.classList.toggle('hot',n+1===i));
- for(const s of selects) s.value=r.i;
- lookup();showTable();
-}
-function lookup(){
- const d=models[current], ids=selects.map(s=>Number(s.value));
- const key=ids.slice().sort((a,b)=>a-b).join(',');
- const [value,rule]=d.cubic[key];el('value').textContent='C('+ids.join(', ')+') = '+value;
- el('rule').textContent=rule;
- el('kin').textContent='Dimensions in this fit   ·   '+ids.map(i=>d.scalars[i-1].Delta_for_OPE).join('   /   ');
-}
-function showTable(){
- const d=models[current];
- el('kinds').replaceChildren(...Object.keys(views).map(v=>button(v,v===view,()=>{
-  view=v;el('filter').value='';showTable();
- })));
- el('intro').textContent=intro[view];
- el('head').replaceChildren();el('body').replaceChildren();
- const hd=el('head').insertRow();
- for(const label of views[view]){const th=document.createElement('th');th.scope='col';th.textContent=label;hd.append(th);}
- const lines={
-  Scalars:()=>d.scalars.map(r=>[r.i,r.Delta_work,r.sector,r.C_iii,r.Delta_for_OPE,r.amplitude_fit]),
-  Spin:()=>d.spin.map(r=>[r.label,r.Delta,r.J,r.orientation,r.sector]),
-  Boundaries:()=>d.ends.map(r=>[r.boundary,r.g,r.h_first,r.assessment,r.proposed_action,r.fit]),
-  Lattice:()=>d.scalars.map(r=>[r.i,r.Delta_work,...d.lattice[r.i],r.sector])
- }[view]();
- const term=el('filter').value.trim().toLowerCase();
- for(const row of lines){
-  if(!row.join(' ').toLowerCase().includes(term))continue;
-  const tr=el('body').insertRow();
-  row.forEach((s,i)=>{
-   const td=tr.insertCell();
-   if(!i && (view==='Scalars'||view==='Lattice'))td.append(button(s,Number(s)===rank,()=>inspect(Number(s))));
-   else td.textContent=s||'—';
-  });
- }
- if(!el('body').rows.length){
-  const td=el('body').insertRow().insertCell();td.colSpan=views[view].length;td.textContent='No matching rows. Clear the filter to see all records.';
- }
-}
-for(const s of selects)s.onchange=lookup;
-el('filter').oninput=showTable;
-choose('C117');
+__SCRIPT__
 </script>
+</body>
 </html>

@@ -1,26 +1,26 @@
 # How well do disk couplings agree with the bulk fit?
 
-For C148, the eight-boundary reconstruction and the sphere fit use the same dimensions. Once the field signs are aligned, **all 455 reference signs agree**, yet the largest absolute difference is **0.09283**. It occurs for the self-coupling of scalar 13, the perturbing field in the proposed flow to the five-state parafermion orbifold. The median absolute difference over all triples is only 0.00006366, so the median gives a poor indication of the discrepancy in this particular coupling.
+For T2 (C148), the eight-boundary reconstruction and the sphere fit use the same dimensions. Once the field signs are aligned, **all 455 reference signs agree**, yet the largest absolute difference is **0.09283**. It occurs for the self-coupling of scalar 13, the perturbing field in the proposed flow to the five-state parafermion orbifold. The median absolute difference over all triples is only 0.00006366, so the median gives a poor indication of the discrepancy in this particular coupling.
 
-For T and its proposed orbifold, the available reference is the joint fit. It incorporates disk data. The comparisons below measure consistency within each theory. They answer a different question from the [agreement between the two theories under gauging](../data/T/README.md).
+For T5 (`T`) and its proposed orbifold T4 (`T_gauged`), the available reference is the joint fit. It incorporates disk data. The comparisons below measure consistency within each theory. They answer a different question from the [agreement between the two theories under gauging](../data/T/README.md).
 
 ## Largest absolute differences
 
-Ranks are local to each theory. The C148 values come from the `disk` and `sphere` columns of [arc455.csv](../data/C148/arc455.csv) in their common sign convention. For both T theories the columns are `disk` and `C` of [working_cubics.csv](../data/T/working_cubics.csv). The table shows the three largest discrepancies per theory.
+Ranks are local to each theory. The C148 values come from the `disk` and `sphere` columns of [arc455.csv](../data/C148/arc455.csv) in their common sign convention. For T4 and T5 the columns are `disk` and `C` of [working_cubics.csv](../data/T/working_cubics.csv). The table shows the three largest discrepancies per theory.
 
 | Theory | Ranks $(i,j,k)$ | Disk | Reference | Absolute difference |
 |---|---|---:|---:|---:|
-| C148 | (13, 13, 13) | 1.549018 | 1.456192 | 0.092827 |
-| C148 | (11, 11, 13) | 0.328015 | 0.292936 | 0.035079 |
-| C148 | (8, 8, 13) | 0.232295 | 0.245850 | 0.013555 |
-| T | (12, 12, 12) | 0.865523 | 0.745477 | 0.120046 |
-| T | (11, 12, 12) | 0.729209 | 0.638829 | 0.090380 |
-| T | (12, 13, 13) | −0.916134 | −0.842183 | 0.073951 |
-| T_gauged | (13, 15, 15) | 0.410459 | 0.639726 | 0.229267 |
-| T_gauged | (14, 15, 15) | 1.198674 | 1.406225 | 0.207551 |
-| T_gauged | (14, 14, 14) | 0.922108 | 0.745308 | 0.176801 |
+| T2 | (13, 13, 13) | 1.549018 | 1.456192 | 0.092827 |
+| T2 | (11, 11, 13) | 0.328015 | 0.292936 | 0.035079 |
+| T2 | (8, 8, 13) | 0.232295 | 0.245850 | 0.013555 |
+| T4 | (13, 15, 15) | 0.410459 | 0.639726 | 0.229267 |
+| T4 | (14, 15, 15) | 1.198674 | 1.406225 | 0.207551 |
+| T4 | (14, 14, 14) | 0.922108 | 0.745308 | 0.176801 |
+| T5 | (12, 12, 12) | 0.865523 | 0.745477 | 0.120046 |
+| T5 | (11, 12, 12) | 0.729209 | 0.638829 | 0.090380 |
+| T5 | (12, 13, 13) | −0.916134 | −0.842183 | 0.073951 |
 
-The release has no equivalent paired disk and sphere tensors for C117 or X.
+The release has no equivalent paired disk and sphere tensors for T1 (C117) or T3 (X).
 
 ## Dependence on the external fields
 
@@ -28,13 +28,13 @@ Each unordered triple contributes once. The median uses absolute differences. Ea
 
 | Theory | Triples | Median absolute difference | Relative discrepancy, all | At least two ranks ≤ 5 | All three ranks > 5 |
 |---|---:|---:|---:|---:|---:|
-| C148 | 455 | 6.37 × 10⁻⁵ | 1.74% | 0.0116% | 3.63% |
-| T | 455 | 1.50 × 10⁻⁴ | 4.09% | 0.0357% | 8.84% |
-| T_gauged | 680 | 1.20 × 10⁻⁵ | 5.64% | 0.0697% | 12.51% |
+| T2 | 455 | 6.37 × 10⁻⁵ | 1.74% | 0.0116% | 3.63% |
+| T4 | 680 | 1.20 × 10⁻⁵ | 5.64% | 0.0697% | 12.51% |
+| T5 | 455 | 1.50 × 10⁻⁴ | 4.09% | 0.0357% | 8.84% |
 
 Triples with exactly one rank at or below five enter the full sample only. The end columns isolate two subsets to show how the agreement changes as the probes become heavier.
 
-## Sensitivity to the C148 disk extraction
+## Sensitivity to the T2 disk extraction
 
 The reference column `disk` equals `option0` for every triple. The table below compares every stored alternative with the same `sphere` column. It counts opposite signs directly from the stored values, without further sign changes, thresholding or outlier removal.
 

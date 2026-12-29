@@ -5,8 +5,8 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = {"C117": "T₁", "C148": "T₂", "X": "T₃", "T": "T₄", "T_gauged": "T̂₄"}
 COLORS = ["#176b66", "#a84d25", "#395e9c", "#744f89", "#935472"]
+SUBSCRIPT = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
 
 
 def rows(stem):
@@ -15,15 +15,31 @@ def rows(stem):
 
 
 def dataset():
-    theories = {row["theory"]: row for row in rows("theories")}
     result = {}
-    for key, color in zip(NAMES, COLORS):
-        result[key] = dict(name=NAMES[key], c=theories[key]["c_work"], color=color,
-                           scalars=[], spin=[], ends=[], cubic={}, lattice={})
+    for r in rows("theories"):
+        key = r["theory"]
+        result[key] = dict(r, name=key.translate(SUBSCRIPT), scalars=[], spin=[], ends=[],
+                           cubic={}, lattice={}, forecasts=[], pairs=[])
+    for r in rows("prl-v2/counts"):
+        result[r["theory"]]["counts"] = r
     for stem, field in [("relevant_scalars", "scalars"), ("spinning_below_3", "spin"),
-                        ("boundaries", "ends")]:
+                        ("boundaries", "ends"), ("prl-v2/lattice-levels", "forecasts")]:
         for row in rows(stem):
             result[row.pop("theory")][field].append(row)
+    # Use Table II for the five detailed spectra. Elsewhere Table S1 counts
+    # multiplicities and both orientations, with no inferred symmetry labels.
+    for r in sorted(rows("prl-v2/light-primaries"), key=lambda x: float(x["dimension"])):
+        d = result[r["theory"]]
+        if d["companion_key"]:
+            continue
+        if r["spin"] == "0":
+            d["scalars"].append(dict(i=str(len(d["scalars"]) + 1), Delta_work=r["dimension"]))
+        else:
+            d["spin"].append(dict(Delta=r["dimension"], J=r["spin"], orientation="signed"))
+    for r in rows("annuli"):
+        # A compact representation keeps every pair available offline.
+        result[r["theory"]]["pairs"].append([r[k] for k in
+            ("first", "second", "gap", "gap_alt", "nrel", "nrel_alt")])
     for r in rows("lattice_comparison"):
         result[r["theory"]]["lattice"][r["i"]] = [r["lattice"], r["lattice_minus_bootstrap"]]
     for r in rows("scalar_OPE"):
@@ -43,9 +59,10 @@ def plot(data):
         x = 154 + 99*j
         svg.append(f'<path d="M{x} 53V302" stroke="#dce4e3"/>')
         svg.append(f'<text x="{x}" y="326" text-anchor="middle">{j/4:g}</text>')
-    for i, (key, d) in enumerate(data.items()):
-        y, color = 78 + i*50, d["color"]
-        svg.append(f'<text x="26" y="{y+5}" font-weight="600" fill="{color}">{key}</text>')
+    for i, (key, d) in enumerate((k, v) for k, v in data.items() if v["companion_key"]):
+        y, color = 78 + i*50, COLORS[i]
+        svg.append(f'<text x="26" y="{y+5}" font-weight="600" fill="{color}">{d["name"]}</text>')
+        svg.append(f'<text x="62" y="{y+5}" font-size="12">{html.escape(d["companion_key"])}</text>')
         svg.append(f'<path d="M154 {y}h792" stroke="#c5d1d4"/>')
         lanes = [-99]*4
         for r in d["scalars"]:
@@ -76,7 +93,9 @@ def outputs():
     packed = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     template = Path(__file__).with_name("explorer.html.in").read_text(encoding="utf-8")
     license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
-    page = template.replace("__TRANSFER__", transfer_rows()).replace("__LICENSE__", html.escape(license_text))
+    script = Path(__file__).with_name("explorer.js").read_text(encoding="utf-8")
+    page = template.replace("__SCRIPT__", script).replace("__TRANSFER__", transfer_rows())
+    page = page.replace("__LICENSE__", html.escape(license_text))
     return {ROOT / "explorer.html": page.replace("__DATA__", packed),
             ROOT / "docs/scalars.svg": plot(data)}
 
